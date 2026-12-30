@@ -1,0 +1,1347 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>工程经济学 · 期末速通</title><style>*{box-sizing:border-box} :root{--ink:#172e38;--mut:#627782;--line:#dfe7e9;--green:#007f70;--tint:#e4f6f0;--paper:#f4f7f8;--dark:#0f4145;--red:#ba492c;--sh:0 2px 5px #1b394204;--side:222px}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.7 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}button,input,select,textarea{color:inherit;font:inherit}button{cursor:pointer;border:0;background:none;padding:0;transition:background .16s,color .16s,border-color .16s,box-shadow .16s,transform .16s}button:hover{color:var(--green)}button:disabled{cursor:default;opacity:.48}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #f5b54a;outline-offset:3px}a{color:var(--green)}h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.45;font-weight:700}h1{font-size:27px;letter-spacing:-.6px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}b,strong{font-weight:650}small,.small{font-size:13px}.dim{color:var(--mut)}.green,.good{color:var(--green)}.red,.bad{color:var(--red)}.num,table,input{font-variant-numeric:tabular-nums}svg.ic{width:19px;height:19px;vertical-align:middle;flex-shrink:0}svg{max-width:100%}.row,.between,.inline{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.inline{display:inline-flex;vertical-align:middle}.wrap{flex-wrap:wrap}.grow{flex:1;min-width:0}.stack>*+*{margin-top:15px}.space{margin-top:20px}.gap{gap:16px}.t12{margin-top:12px}.none,[hidden]{display:none!important}.left{text-align:left}.w{width:100%}.end{justify-content:flex-end}.center{justify-content:center}.centerText{text-align:center}
+aside{position:fixed;inset:0 auto 0 0;z-index:6;width:var(--side);display:flex;flex-direction:column;padding:28px 17px 18px;background:white;border-right:1px solid var(--line);overflow:auto}.logo{display:flex;align-items:center;gap:12px;margin:0 8px 39px;text-align:left}.brand{display:block;font-size:18px;font-weight:800;line-height:1.4;letter-spacing:.3px}.logo small{display:block;letter-spacing:2px;color:var(--mut);font-size:12px;margin-top:3px}.navitem{display:flex;align-items:center;gap:14px;padding:11px 16px;width:100%;font-weight:500;color:#455e69;margin:3px 0;border-radius:10px;white-space:nowrap;text-align:left;font-size:15px}.navitem.active,.navitem:hover{background:var(--tint);color:#007767}.navitem.active{font-weight:700}.navitem .ic{width:20px;height:20px}.navgroup{font-size:12px;color:#81919b;padding-left:16px;letter-spacing:1.5px;margin:0 0 9px;font-weight:600}.navline{border:0;border-top:1px solid #e8eeee;margin:22px 10px}.count{background:#f2f5f7;border-radius:7px;color:var(--mut);font:600 12px/21px system-ui;min-width:23px;margin-left:auto;padding:0 6px;text-align:center}.count.hot{background:#ffeadf;color:#bc5128}.sideend{margin-top:auto;padding:32px 9px 0;font-size:13px}.bar{height:6px;overflow:hidden;border-radius:6px;background:#e8eeef;margin:11px 0 16px}.bar i{display:block;background:var(--green);height:100%;border-radius:6px}.sideend .bar i{background:#16a68b}.sideend button{font-size:12px;color:var(--mut)}.sideend button .ic{width:16px}.mobile,.veil{display:none}
+main{margin-left:var(--side);padding:0 clamp(26px,3.8vw,68px) 50px}#app{max-width:1180px;margin:auto}.top{padding:31px 0 24px;min-height:100px}.sub{margin-top:5px;font-size:14px;color:var(--mut)}.sub b{color:#3e5862}.sep{color:#b2bec5;padding:0 8px}.btn,.pill,.txt{display:inline-flex;gap:8px;align-items:center;justify-content:center;line-height:1.4;font-size:14px;font-weight:600}.btn{padding:11px 17px;border-radius:10px;color:#35515b;background:white;border:1px solid #d9e3e6;box-shadow:var(--sh)}.btn:hover{border-color:#62b7a7;background:#f6fffc}.btn.primary{background:var(--green);color:#fff;border-color:transparent}.btn.primary:hover{background:#006c60}.btn.soft{background:var(--tint);color:var(--green);border-color:transparent}.btn.sm{font-size:13px;padding:8px 12px}.btn .ic,.txt .ic,.sub .ic{width:17px;height:17px}.txt{color:var(--green);font-size:13px;gap:5px}.txt:hover{text-decoration:underline}.pill{font-size:12px;padding:5px 9px;border-radius:6px;letter-spacing:.3px;background:var(--tint);color:#007563;white-space:nowrap}.gray{background:#edf2f4;color:#536b77}.gold{background:#fff3dc;color:#966015}
+.hero{color:#fff;background:linear-gradient(113deg,#103f45 0%,#0a504f 54%,#096961 100%);border-radius:21px;position:relative;min-height:248px;overflow:hidden;display:flex;align-items:center;isolation:isolate}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 40%,#37ae9333,transparent 39%),linear-gradient(90deg,#e1fff513 1px,transparent 1px) 50% 50%/32px 32px,linear-gradient(#e1fff513 1px,transparent 1px) 50% 50%/32px 32px;mask-image:linear-gradient(90deg,transparent 24%,black);z-index:-1}.heroCopy{padding:31px 36px;width:60%;position:relative}.heroCopy h2{font-size:clamp(27px,2.45vw,37px);letter-spacing:.25px;margin:11px 0 5px}.heroCopy p{color:#cee6e4;font-size:14px}.kicker{display:flex;align-items:center;gap:9px;color:#abf3d9;font-size:13px;font-weight:600;letter-spacing:.8px}.kicker:before{content:"";width:19px;border-top:2px solid #8ce1bf}.heroCopy .btn{margin-top:23px;background:#ecfff8;border:0;color:#0b514b;padding:12px 23px;font-size:15px;gap:17px}.heroCopy .btn:hover{background:white;transform:translateY(-2px)}.art{width:43%;position:absolute;right:3%;top:50%;transform:translateY(-50%);max-height:100%}
+.dash{display:grid;grid-template-columns:minmax(0,1fr) minmax(294px,31%);align-items:start;gap:24px;margin-top:24px}.card{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:var(--sh);padding:23px;min-width:0}.flat{padding:0;overflow:hidden}.routehead{padding:21px 22px 11px}.routehead p{font-size:13px;color:var(--mut);margin-top:9px}.toggle{display:inline-flex;gap:3px;padding:4px;border-radius:10px;background:#eef3f5;font-size:13px}.toggle button{border-radius:7px;padding:5px 12px;white-space:nowrap;color:#61747e}.toggle button.on{background:#fff;color:var(--green);box-shadow:0 1px 4px #123e5020;font-weight:700}.lessonrow{display:flex;align-items:center;gap:15px;text-align:left;padding:16px 22px;position:relative;width:100%;border-top:1px solid #eef1f3}.lessonrow:hover,.nlink:hover{background:#f7fbfa}.lessonrow b{font-size:16px}.lessonrow small{display:block;color:var(--mut);margin-top:2px}.lessonrow .ic{color:#91a5ac;width:17px}.idx{font:700 15px/42px system-ui;color:var(--green);background:#e5f6f0;width:42px;text-align:center;border-radius:12px;flex-shrink:0}.idx.i1{background:#e9f0ff;color:#4b72c4}.idx.i2{background:#fff1d9;color:#ad7017}.idx.i3{background:#f0edff;color:#7862bd}.idx.done{color:white;background:var(--green)}.idx.done .ic{color:white}.meta{color:var(--mut);font-size:13px;white-space:nowrap}.track{margin-bottom:6px}.scorehead{font-weight:600;color:#314d57}.target{font:750 40px/1.2 system-ui;letter-spacing:-1.4px;color:var(--green);padding-right:4px}.score{display:flex;align-items:baseline;gap:4px;margin:10px 0 14px;font-size:14px}.score b{margin-left:auto}.planline{border-top:1px dashed #d9e2e6;margin-top:14px;padding-top:13px}.boxnum{padding:3px 5px;text-align:center;border:1px solid var(--line);border-radius:7px;max-width:67px;font-size:14px;font-weight:bold}.ico{display:inline-grid;place-items:center;flex-shrink:0;border-radius:9px;width:32px;height:32px;color:var(--green);background:var(--tint)}input[type=range]{accent-color:var(--green);width:100%;cursor:pointer;margin:11px 0 4px}.goalcard{padding:21px}.goalnote{color:var(--mut);font-size:12.5px;line-height:1.65}.goalstats{background:#f2f8f7;padding:11px 13px;border-radius:9px;font-size:13px;color:#315f57}.nlink{display:flex;align-items:center;padding:15px 20px;gap:12px;width:100%;text-align:left}.nlink+.nlink{border-top:1px solid #eef1f3}.nlink small{color:var(--mut);display:block}.nlink>.ic{color:#91a5ac;width:17px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) 255px;align-items:start;gap:20px}.sticky{position:sticky;top:15px;max-height:calc(100vh - 30px);overflow:auto}.toc{padding:17px 12px}.toc>h4{padding:0 9px 10px}.toc button{font-size:14px;padding:9px 10px;width:100%;border-radius:8px;text-align:left;color:#415d68;display:flex;align-items:center;gap:9px}.toc button:hover,.toc button.on,.chips button.on{background:var(--tint);color:var(--green);font-weight:600}.toc button small{font-weight:600;color:var(--green)}.toc button .ic{margin-left:auto;width:16px}.learn{padding:27px}.learn h2{margin:9px 0}.learn p{margin:8px 0}.learn h3{margin:20px 0 8px}.learn ul,.list{margin:8px 0;padding-left:22px}.learn li,.list li{margin:6px 0}.learn strong{color:#067666}.math,.callout,.warn,.feed,.lab{border-radius:12px;padding:15px 18px;overflow-wrap:anywhere;margin:15px 0}.math{color:#10594f;background:#eaf7f3;line-height:1.9;font-weight:600}.callout{background:#eef5fa;color:#365768}.warn{background:#fff6e4;color:#86551e;font-size:14px}.math:last-child,.feed:last-child,.warn:last-child{margin-bottom:0}.lab{border:1px solid #dde9e9;background:#f8fbfb;padding:18px}.lab svg{display:block;margin:0 auto}.lab .toggle{flex-wrap:wrap}.lab h4{margin-bottom:9px}.lab .readout{font-size:14px;font-weight:600;text-align:center;color:#056756}.lab .muted{font-size:13px;color:var(--mut)}code,.code{font-family:Consolas,"Microsoft YaHei",monospace;overflow-wrap:anywhere;color:#16526a;font-size:.98em}.tbl{overflow:auto;margin:13px 0;border:1px solid var(--line);border-radius:11px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 12px;text-align:left;line-height:1.55;border-bottom:1px solid #e7edef}th{background:#f1f6f6;color:#43636e;font-weight:600}tr:last-child td{border-bottom:none}table.nowrap td,table.nowrap th{white-space:nowrap;text-align:center}.factor tr:hover td{background:#f4faf8}table tr td.hl,table tr th.hl,.factor tr:hover td.hl{background:#dff5ed;color:var(--green);font-weight:700}.factor td.hit,.factor tr:hover td.hit{background:var(--green);color:white;font-weight:650}.factor td{cursor:pointer}.factor td button{width:100%;color:inherit}details{margin:12px 0}summary{cursor:pointer;font-weight:600;color:#2d535a}details[open] summary{margin-bottom:10px}.step{display:flex;gap:11px;margin:13px 0;align-items:flex-start;overflow-wrap:anywhere}.step i{flex-shrink:0;font:600 12px/23px system-ui;font-style:normal;width:23px;text-align:center;background:#dfefe9;border-radius:50%;color:#146c5c;margin-top:2px}.step span{flex:1;min-width:0}.exline{padding:16px 0;border-block:1px solid var(--line);margin:18px 0}.exline h4{margin-bottom:8px}.exline .btn{margin-top:7px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.chips button{background:white;font-size:13px;padding:7px 13px;border-radius:9px;color:#4e6570;border:1px solid var(--line)}.chips button.on{border-color:#98d2c2}.qtitle{font-weight:600;font-size:17px;margin:15px 0;line-height:1.8;overflow-wrap:anywhere}.quiz{margin-top:16px}.choice{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border-radius:10px;border:1px solid #dce5e8;background:#fff;margin-top:10px;padding:12px 15px;line-height:1.6;overflow-wrap:anywhere}.choice span{min-width:0}.choice b{width:26px;flex-shrink:0;font:600 13px/26px system-ui;text-align:center;border-radius:7px;background:#f0f4f6;color:#526978}.choice:hover:not(:disabled),.choice.selected{background:#f1f9f7;border-color:#7ac6b5}.choice:disabled{opacity:1}.choice.right,.field.right{background:#ecf9f2;border-color:#70c2a4;color:#096253}.choice.wrong,.field.wrong{background:#fff4ee;border-color:#e9a98d;color:#b74628}.choice.right b,.choice.selected b{color:white;background:var(--green)}.choice.wrong b{color:white;background:#c45535}.choice .ic{margin-left:auto}.feed{background:#eef9f4;font-size:14px;color:#185f50}.feed.no{background:#fff3eb;color:#8b3c25}.feed p{margin:5px 0}.qnav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(33px,1fr));gap:7px;margin:12px 0 17px}.qgrid button{border-radius:7px;line-height:32px;text-align:center;background:#eff3f5;border:1px solid transparent;font-size:13px}.qgrid .ok{background:#ddf3eb;color:#086d58}.qgrid .err{background:#ffebe2;color:#b94b2d}.qgrid .cur{border-color:var(--green);box-shadow:0 0 0 1px var(--green);font-weight:bold}.qgrid .filled{background:#dce7f7;color:#3b669c}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:13px;margin:16px 0}.fields label{font-size:14px;font-weight:500}.field,select,input[type=number]:not(.boxnum){background:white;border:1px solid #ccdadd;border-radius:9px;padding:9px 12px;min-width:0}.field{flex:1;width:100%;font-weight:500}.fields .row{margin-top:4px}.fields small{display:block;margin-top:4px}.brief{border-bottom:1px solid var(--line);padding:14px 0}.brief:last-child{border:0}.brief p{font-size:14px}.blank{padding:60px 24px;text-align:center}.blank p{margin:10px auto 22px}.result{font:700 34px/1.4 system-ui;color:var(--green)}dialog{border:none;border-radius:19px;padding:0;max-height:88dvh;width:min(770px,94%);color:var(--ink);box-shadow:0 20px 100px #112a3650}dialog::backdrop,.veil{background:#132d3a69;backdrop-filter:blur(3px)}.dialoghead{padding:18px 24px;border-bottom:1px solid var(--line);position:sticky;top:0;background:white;z-index:2}.dialogbody{padding:22px 24px}.dialoghead button,.menu{display:grid;place-items:center;width:34px;height:34px;background:#eef4f4;border-radius:10px}.clock{font:600 20px/1.5 Consolas,monospace}.formula h3{margin-top:20px}.formula p{margin-top:8px}.footer{font-size:12px;text-align:center;color:#81939b;margin-top:30px}.print{display:none}
+@media(max-width:1160px){:root{--side:195px}aside{padding-inline:12px}.logo{gap:8px}.brand{font-size:17px}main{padding-inline:26px}.heroCopy{padding:27px}.hero{min-height:230px}.dash{gap:16px;grid-template-columns:minmax(0,1fr) 280px}.lessonrow{gap:11px;padding:14px 17px}.routehead{padding:18px 17px 10px}.split{grid-template-columns:minmax(0,1fr) 220px;gap:16px}.art{right:1%}.heroCopy p{font-size:13px}.goalcard{padding:18px}.toggle button{padding:5px 9px}.lessonrow small{font-size:12px}.card.learn{padding:20px}}
+@media(max-width:990px){aside{display:none}.open aside{display:flex;width:230px}.open .veil{display:block;position:fixed;inset:0;z-index:5}.mobile{display:flex;position:sticky;top:0;z-index:4;background:white;border-bottom:1px solid var(--line);padding:11px 20px}main{margin-left:0}.top{padding:21px 0;min-height:auto}.sticky{top:72px;max-height:calc(100vh - 85px)}.logo{margin-bottom:21px}.heroCopy h2{font-size:29px}.navitem{padding:9px 14px}.lab{padding:12px}.sideend{padding-top:20px}}
+@media(max-width:770px){main{padding:0 16px 36px}.dash,.split{grid-template-columns:100%;gap:16px}.dash{margin-top:16px}.sticky{position:static;max-height:none}.heroCopy{width:67%;padding:23px}.heroCopy h2{font-size:26px}.art{width:40%;right:0}.top h1{font-size:23px}.top .btn{padding:9px 12px;font-size:13px}.sub{font-size:13px}.card:not(.flat){padding:18px}.sep{padding:0 4px}.top{flex-wrap:wrap;gap:10px}.top .actions{gap:7px}.navline{margin:15px 10px}.routehead{flex-wrap:wrap}.lessonrow b{font-size:15px}.lessonrow .idx{line-height:37px;width:37px;border-radius:10px}.lessonrow .ic{width:14px}.tileonly{display:none}.tbl{margin-inline:-4px}td,th{padding:8px;font-size:13px}.qtitle{font-size:16px}.btn{font-size:14px;padding:10px 14px}.choice{padding:11px}.goalnote{font-size:13px}.lab .toggle button{font-size:12px}.toc{max-height:350px;overflow:auto}.qgrid{grid-template-columns:repeat(auto-fill,minmax(37px,1fr))}.learn h2{font-size:19px}.dialogbody{padding:16px}.dialoghead{padding:12px 16px}.dialoghead h2{font-size:18px}}
+@media(max-width:560px){.hero{display:block;min-height:206px}.heroCopy{width:100%;padding:22px 19px}.heroCopy p{max-width:62%;font-size:13px}.heroCopy h2{font-size:24px;margin:9px 0}.heroCopy .btn{padding:10px 16px;margin-top:18px;font-size:14px;gap:8px}.art{width:47%;right:0;top:auto;bottom:7px;transform:none}.kicker{font-size:12px}.actions .btn .ic{width:16px}.top .homeactions{display:none}.routehead{padding:16px}.routehead h2{font-size:18px}.toggle button{padding:4px 8px;font-size:12px}.routehead p{margin-top:6px;font-size:12px}.lessonrow{padding:14px 13px;gap:10px}.lessonrow .meta{font-size:12px}.lessonrow small{font-size:12px;line-height:1.55}.lessonrow .ic{width:14px}.lessonrow .idx{width:34px;line-height:34px;font-size:13px}.chips{gap:6px}.chips button{padding:6px 9px;font-size:12px}.btn.sm{font-size:13px;padding:7px 9px}.mobile{padding:10px 16px}.learn p,.math,.warn,.callout,.step{font-size:14px}.math,.warn,.callout,.feed{padding:13px}.card:not(.flat){padding:16px}.lab{padding:10px}.lab svg{min-width:400px}.lab .plot{overflow-x:auto}.fields{gap:10px}.top .sub{font-size:12px}.row.gap{gap:8px}.qnav{gap:7px}.qnav .btn{font-size:13px;padding:9px 12px}.field{font-size:16px}}
+@media(max-width:390px){main{padding-inline:11px}.top h1{font-size:21px}.art{width:43%}.heroCopy h2{font-size:23px}.lessonrow>.ic{display:none}.mobile .txt{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@page{size:A4 portrait;margin:14mm 15mm}
+@media print{
+ body{background:white!important;font-size:14px;line-height:1.62;-webkit-print-color-adjust:exact;print-color-adjust:exact;color:#162f35}body>aside,body>main,body>dialog,body>.mobile,body>.veil,.open aside,.open .veil{display:none!important}body>.print{display:block}.sheet{height:267mm;display:flex;flex-direction:column;break-after:page}.sheet:last-child{break-after:auto}.sheet header{padding-bottom:9px;border-bottom:2px solid #075c54;display:flex;align-items:center;justify-content:space-between;color:#075c54;margin-bottom:15px}.sheet header b{font-size:20px}.sheet header small{font-size:13px}.sheet .tbl{margin:10px 0;border-radius:5px;overflow:visible;flex:none}.sheet table,.sheet td,.sheet th{font-size:13.5px}.sheet td,.sheet th{padding:6px 10px;border:1px solid #ccdade}.sheet .math{margin:11px 0;border-radius:6px;padding:10px 14px;font-size:14px;line-height:1.6}.sheet h3{font-size:16px;color:#065d56;margin:15px 0 5px}.sheet .formula h3:first-child{margin-top:0}.notePage .formula p{margin-top:5px}.pintro{font-size:13px;color:#344e58;margin:5px 0 9px}.paperchoices{display:flex;flex-direction:column;justify-content:space-between;flex:1}.pq{font-size:13.5px;line-height:1.5}.popt{display:grid;grid-template-columns:1fr 1fr;column-gap:11px;padding-left:17px;font-size:13px}.longq{flex:1 1 0;min-height:0;display:flex;flex-direction:column;font-size:14px}.longq h3{margin-top:10px}.blanks{margin-top:10px;line-height:2.15;font-size:13px}.blanks span{display:inline-block}.longq td:not(:first-child){width:15%}.longq td{height:33px}.writelines{position:relative;flex:1 1 0;margin:10px 0;overflow:hidden;min-height:0;height:0}.writelines>div{position:absolute;inset:0;overflow:hidden}.writelines i{display:block;height:33px;border-bottom:1px solid #dae2e3}.factorSheet td,.factorSheet th{padding:10px 8px}.shortKey{justify-content:space-between}.keyitem{font-size:14px;border-bottom:1px solid #d8e0e4;padding:8px 0}.keyitem b{color:#066559}.keyitem span{float:right;color:#556973;font-size:12px}.keyitem p{margin-top:3px}.longKey .keylong{flex:1;border-bottom:1px solid #d8e0e4}.alloc{padding:9px 14px;background:#eff6f5;margin:13px 0;font-size:13px}.sheet .step{margin:10px 0}
+}
+/* Lesson 03: annuity diagrams and worked example */
+.ann-lesson h2:first-child{margin:18px 0 8px}
+.ann-lesson h3{font-size:18px;margin:26px 0 10px}
+.ann-lesson>p{margin:10px 0}
+.ann-lesson .ann-card,.ann-why{padding:18px;margin:16px 0;border-radius:14px;background:#f7fbfa;border:1px solid #d8e9e4}
+.ann-why{background:#f5f9fc;border-color:#dbe8ef}
+.ann-why>p:last-child,.ann-card>p:last-child{margin-bottom:0}
+.ann-eq{display:flex;align-items:center;justify-content:space-evenly;text-align:center;margin:14px 0;color:#4b6877;gap:6px;font-size:13px}
+.ann-eq b{display:block;color:#14536b;font-size:19px;font-variant-numeric:tabular-nums}
+.ann-way{line-height:1.8;font:600 15px/1.9 system-ui;color:#12697c}
+.ann-lesson button.rate.on{color:#006354}
+.pv-flow,.pv-result{font-variant-numeric:tabular-nums}
+.pv-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:15px 0}
+.pv-flow div{background:white;border:1px solid #dfece8;padding:8px 0;display:flex;flex-direction:column;align-items:center;border-radius:9px;font-size:13px}
+.pv-flow strong{font:700 16px/1.65 system-ui}
+.pv-what{color:#628076;font-size:12px;margin-top:3px}
+.pv-result{border-top:1px dashed #b9d5cc;display:flex;flex-wrap:wrap;gap:3px;align-items:center;justify-content:space-between;padding:12px 0 0}
+.pv-result b{font:700 21px/1.4 system-ui,"Microsoft YaHei";color:#007466}
+.ann-modes{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.ann-modes .mode{font-size:14px;padding:7px 10px;background:white;border-radius:9px;border:1px solid #d1e2de;white-space:nowrap;color:#304c55}
+.ann-modes .mode:hover{border-color:var(--green)}
+.ann-modes .mode.on{background:var(--green);color:white;border-color:var(--green);font-weight:600}
+.ann-lead{font-size:14px}
+.ann-axis{display:grid;grid-template-columns:repeat(8,minmax(0,1fr)) 21px;position:relative;padding-top:10px;margin:6px 0 2px}
+.ann-axis:before{position:absolute;content:'';bottom:32px;left:5%;right:12px;height:2px;background:#91afa9}
+.ann-col{min-height:104px;position:relative;display:flex;justify-content:center;align-items:flex-start;min-width:0}
+.ann-time{position:absolute;bottom:0;font-size:14px;line-height:24px;text-align:center}
+.ann-col:after{content:'';position:absolute;height:7px;width:7px;background:#91afa9;bottom:30px;border-radius:50%;pointer-events:none}
+.ann-col.paid:after{background:#11856e}
+.ann-col .payday{padding:0 1px;display:flex;align-items:center;flex-direction:column;position:relative;height:71px;max-width:100%;font:600 14px/26px system-ui;color:#017562}
+.payday span{padding:0 7px;border-radius:6px;background:#e1f4ed}
+.payday:hover span,.payday[aria-pressed=true] span{background:var(--green);color:white}
+.payday i{position:absolute;bottom:0;width:2px;height:32px;background:#108875}
+.payday i:before{content:'';position:absolute;left:-4px;top:-5px;border:solid transparent;border-width:0 5px 9px;border-bottom-color:#108875}
+.ann-col .hold{position:absolute;top:17px;border-radius:7px;font-size:12px;line-height:1.25;text-align:center;background:#fff1d8;padding:6px 8px;color:#936117}
+.ann-col.anchor:after{background:#c0882b}
+.ann-col.anchor .ann-time{color:#9c6718;font-weight:700}
+.axis-end{position:absolute;bottom:22px;right:0;color:#356e62;font:600 20px/20px system-ui;text-align:right}
+.ann-caption{font-size:13px;color:#54736f;margin-top:7px}
+#coin-note{background:#e6f4ef;padding:9px 12px;color:#155f52;border-radius:9px;margin:9px 0 12px;font-size:14px}
+#shift .pv-result{margin-top:13px}
+#shift details{margin:13px 0 0}#shift summary{color:#00796a;font-size:14px}
+#anchorQuiz .feed{margin-bottom:0}
+@media(max-width:1130px){.ann-modes .mode{font-size:13px;padding:6px 8px}.ann-modes{gap:5px}}
+@media(max-width:620px),(min-width:771px) and (max-width:870px),(min-width:991px) and (max-width:1070px){
+ .ann-lesson .ann-card,.ann-why{padding:13px}
+ .ann-lesson h3{font-size:17px}
+ .pv-flow{gap:2px}.pv-flow div{font-size:12px;border-radius:6px}.pv-flow strong{font-size:13px}
+ .pv-what{font-size:0}.pv-what:after{content:'↓';font-size:13px}
+ .ann-eq b{font-size:16px}.ann-way{font-size:13px}
+ .ann-time{font-size:12px}.ann-col .payday{font-size:13px}.payday span{padding:0 4px}
+ .ann-col .hold{padding:4px}.ann-lesson .ann-card .small{font-size:12px}
+ .ann-lesson .ann-card{margin-inline:-3px}
+ .ann-axis{grid-template-columns:repeat(8,minmax(0,1fr)) 15px}
+ .axis-end{font-size:16px}.pv-result b{font-size:18px}
+}
+@media(max-width:410px){.payday span{padding-inline:3px}.pv-flow div{font-size:11px}.pv-flow strong,.ann-col .payday{font-size:12px}.ann-col .hold{padding:4px 2px}.ann-eq b{font-size:15px}.ann-lesson .ann-card,.ann-why{padding:11px}}
+
+/* 第 04 讲 · 金额按列对齐，小屏把 11 期拆为 0–3 与 4–10 两组。 */
+.nv-lesson{font-variant-numeric:tabular-nums;container:values / inline-size}
+.nv-topic{margin-top:24px}
+.nv-topic+.nv-topic{margin-top:30px;padding-top:24px;border-top:1px solid #dee9e9}
+.nv-index{font-size:13px;font-weight:700;letter-spacing:1px;color:#007667}
+.nv-topic h2{margin:6px 0 13px;font-size:20px}
+.nv-topic>p{margin:11px 0;line-height:1.85}
+.nv-card,.nv-target,.nv-tip,.nv-sum,.nv-metric,.nv-paperwork,.nv-recap{padding:16px 19px;border-radius:13px;overflow-wrap:anywhere}
+.nv-target{display:flex;justify-content:space-evenly;align-items:center;gap:10px;background:#e9f6f1;text-align:center;color:#346355;font-size:13px;margin:16px 0}
+.nv-target b,.nv-pass small,.nv-compare b{display:block}
+.nv-target b{font:700 23px/1.48 system-ui;color:#096a5e}
+.nv-pass{font-size:15px;font-weight:600}
+.nv-pass small{font-size:12px;font-weight:400}
+.nv-card{border:1px solid #d6e4e5;background:#f9fbfb;margin:17px 0}
+.nv-lesson .toggle button{font-variant-numeric:tabular-nums}
+.nv-lesson .toggle button.on{background:#007c6e;color:#fff;box-shadow:none}
+.nv-compare{display:grid;grid-template-columns:1fr 1fr;text-align:center;margin:14px 0 0;background:white;border:1px solid #e1eaec;border-radius:10px;padding:13px 0}
+.nv-compare div+div{border-left:1px solid var(--line)}
+.nv-compare span,.nv-equation span,.nv-label{font-size:13px;color:#526a73}
+.nv-compare b{font-size:18px;line-height:1.45}
+.nv-equation{padding:9px 0}
+.nv-equation>div,.nv-result{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;padding:5px 0;gap:2px 10px}
+.nv-equation b{font-size:14px;font-weight:600;letter-spacing:.15px}
+.nv-verdict{border-radius:10px;padding:12px 15px;background:#e6f5ef;color:#12604f}
+.nv-verdict.below{background:#fff0e5;color:#8a4024}
+.nv-verdict b{font-size:16px}
+.nv-verdict p,.nv-card p:last-child{margin:3px 0 0}
+.nv-verdict p,.nv-tip,.nv-metric p,.nv-card p,.nv-recap{font-size:14px}
+.nv-tip,.nv-recap{background:#eef5fc;color:#30586a;padding:12px 15px;margin-top:14px}
+.nv-sum{color:#126356;background:#eaf7f3;padding:13px 17px}
+.nv-topic details{font-size:14px}
+.nv-topic summary{color:#126c63}
+.nv-cash{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:14px}
+.nv-cash div{text-align:center;border-radius:9px;background:#e6f4ef;color:#116653;padding:7px 0}
+.nv-cash small,.nv-period span{display:block;font-size:13px}
+.nv-cash b{font:700 16px/1.6 system-ui}
+.nv-cash .paid-out{color:#a54822;background:#ffede0}
+.nv-label{margin:6px 0 11px}
+.nv-result{border-top:1px dashed #d1dfdf;padding:12px 0 4px;font-size:14px}
+.nv-result b{color:#075f55;font-size:17px}
+.nv-linkline{font-size:14px;color:#53707d;margin-bottom:13px}
+.nv-metric{border:1px solid #dce7e8;margin-bottom:12px}
+.nv-metric>.between{font-size:16px;gap:5px}
+.nv-metric strong{font-size:19px}.nv-lesson .nv-minus .nv-metric strong,.nv-lesson .nv-result.nv-minus b{color:#a14926}
+.nv-metric p:last-child{margin-bottom:0}
+.nv-calc{font-size:15px;background:#f1f6f6;padding:7px 13px;border-radius:7px;color:#214f55;font-weight:600}
+#nvPaper{scroll-margin-top:72px}
+.nv-axis{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));margin-top:17px;gap:3px}
+.nv-period{border:1px solid transparent;padding:7px 0;text-align:center;border-radius:7px}
+.nv-period span{color:#3d5864;margin-bottom:3px}
+.nv-period b{display:block;font:650 13px/1.8 system-ui}
+.nv-period.outflow{color:#ad4721;background:#fff0e5}
+.nv-period.inflow{color:#036153;background:#e1f4eb}
+.nv-axis[data-focus="1"] .single,.nv-axis[data-focus="2"] .series{border-color:currentColor}
+.nv-axis[data-focus="1"] .series,.nv-axis[data-focus="1"] .at-zero,.nv-axis[data-focus="2"] .single,.nv-axis[data-focus="2"] .at-zero{background:#eff3f4;color:#627982}
+.nv-axis[data-focus="2"] [data-year="3"]{background:#fff0cd;color:#7c4b0d;border-color:#daaf60}
+.nv-phase{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:13px 0 10px;padding-top:15px;border-top:1px solid var(--line)}
+.nv-phase span{background:#e4f4ed;color:#0d705e;border-radius:6px;font-size:12px;padding:3px 9px}
+.nv-phase b{font-size:16px}
+#nvWork .step{font-size:14px}
+#nvAnchor,.nv-paperwork{background:white;border-radius:10px;border:1px solid var(--line);padding:14px;font-size:14px}
+.nv-paperwork b{color:#12675e}
+#nvNext{margin-top:19px}
+@container values (max-width:550px){
+ .nv-card,.nv-metric{padding:13px}
+ .nv-axis{display:flex;flex-wrap:wrap;gap:4px}
+ .nv-period{width:calc((100% - 12px)/4)}
+ .nv-period.series{width:calc((100% - 24px)/7)}
+ .nv-period b{font-size:12px}
+ .nv-cash{gap:3px}
+ .nv-cash b{font-size:14px}
+ .nv-cash small{font-size:11px}
+ .nv-topic h2{font-size:18px}
+ .nv-lesson .toggle button{font-size:13px;padding:6px 9px}
+ .nv-target{gap:5px;padding:12px 5px}
+ .nv-compare b,.nv-result b{font-size:16px}
+ .nv-equation>div{flex-direction:column;gap:1px}
+ .nv-compare span{font-size:12px}
+ .nv-verdict{padding:12px}
+ .nv-lesson .nv-topic>p,.nv-lesson details{font-size:14px}
+ .nv-sum{font-size:14px}
+ .nv-metric strong{font-size:17px}
+ .nv-lesson td,.nv-lesson th{font-size:12px;padding:7px 6px}
+}
+@container values (max-width:350px){
+ .nv-cash b{font-size:12px}
+ .nv-target b{font-size:19px}
+ .nv-pass{font-size:13px}
+ .nv-lesson .toggle button{font-size:12px;padding:6px}
+ .nv-card{padding:11px}
+ .nv-tip,.nv-sum{padding:11px}
+ .nv-lesson td,.nv-lesson th{padding:6px 4px}
+ .nv-compare span{font-size:11px}
+ .nv-lesson .nv-topic{overflow-wrap:anywhere}
+}
+/* 回收期与 IRR：复用第 04 讲版式。 */
+.rt-course .nv-topic>p,.rt-course .rt-eq{overflow-wrap:anywhere}
+.rt-course .nv-tip{margin-bottom:12px}
+.rt-story{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:18px 0 12px;position:relative}
+.rt-story div{border-radius:10px;border:1px solid #e1e9e9;text-align:center;padding:12px 2px;background:#f9fbfb}
+.rt-story small,.rt-compare small{font-size:13px;color:#4d6774}
+.rt-story b{font:700 23px/1.55 system-ui;color:#91421e;display:block}
+.rt-story span{display:block;font-size:13px}
+.rt-story div:nth-child(3){background:#fff4e4;border-color:#f5d9ae}
+.rt-story div:last-child{background:#e7f6f0;border-color:#bfe6d6}
+.rt-story div:last-child b{color:#046d5a}
+.rt-quiz,.rt-compare{border:1px solid #d7e6e9;border-radius:12px;padding:14px 16px;margin:14px 0;background:#f5f9fc}
+.rt-quiz .row{margin-top:11px;gap:8px}
+.rt-quiz button.chosen,#irrPresets button[aria-pressed=true]{border-color:var(--green);box-shadow:0 0 0 1px var(--green);color:#006456;background:#e9f8f3}
+.rt-quiz .feed{padding:9px 12px;margin:12px 0 0}
+.rt-compare{display:grid;grid-template-columns:1.3fr 1fr;text-align:center;background:#fff;gap:8px;margin:14px 0}
+.rt-compare div+div{border-left:1px solid #dce4e6}
+.rt-compare b{display:block;font-size:16px;color:#005c55}
+.rt-eq,.rt-rowcalc{background:#f0f5f6;border-radius:10px;padding:12px 15px;margin:10px 0;font-size:14px;line-height:1.85;color:#244a54}
+.rt-eq{font-weight:550}
+.rt-rowcalc{background:white;border:1px solid #e0e8ea}
+.rt-rowcalc p,.rt-ledger .rt-rowcalc p:last-child{margin:3px 0 0}
+.rt-rowcalc b,.rt-eq b,.rt-formula,.rt-ledger .readout{color:#006957}
+.rt-formula,.rt-ledger .readout{display:block;margin:3px 0;font-weight:700;font-size:16px;line-height:1.8}
+.rt-result{background:#e4f5ed;border-radius:10px;padding:12px 15px;margin-top:12px;color:#17574d;font-size:14px;overflow-wrap:anywhere}
+.rt-result>b:first-child{display:block;margin-bottom:2px}
+.rt-hint,.rt-curvelab .rt-hint,.rt-interp .rt-hint{font-size:13px;color:#546c77;line-height:1.7}
+.rt-result+.rt-hint{margin:9px 0 0}
+.rt-table{background:white;margin:12px 0 9px}
+.rt-table table{width:100%;table-layout:fixed;font-size:14px;font-variant-numeric:tabular-nums}
+.rt-table th,.rt-table td{padding:6px 8px;text-align:right;line-height:1.6;white-space:nowrap}
+.rt-table td{font-size:14px}
+.rt-table th:first-child,.rt-table td:first-child{width:17%;text-align:center}
+.rt-table th:nth-child(2){width:24%}
+.rt-table tr{cursor:pointer}
+.rt-table button{min-width:42px;min-height:28px;color:#185d77;border-radius:6px;font-size:14px}
+.rt-table .inspecting button{background:#135d74;color:white;font-weight:700}
+.rt-table .inspecting,.rt-table tbody tr:hover{background:#eef6fc}
+.rt-table td.needed,.rt-gap{background:#fff0d7;color:#944419;font-weight:700}
+.rt-table td.used,.rt-inc{background:#dbf4e9;color:#006450;font-weight:700}
+.rt-gap,.rt-inc{display:inline-block;padding:0 3px;border-radius:4px;margin-top:4px;font-weight:550}
+.rt-table .crossed td:last-child{font-weight:bold;color:#007568}
+.rt-course .step>span{overflow-wrap:anywhere}
+.rt-detail{display:block;border-radius:8px;padding:10px 13px;background:#f0f6f7;color:#174853;margin:8px 0;line-height:1.85;font-size:14px;font-weight:600}
+.feed .rt-detail{background:#fff}
+.rt-plot{margin:8px auto 0;max-width:680px}
+.rt-plot svg{display:block;width:100%;height:auto}
+.rt-curvelab #irrTrial{font:700 22px/1.4 system-ui;color:var(--green)}
+#irrPresets{gap:9px;margin:7px 0 15px}
+#irrResult{font-weight:600}
+#irrRange{margin-top:4px;min-height:26px}
+.rt-meter>div:first-child,.rt-meter>div:last-child{display:flex;justify-content:space-between;color:#485e67;font-size:13px;font-weight:600}
+.rt-track{background:#d5884a;height:12px;border-radius:8px;position:relative;margin:9px 0}
+.rt-track span{height:100%;position:relative;display:block;background:#078271;border-radius:8px 0 0 8px}
+.rt-track span:after{content:"";position:absolute;right:-2px;top:-4px;height:20px;border-right:3px solid #263e48}
+.rt-interp .between{padding-top:12px;margin-top:14px;border-top:1px solid var(--line)}
+.rt-interp .toggle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.rt-interp .toggle button{padding:7px 0}
+.rt-meter{background:white;border:1px solid #d9e7e8;padding:12px 15px;border-radius:10px}
+@container values (max-width:500px){
+ .rt-story{gap:3px}
+ .rt-story div{padding:8px 0}
+ .rt-story b{font-size:18px}
+ .rt-story span,.rt-story small{font-size:12px}
+ .rt-compare{grid-template-columns:1.8fr 1fr;padding:12px 5px}
+ .rt-compare b,.rt-compare small,.rt-quiz .btn{font-size:13px}
+ .rt-quiz{font-size:14px;padding:12px}
+ .rt-ledger .rt-table th,.rt-ledger .rt-table td{padding:6px 4px;font-size:13px}
+ .rt-table button{min-width:32px}
+ .rt-course .rt-hint{font-size:12px}
+ .rt-rowcalc,.rt-result,.rt-eq,.rt-detail{padding:10px 12px}
+ .rt-formula,.rt-ledger .readout{font-size:14px}
+ .rt-plot{margin-inline:-6px}
+ .rt-interp .toggle button{font-size:12px;padding:6px 1px}
+ #irrPresets{gap:6px}
+ #irrPresets button{padding:7px 9px}
+}
+@container values (max-width:335px){
+ .rt-ledger .rt-table th,.rt-ledger .rt-table td{padding:6px 3px;font-size:12px}
+ .rt-story span{font-size:11px}
+ .rt-story b{font-size:16px}
+ .rt-result,.rt-eq,.rt-detail{font-size:13px}
+ .rt-compare small{font-size:12px}
+ .rt-table th:first-child,.rt-table td:first-child{width:15%}
+ .rt-table th:nth-child(2){width:23%}
+ .rt-interp .toggle button{font-size:12px;padding:6px 0}
+ #irrPresets button{padding:7px 8px;font-size:12px}
+}
+
+/* 例题先给完整题干；讲解和训练共用同一组题面。 */
+.exline .ex-prompt{background:#f4f8fa;padding:12px 15px;border-radius:10px;color:#203f4b;line-height:1.85;margin:10px 0}
+.ex-prompt b{color:#006b60;margin-right:10px}
+#irrCases{scroll-margin-top:72px}
+.case-card.exline{margin:14px 0 0;padding:0;border:0}
+#irrCases .case-card+.case-foot{margin:12px 0 23px}
+.case-foot+.case-card{border-top:1px solid #d8e3e5;padding-top:23px;margin-top:24px}
+.case-kicker{color:#3b6470;font-size:13px;font-weight:650;margin-top:2px}
+.case-card h2{margin:5px 0 12px;font-size:20px;line-height:1.55}
+.case-prompt{font-variant-numeric:tabular-nums;letter-spacing:0;font-weight:400;line-height:1.88;color:#183748;overflow-wrap:anywhere}
+.case-prompt .case-story,.case-prompt .case-given{margin:10px 0 13px}
+.case-cash{border:1px solid #d9e7ea;border-radius:12px;background:#f5f9fa;margin:14px 0}
+.case-legend{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;padding:9px 12px;border-bottom:1px solid #dbe7ea;font-size:13px;font-weight:600;line-height:1.6;color:#2b515c}
+.case-legend span{font-weight:400;color:#506876}
+.case-years{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:11px 0;text-align:center;line-height:1.5}
+.case-years div+div{border-left:1px solid #d8e5e7}
+.case-years span{color:#425e6b;display:block;font-size:13px;white-space:nowrap}
+.case-years b{display:block;font-size:19px;margin-top:4px}
+.case-years .out{color:#a14322}.case-years .in{color:#007060}
+.case-ask{background:#edf7f4;border-radius:12px;padding:13px 16px;margin:13px 0;line-height:1.8}
+.case-ask>b{color:#006556}
+.case-ask ol{margin:4px 0 0;padding:0 0 0 1.4em;list-style:decimal}
+.case-ask li+li{margin-top:6px}
+.case-ask li::marker{font-weight:600;color:#006556}
+.case-sol:not(:empty){border-top:1px solid #dce7e9;margin-top:12px}
+.case-sol .step{line-height:1.85}
+.case-foot details,.case-card details{margin:10px 0}
+.case-card .btn{margin-top:2px}
+.case-foot .btn{color:#135e63}
+.quiz .case-prompt{font-size:15px;margin:16px 0}
+@media(max-width:560px){
+ .case-prompt,.quiz .case-prompt{font-size:14px}
+ .case-card h2{font-size:18px}
+ .case-legend{font-size:12px;padding:8px 9px}
+ .case-years span{font-size:11px}
+ .case-years b{font-size:15px}
+ .case-ask{padding:12px 13px}
+ .case-years{padding:9px 0}
+}
+@media(max-width:355px){
+ .case-years{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}
+ .case-years div:nth-child(4){border:0}
+}
+</style></head>
+<body>
+<div class="veil" onclick="document.body.classList.remove('open')"></div>
+<aside id="sidebar"></aside>
+<header class="mobile between"><button class="menu" aria-label="打开菜单" onclick="document.body.classList.add('open')"><svg viewBox="0 0 24 24" width="20" stroke="currentColor" stroke-width="2"><path d="M3 6H21M3 12H21M3 18H21"/></svg></button><button onclick="go('home')"><b>工程经济学</b> · 期末速通</button><button class="txt" onclick="pop('table')">查系数</button></header>
+<main><div id="app"></div><div class="footer">工程经济学 · 闭卷复习　 /　 本地离线版</div></main>
+<dialog id="modal" aria-labelledby="dt"></dialog><div class="print" id="print"></div>
+<script>
+'use strict';
+const topics=['概论','评价要素','资金等值','单方案','多方案','不确定性','Excel 操作','Excel 财务'];
+const letters='ABCD',bank=[],calc=[],mock=[],byId={};
+function q(g,unit,src,title,variants,key,why,isExam=false){
+ const list=isExam?mock:bank,id=(isExam?'M':'Q')+(list.length+1);
+ const obj={id,g,unit,src,title,opts:variants.split('|'),key:letters.indexOf(key),why,pts:3};
+ list.push(obj);byId[id]=obj;
+}
+const qraw=`0/9/第1章 P26–31/工程经济分析要回答的两个核心问题是什么？/项目能不能编程、如何部署|资金从哪来、如何记账|项目是否值得做、多个方案哪个更好|产品如何宣传、如何定价/C/先看单个方案有没有经济性，再在可比方案中选优。
+0/9/第1章 P51/两台设备一个用 4 年、另一个用 6 年，直接比较各自全期总支出，首先忽略了什么？/时间可比性|技术先进性|企业规模|折旧方法/A/先统一比较期，或在可比服务条件下比较年值。
+0/9/第1章 P26/课件如何概括技术和经济的关系？/经济只能制约技术|技术只会增加成本|两者相互独立|相互促进，同时相互制约/D/技术进步能推动经济，技术开发也需要经济支持。
+0/9/第1章 P46/课件把哪一著作的出版作为工程经济学产生的标志？/《财务工程》|《铁路布局的经济理论》|《工程经济学原理》|《资本论》/B/1887 年惠灵顿的《铁路布局的经济理论》；格兰特 1930 年的著作奠定经典基础。
+0/9/第1章 P48、51/比较两个工程方案，下面哪一做法先满足了可比性原则？/只看初始报价|甲用现价、乙用十年前价格|统一服务需求、费用范围、价格和时间基准|只选技术最复杂的项目/C/先确保比较对象口径相同，才谈谁更省钱。
+1/9/第2章 P5/用「成果 − 劳动耗费」表示经济效果，属于？/比值表示法|差额表示法|差额比值法|指数法/B/有减号直接作差；成果除以耗费才是比值。
+1/9/第2章 P14–16/哪一项属于无形资产？/库存材料|机器设备|应收账款|商标权/D/存货、应收账款属流动资产；机器设备属固定资产。
+1/9/第2章 P24、63/总成本费用 120 万，含折旧 10 万、摊销 3 万、利息 7 万，其余均是经营成本。经营成本多少万元？/100|110|103|120/A/经营成本 = 总成本费用 − 折旧 − 摊销 − 利息 = 100。
+1/9/第2章 P25–28/在相关产量范围内，总固定成本不变，产量翻倍时单位固定成本会怎样？/翻倍|不变|减半|变为零/C/每件分摊额 = 固定总额 ÷ 产量。固定说的是总额。
+1/9/第2章 P29–30/多接一单使总成本从 8000 元增至 8070 元，这一单的边际成本是？/8000 元|70 元|8070 元|无法判断/B/边际看增量：多做一单额外花了 70 元。
+1/9/第2章 P31–32/一台闲置服务器改作内部测试，放弃了互斥的两种出租机会，年净收益分别为 5 万、8 万。其年机会成本为？/0 万|5 万|8 万|13 万/C/选了内部使用，就放弃了其他用途里最好的那个，不是把它们全加起来。
+1/9/第2章 P33/已付且不可收回的前期调研费，对今天是否继续开发而言属于？/沉没成本|未来成本|边际收入|机会收益/A/今天怎么选都换不回这笔钱，不应把它算作继续开发的新增成本。
+1/9/第2章 P34、74/会计利润 18 万，另有隐性成本 6 万。经济利润是？/24 万|18 万|6 万|12 万/D/经济利润 = 会计利润 − 隐性成本。
+1/9/第2章 P42–43/设备原值 12000 元，残值 500 元，使用 5 年。直线法每年折旧额？/2400 元|2300 元|2500 元|11500 元/B/可折旧额 = 12000 − 500，再除以 5。
+1/9/第2章 P44–49/哪种折旧法使用「年初账面净值 × 2 ÷ 使用年限」作为前期年折旧额？/工作量法|直线法|双倍余额递减法|年数总和法/C/年数总和法的基数固定为原值减残值，变化的是折旧率。
+1/9/第2章 P48–49/原值 50 万、残值率 4%、寿命 5 年，年数总和法第 1 年折旧多少万元？/16|20|9.6|10/A/可折旧额 48，分母 5+4+3+2+1=15，第 1 年计 48×5/15=16。
+1/9/第2章 P54–57/按课件的一般计税例题，已知销项税额 13 万、当期可抵扣进项税额 8 万，无其他调整。应计增值税额为？/13 万|8 万|21 万|5 万/D/本题按销项减可抵扣进项计算。不要把增值税和以应纳税所得额为基础的所得税混淆。
+1/9/第2章 P69、78/盈利且有足够应税所得，其他条件不变，采用加速折旧对前期通常有何影响？/折旧成为新的现金支出|所得税减少、税后净现金流增加|税前利润增加|不影响所得税/B/折旧本身不是现金流，但多提折旧降低前期应税利润，影响税款支付。
+1/1/第2章 P77–82/从项目视角，当年收到货款 80 万、支付经营费 30 万、计提折旧 12 万，无其他收支。净现金流是多少万元？/38|62|50|110/C/现金只看实收实付：80 − 30 = 50。折旧不再扣一次。
+1/1/第2章 P79–81/现金流图的三个基本要素是？/大小、方向、作用点|成本、利润、税率|期限、汇率、折旧|投资、利息、残值/A/箭头长短表示金额大小，朝向表示流入或流出，位置表示发生时点。
+2/1/第4章 P13–16/本金 10000 元，年利率 10%，5 年后单利、年复利的本利和分别为？/15000、15000|16105.10、15000|15000、16105.10|15000、16000/C/单利每年只按原本金计息；复利是 10000×1.1⁵。
+2/1/第4章 P19–27/名义年利率 r，按月复利，半年的有效利率是？/r÷2|(1+r/12)⁶−1|(1+r/2)⁶−1|(1+r/12)¹²−1/B/半年经历 6 次计息，每次用 r/12。
+2/1/第4章 P28–29/名义年利率 8%，按季度复利，有效年利率最接近？/8%|2%|8.16%|8.24%/D/(1+8%/4)⁴−1≈8.2432%，多次计息使有效年利率高于正的名义利率。
+2/1/第4章 P34–35/资金等值的三个关键因素是？/金额、发生时间、利率|本金、折旧、税率|收入、利润、成本|利息、利率、利润/A/等值不表示数字一样；要指定把哪笔钱按什么利率搬到什么时候。
+2/2/第4章 P37–40/利率为正，5 年后必须有 100 万元，求今天一次存多少。应以 100 乘哪个系数？/(F/P,i,5)|(A/F,i,5)|(P/F,i,5)|(P/A,i,5)/C/求今天 P，已知未来一笔 F，未知量写在斜杠左边。
+2/2/第4章 P45–47/每年末存 2 万元，已知利率，计算第 5 年末的本利和应查？/P/A|F/A|A/P|A/F/B/已知每期等额 A，求终点 F，所以是 F/A。
+2/2/第4章 P47、63/5 年后偿还 100 万元，年复利 6%，每年末等额存款，查表 A/F=0.1774。年存款应为？/17.74 万|20 万|23.74 万|74.73 万/A/这是偿债基金。100×0.1774=17.74，利息会帮你凑到目标。
+2/2/第4章 P53–55/已知贷款本金 P，求每年末等额还款 A。哪项与所需系数互为倒数？/F/P|A/F|F/A|P/A/D/所需 A/P 是资本回收系数，它和 P/A 互为倒数。
+2/3/第4章 P49–50、58/同一比较时点、相同金额和笔数、正利率下，即付年金现值与普通年金现值之比为？/1/(1+i)|1+i|i|n/B/每笔都早一期，换到相同基准点时，价值多一个 1+i。
+2/3/考试说明 P13–14/第 3 到第 7 年末各收 200 元，先用 P/A 折算。期数和相对现值所在时点分别为？/4 期、t=2|5 期、t=3|5 期、t=2|7 期、t=0/C/3、4、5、6、7 共 5 笔，相对现值落在第一笔的前一期。
+2/3/第4章 P65/每年末永续发放 10 万元奖学金，首笔在 1 年后，i=5%。现在需本金多少万元？/200|210|50|10/A/本金每年产生的利息刚好够发奖金，P=10÷0.05=200。
+2/3/考试说明 P10–14/第 4 年末起每年永续收 A，i>0。今天的现值为？/A/i|(A/i)(P/F,i,4)|A(P/A,i,4)|(A/i)(P/F,i,3)/D/永续现值 A/i 在 t=3，再搬回 0 期。`;
+
+const more=`3/4/第5章 P26–33/若项目 NPV=0，最准确的说法是？/恰好达到基准收益率|完全没有收入|一定亏损|基准收益率一定是零/A/已在折现时计入基准收益要求，零表示没有额外盈余。
+3/4/第5章 P41–44/净现值率 NPVR 的分母是？/全部收入现值|经营成本现值|全部投资的现值|第一年净现金流/C/把每次投资折到零期，按正额求和。NPVR 衡量每单位投资现值创造的超额收益现值。
+3/4/第5章 P47–53/计算期 n 已知，怎样由 NPV 得 NAV？/除以 n|乘 A/P|乘 P/A|乘 F/P/B/净年值是把净现值等值摊回每个年末，不是简单取平均。
+3/4/第5章 P80–81/净现值指标的特点是？/无需确定基准收益率|只看回收期内的效果|直接衡量单位投资效率|考虑了计算期内各年的经济效果/D/NPV 反映整个计算期的超额价值总量，单位投资效率看 NPVR。
+3/5/第5章 P11–15/0 至 3 年净现金流为 −100、30、50、40，静态回收期为？/2 年|2.5 年|3 年|1.5 年/B/第 2 年末还差 20，第 3 年流入 40，故 2+20/40。
+3/5/第5章 P16–22/列表计算动态投资回收期，应该在哪一行寻找由负转为非负的年份？/净现金流|累计净现金流|折现系数|累计折现净现金流/D/先逐笔折现，再累计。动态分母也要用当年的折现值。
+3/5/第5章 P15、22/静态、动态回收期法都存在的缺点是？/忽略回收期以后的现金流|都不折现|均需先求 IRR|不考虑初始投资/A/动态方法考虑了时间价值，但也只关注何时回本。
+3/6/第5章 P66–69/内部收益率是使哪一个式子成立的折现率？/销售收入为零|投资额为零|净现值为零|利润率为零/C/NPV(IRR)=0。算 IRR 本身不用预先给定基准收益率，判断可行性时才比较。
+3/6/第5章 P72–73/对常规项目，以下哪组试算点满足课件的 IRR 插值要求？/10% 与 18%，净现值一正一负|10% 与 14%，净现值先正后负|10% 与 12%，净现值均正|10% 与 15%，净现值均负/B/左低右高，净现值一正一负，利率间距不超过 5 个百分点。
+3/6/第5章 P84–85/NPV(15%)=165，NPV(17%)=−21，线性插值估算 IRR 位于？/低于 15%|15%～16%|16%～17%|高于 17%/C/15%+165÷(165+21)×2%≈16.77%，靠近净现值绝对值较小的一端。
+3/6/第5章 P79/非常规项目现金流多次变号，求 IRR 时应注意什么？/可能有多个 IRR|必然只有一个 IRR|IRR 等于 0|不用折现/A/多次变号时可能有多个根或没有合适的根，不能机械套用常规判据。
+3/9/第5章 P86–88/按课件，正常年份年利润总额除以项目总投资，表示什么？/净现值率|资本金利润率|投资利税率|投资收益率/D/资本金利润率的分母才是资本金；投资利税率还要计入税金。
+4/7/第6章 P6–9/互斥方案的含义是？/所有方案一起上|至多选一个|必须选投资最高的|各方案效果可直接加总/B/选了一个就放弃其他。若可不做且都不可行，可全部放弃。
+4/7/第5章 P57–63/产出相同、寿命相同且都可行，只有费用数据。应优选？/费用现值最大的|初始投资最小的|经营成本最高的|费用现值最小的/D/费用用正额口径，考虑全部成本与回收后取小。单凭费用不能判断盈利性。
+4/7/第6章 P17–24/两个可行的同寿命互斥方案，按大投资减小投资，差额净现值为正。应选？/大投资方案|小投资方案|IRR 较高者|都放弃/A/增量部分也达到要求，说明多花的钱值得。不能仅比较两个项目各自的 IRR。
+4/7/第6章 P31–34/等产量方案多投 60 万，每年节约经营费 12 万。静态差额回收期是？/0.2 年|4 年|5 年|6 年/C/用追加投资除以每年节约额，即 60÷12=5。
+4/7/第6章 P37–42/寿命 6 年和 8 年的项目，最小公倍数法的共同计算期及各项目实施轮数是？/14 年，2、2 轮|24 年，4、3 轮|48 年，8、6 轮|8 年，1、1 轮/B/取最小公倍数 24；要求能按相同经济条件重复实施。
+4/7/第6章 P47–56/资金受限且项目不可拆分，NPVR 从大到小的贪心法有什么局限？/一定无法计算|不能折现|一定过度投资|可能遗漏总 NPV 更高的组合/D/类似 0–1 背包。可枚举不超预算的可行组合比较总 NPV。
+4/7/第6章 P58–59/不同地点可同时开工，每个地点的备选设计只能选一个。属于？/混合型方案|完全独立方案|全部互斥方案|单一方案/A/组间独立，组内互斥。
+5/9/第7章 P15–24/不计税，固定成本 6000 元，单价 50 元，单位变动成本 30 元，盈亏平衡销量为？/120 件|200 件|300 件|600 件/C/每件能贡献 20 元，6000÷20=300 件即可覆盖固定成本。
+5/9/第7章 P25–31/设计产能相同且其他条件不变，盈亏平衡产量越低，意味着？/更容易亏损|抗销量下降能力越强|一定利润为零|单价一定更低/B/越早达到保本点，能够承受的销量下降空间越大。
+5/9/第7章 P35–37/两种打印方案的总成本分别为 600+0.1Q 与 200+0.3Q。在哪个打印量成本相同？/1000|1500|4000|2000/D/令两条成本线相等，400=0.2Q，得 2000。
+5/9/第7章 P41–46/单因素敏感性分析如何进行？/只改变一个因素，其他因素不变|所有因素同时改变|只算初始投资|只考虑概率最大的一项/A/相当于控制变量实验，观察某一输入变化对评价指标的影响。
+5/9/第7章 P50–56/同尺度相对变动下，某因素对 NPV 的曲线最陡，能推出什么？/最可能发生|没有风险|指标对它最敏感|必定使项目不可行/C/看斜率绝对值。敏感程度不等于发生概率。
+6/8/Excel 基础 P17–22/把公式 =$B3+C$2 向右、向下各复制一格，结果是？/=$B4+D$2|=$C4+D$3|=$B3+C$2|=$B4+C$3/A/$ 在谁前面就锁谁。B 列和第 2 行固定，其他跟着走。
+6/8/Excel 基础 P42–45/在 C2 写累计求和，向下填充至 C10，要求始终从 B2 累加至当前行。怎样写？/=SUM(B2:B2)|=SUM($B$2:$B$2)|=SUM($B$2:B2)|=MAX(B2:B10)/C/锁住起点，不锁终点；下一行就变成 SUM($B$2:B3)。
+6/8/求解器 P3–5、13–15/已知公式，想反求一个利率使 NPV 恰为 0，最直接的工具是？/条件格式|单变量求解|排序|分列/B/目标单元格为 NPV，目标值为 0，可变单元格为利率。
+6/8/求解器 P13–15、23–25/预算约束下选项目，每项只能做或不做。规划求解中是否选中应设为什么变量？/任意实数|非负连续变量|任意整数|0–1 二进制变量/D/目标、可变单元格、约束三个部分；做或不做用 1 或 0。
+7/8/Excel 实践 P7–8/B2 是 0 期现金流，C2:H2 是第 1～6 期末现金流。贴现率为 12%，净现值公式是？/=NPV(12%,B2:H2)|=B2+NPV(12%,C2:H2)|=NPV(12%,C2:H2)|=IRR(B2:H2)/B/NPV 会把第一个值折现一期，所以 0 期要在外面单加。
+7/8/Excel 实践 P23–24/B2:G2 是第 0～5 期现金流。哪一式计算内部收益率？/=IRR(C2:G2)|=NPV(10%,B2:G2)|=IRR(B2:G2)|=PMT(B2:G2)/C/IRR 要从 0 期按顺序放入，至少一正一负，时间等间隔。
+7/8/Excel 实践 P25–27/每年年初等额存入，FV 函数最后一个参数 type 填什么？/1|0|−1|年数/A/期初填 1，期末填 0 或省略。
+7/8/Excel 实践 P28–29/初始投出 1000 万，此后每月末等额收回 100 万。名义年利率 12%，按月计息。求动态回收月数用哪一式？/=NPER(12%,100,1000)|=NPER(12%,100,-1000)|=PMT(1%,100,-1000)|=NPER(12%/12,100,-1000)/D/月份配月利率；支出与收入符号相反；等额才适合 NPER。
+7/8/Excel 实践 P13–15/贷款 50 万，年名义利率 5.5%，按月计息，20 年每月末等额还款，求每月还款的正数金额？/=PV(5.5%,20,-50)|=PMT(5.5%/12,240,-50)|=FV(5.5%,20,-50)|=PMT(5.5%,240,-50)/B/按月计息用 5.5%÷12，期数为 20×12。输入单位是万元，输出也是万元。`;
+const examraw=`0/9/第1章 P51/两套软件分别服务 100 人和 1000 人，评估费用前，首先要统一什么？/开发语言|项目名称|满足的服务需求|供应商数量/C/先统一功能、规模等需求条件，才有比较费用的意义。
+1/9/第2章 P14–16/以下属于流动资产的是？/库存备件|专利权|厂房|土地使用权/A/存货是流动资产；专利权与土地使用权属于无形资产。
+1/9/第2章 P42–43/设备原值 50 万，预计净残值率 4%，使用 6 年，直线法年折旧是多少万元？/8.33|8|7.5|2/B/每年折旧 50×(1−4%)÷6=8。
+1/1/第2章 P77–81/下列哪项本身不是项目当期的现金流出？/支付货款|购入设备付款|支付工资|计提折旧/D/计提折旧是价值分摊，不是再次付钱。
+2/1/第4章 P18–23/名义年利率 12%，半年复利一次，有效年利率是多少？/12%|6%|12.36%|12.68%/C/每半年 6%，全年 (1.06)²−1=12.36%。
+2/2/第4章 P45/每年末等额存入，要求第 n 年末恰好攒到 F，求每笔存款应使用哪个系数？/A/P|P/A|F/A|A/F/D/已知未来目标 F，求每期 A。
+3/5/第5章 P4–7/以下哪项是静态评价指标？/静态投资回收期|内部收益率|费用年值|净年值/A/静态不折现；其余三项都考虑时间价值。
+3/6/第5章 P35–38/项目仅有初始投资和后续正净流入，其他条件不变，折现率上升时 NPV 会怎样？/升高|下降|不变|必然等于零/B/后面的正现金流折到今天更少，初始投资不变。
+4/7/第6章 P26–27/两个可行的等寿命互斥方案，常规增量现金流按大投资减小投资。差额内部收益率高于基准时应选？/小投资|回收额更小者|全部拒绝|大投资/D/增量收益足以支持追加投资。不是比较各自的 IRR。
+5/9/第7章 P22–26/不计税，固定成本 10 万元，单价 80 元，单位变动成本 30 元。保本销量为多少件？/1250|3333|2000|10000/C/100000÷(80−30)=2000，先把万元换成元。
+5/9/第7章 P56/敏感性分析本身通常未回答什么问题？/哪个因素影响大|因素变动发生的概率|净现值对成本是否敏感|何时达到临界值/B/它描述变化的影响，并不直接给出发生概率。
+6/8/Excel 基础 P17–22/将公式 =B3*$C$1 向下复制两行，结果是？/=B5*$C$1|=B5*$C$3|=B3*$C$1|=D3*$C$1/A/B3 的行号加 2；$C$1 行列均锁定。`;
+function parseQuestions(data,ex){
+ for(const row of data.split('\n')){
+  const parts=row.match(/^(\d)\/(\d)\/([^/]+)\/(.+？)\/(.*)\/([ABCD])\/(.*)$/);
+  if(!parts)throw Error(row);
+  const [,g,u,src,title,opts,key,why]=parts;q(+g,+u,src,title,opts,key,why,ex)
+ }
+}
+parseQuestions(qraw+'\n'+more,false);parseQuestions(examraw,true);
+function problem(unit,src,name,title,hint,fields,steps,ex=false){
+ let list=ex?mock:calc,id=(ex?'M':'C')+(list.length+1);
+ fields=fields.map(([label,ans,suffix='',tol=.02,pt=0])=>({label,ans,suffix,tol,pt}));
+ const obj={id,unit,src,name,title,hint,fields,steps,pts:fields.reduce((s,f)=>s+f.pt,0)};
+ list.push(obj);byId[id]=obj
+}
+const p=problem;
+// 课堂例题与独立训练使用同一份题干；收支按时间顺序，第一笔发生在今天。
+const irrStories={
+ C13:{
+  heading:'朋友开饭馆，借给他 10 万元划算吗？',
+  text:'朋友想开一家饭馆，今天向你借 10 万元。他承诺前 4 年每年末还你 3 万元，第 5 年末再还 5 万元，之后两清。如果不借给他，你可以把这 10 万元存到第 5 年末。假设存款年利率为 10%，每年计息一次，利息留在银行继续生息，朋友也会按时还款。',
+  owner:'你',cash:[-10,3,3,3,3,5],
+  given:'按 15% 折现，净现值是 +1.05 万元；按 20% 折现，净现值是 −0.224 万元。',
+  ask:['先算存银行 5 年能赚多少利息。再按 10% 算借款的净现值（NPV）：和存银行相比，借给朋友按今天的钱算多赚还是少赚？差多少？','根据两次试算结果，用直线插值法估算内部收益率（IRR）。它达到 10% 了吗？按题设该不该借？'],
+  hint:'10% 是存银行能得到的年回报，也是最后要比较的标准。15% 和 20% 只是用来找答案的两个试算利率，不是朋友承诺付的利息。',
+  check:'在纸上写出两种判断。下方只核对你估算的内部收益率。',
+  action:'练习饭馆借款题'
+ },
+ C14:{
+  heading:'花 100 万元买设备，年回报能达到 15% 吗？',
+  text:'一家工厂今天花 100 万元买设备，预计使用 5 年。扣完每年的运营费用后，第 1 到第 5 年末依次净收 20、30、20、40、40 万元。设备用完没有其他收入。工厂要求年回报至少达到 15%。',
+  owner:'工厂',cash:[-100,20,30,20,40,40],
+  given:'题目指定用 12% 和 15% 两个利率试算，没有给出对应的净现值。',
+  ask:['分别按 12% 和 15% 把五笔收入折回今天，减去买价。两次的净现值（NPV）各是多少？','根据这两个结果，用直线插值法估算内部收益率（IRR）。按工厂的 15% 要求，应该买这台设备吗？'],
+  hint:'12% 用于第一次试算。15% 有两个用途：既用于第二次试算，也是工厂最后判断是否购买的标准。每年收的钱不全相等，要按到账年份分别折现。',
+  check:'在纸上写出是否购买的理由，下方核对两个净现值和内部收益率。',
+  action:'练习设备投资题'
+ }
+};
+function irrStoryText(id){
+ const item=irrStories[id];
+ return [item.text,item.given,...item.ask].join(' ')
+}
+
+p(1,'第4章 P42','计息周期','你今天借到 100 万元，名义年利率 10%，每半年算一次利息，利息也会产生利息。请算每半年的利率、3 年内计息的次数，以及第 3 年末一次还清时的本利和。','先改时间单位：一个半年就是一期。',[['每期利率',5,'%'],['期数',6,'期',0],['本利和',134.01,'万元']],['i = 10%÷2 = 5%，n = 3×2 = 6。','F = 100(F/P,5%,6) = 100×1.3401 ≈ 134.01 万元。'])
+p(2,'函数练习 · 一次收付现值','一笔钱往回折','5 年后需要 100 万元，年利率 10%。现在一次性应投入多少？同时写出系数名称（如 F/P）。','求今天 P，已知未来 F。',[['系数','P/F'],['现值',62.09,'万元']],['P = F(P/F,10%,5)。','查 10% 的表，n=5 行 P/F 列为 0.6209，100×0.6209=62.09 万元。'])
+p(2,'函数练习 · 现值转年金','每年要收回多少','今天花 20000 元买一台设备，能用 10 年，报废时没有残值。要求年回报率为 10%。如果每年末都收回相同的金额，每年至少要收回多少元才能达到要求？写出使用的系数名称和金额。','把今天的一笔 P 拆成 n 个 A。',[['系数','A/P'],['年回收额',3254.91,'元',1.2]],['A = 20000(A/P,10%,10)。','查表约 0.1627，得 3254 元/年；精算约 3254.91 元/年。Excel：=PMT(10%,10,-20000)。'])
+p(3,'考试说明 P8 · 第4章 P50','即付年金 · 年初助学贷款','从入学起，每学年初借 6000 元，共借 4 次，年复利 4%。第 4 年末毕业时欠多少元？题目给定 4 年的年金终值系数 (F/A,4%,4) = 4.246。','在 0、1、2、3 时点借，终点仍为 4。',[['需额外乘的倍数',1.04,'',.0001],['本利和',26495.04,'元',.05]],['普通年金在 t=1～4；本题每笔提前一年，多计一年利息。','F = 6000(1+4%)(F/A,4%,4) = 6000×1.04×4.246 = 26495.04 元。','这里指定三位表值。若题目未指定，使用完整系数 4.246464 得 26497.94 元。'])
+p(3,'考试说明 P14 · 补设 10%','偏移等额分付','第 3～7 年末各收 200 元，i=10%。用两步求今天的现值。','先圈等额区间，两端都算。',[['年金笔数',5,'笔',0],['相对现值在 t =',2,'',0],['现值',626.58,'元',.15]],['n = 7−3+1 = 5。P/A 把 5 笔合并为第 2 年末的一笔。','P₀ = 200(P/A,10%,5)(P/F,10%,2) ≈ 200×3.7908×0.8264 ≈ 626.54 元。精算约 626.58 元。'])
+p(3,'第4章 P75','两种付款方式','买同一件商品有两种付款方式。甲：签约时一次付清 150 万。乙：签约时付 50 万，从第 3 年末起连续 8 年，每年付 400 万的 5%。利率 10%。比较付款现值，选较省者。','50 万已经在今天；另 8 笔先折到 t=2。',[['乙每年支付',20,'万元'],['乙付款现值',138.18,'万元',.05],['选甲或乙','乙']],['A=400×5%=20 万元，发生在 t=3～10。','P乙 = 50+20(P/A,10%,8)(P/F,10%,2) ≈ 138.18 万元。','P乙 < P甲=150 万元，乙更省。'])
+p(3,'考试说明 P10 · 第4章 P65 改编','偏移永久年金','奖学金从第 4 年末开始，每年发 10 万元，永不停止，利率 5%。求现在需要存入的本金。','第一笔前一年的本金乘利率，刚好等于每年奖金。',[['相对现值',200,'万元'],['今天的现值',172.77,'万元',.04]],['P₃ = A/i = 10/0.05 = 200 万元。','P₀ = 200(P/F,5%,3) ≈ 200×0.8638 ≈ 172.76 万元。'])
+p(4,'考试说明 P15 · 第5章 P31','混合现金流折现','今天及第 1、2、3 年末净现金流依次为 −20、−500、−100、+150，第 4～10 年末各 +250。i₀=10%。以题中金额单位求 NPV。','今天的 −20 不用折现。第 1～3 年分别查 P/F。第 4～10 年的 7 笔先用 P/A 合并到第 3 年末，再用 P/F 折回今天。',[['等额笔数',7,'笔',0],['再折现期数',3,'期',0],['NPV',469.94,'',.2]],['NPV = −20−500(P/F,10%,1)−100(P/F,10%,2)+150(P/F,10%,3)+250(P/A,10%,7)(P/F,10%,3)。','按课件：−20−500×0.9091−100×0.8264+150×0.7513+250×4.868×0.7513≈469.84。','若每笔都用完整精度折现，约为 469.94。两种精度的结果都大于 0，项目达到 10% 的回报要求。'])
+p(4,'学生版2 · 净现值 / 第5章 P30 改编','一题算三值','期初投入 1000 万元，第 1～5 年每年末收入 800 万、支出 500 万，无残值。基准收益率 10%。求净现值、净现值率和净年值。','先用收入减支出，再把连续 5 笔合并。',[['NPV',137.24,'万元',.08],['NPVR',13.72,'%'],['NAV',36.2,'万元/年',.05]],['每年末净收 800 − 500 = 300 万元。要和期初投入的 1000 万元比较，先把这 5 笔钱都折回<b>第 1 年初（今天，t = 0）</b>。<br><br><b>逐笔折现：</b>第 1 年末的钱离今天有 1 年，除一次 1.10；第 5 年末的钱离今天有 5 年，除五次。<span class="math pv-series" style="display:block;margin:10px 0">P₀ = 300 ÷ 1.10¹ + 300 ÷ 1.10²<br>　 + 300 ÷ 1.10³ + 300 ÷ 1.10⁴<br>　 + 300 ÷ 1.10⁵<br>　 ≈ 1137.24 万元</span><b>考试查表：</b>把每一项的 300 提出来，剩下的 5 个折现系数相加，就是普通年金现值系数。查 10% 的表，第 5 行、P/A 列是 3.7908。<br><small class="dim">也可用公式验证：(P/A, 10%, 5) = [1 − 1 ÷ (1.10)⁵] ÷ 0.10 ≈ 3.7908。</small><span class="math" style="display:block;margin:10px 0">P₀ = 300 × (P/A, 10%, 5)<br>　 ≈ 300 × 3.7908 = 1137.24 万元</span>第一笔在第 1 年末，所以 P/A 已经折到第 1 年初，不用再除一次 1.10。最后扣掉今天的投入：<br><b>NPV ≈ 1137.24 − 1000 = 137.24 万元。</b>','只有一笔投资，且发生在今天。净现值率 NPVR=137.24÷1000≈13.72%。每投 100 元，超过目标的部分今天约值 13.72 元。','把超出目标的 137.24 万元换成 5 个年末的等额金额。净年值 NAV=137.24×(A/P,10%,5)≈137.24×0.2638≈36.20 万元/年。三个指标都为正，可接受。'])
+p(4,'学生版2 · 练2净现值','不等额净现金流','第 0～6 年净现金流为 −1000、200、300、200、100、400、200，i₀=10%。计算 NPV。','按年分别查 P/F，六个不同期数。',[['NPV',9.58,'',.12]],['NPV = −1000+200(P/F,10%,1)+300(P/F,10%,2)+…+200(P/F,10%,6)。','≈ −1000+200×0.9091+300×0.8264+200×0.7513+100×0.6830+400×0.6209+200×0.5645 = 9.56。精算约 9.58，项目可接受。'])
+p(5,'学生版2 · 练1投资回收期','累计恰好为零','你今天投入 1000 元。第 1 年末净收 500 元，第 2 年末净收 300 元，第 3～6 年末每年净收 200 元。年折现率为 10%。不计利息和考虑利息时，分别要多久才回本？请计算静态和动态回收期。','表格两组：未折现累计，折现后累计。',[['静态回收期',3,'年'],['动态回收期',4.09,'年']],["静态先不算利息，从第 0 年的 −1000 开始逐年加。<span class=\"rt-detail\">第 1 年：−1000 + 500 = −500<br>第 2 年：−500 + 300 = −200<br>第 3 年：−200 + 200 = 0</span>刚好补齐，静态回收期就是 3 年。", "动态要把每笔钱都折回第 1 年初。10% 表示每隔一年就多除一次 1.10。<span class=\"rt-detail\">第 3 年末累计折现值<br>= −1000 + 500 ÷ 1.10 + 300 ÷ 1.10² + 200 ÷ 1.10³<br>≈ −147.26</span>同样收到 1000，但按今天的价值还差 147.26。", "继续算第 4、5 年。<span class=\"rt-detail\">第 4 年新计入：200 ÷ 1.10⁴ ≈ 136.60<br>累计约为 −147.26 + 136.60 = −10.66<br>第 5 年新计入：200 ÷ 1.10⁵ ≈ 124.18<br>用未取整的数累计，约为 +113.53</span>首次转正在第 5 年，所以整年部分写 4。", "还差 10.66，用第 5 年新计入的 124.18 补。假设年内均匀回收：<span class=\"rt-detail\">动态回收期 ≈ 4 + 10.66 ÷ 124.18 ≈ 4.09 年</span>分母用当年新计入的钱，不用补完后剩下的 113.53。"])
+p(5,'第5章 P23–24','带建设期的回收','某项目今天投入 20，第 1、2 年末分别追加投入 500、100。第 3 年末净收 150，第 4～6 年末各净收 250。年折现率为 10%，项目要求 5 年内收回投资。请分别计算静态、动态回收期并判断是否达标。','从第 0 年起算，建设期也算时间。',[['静态回收期',4.88,'年'],['动态回收期',5.84,'年']],["静态把建设期的投入也算进去。<span class=\"rt-detail\">第 4 年末累计 = −20 − 500 − 100 + 150 + 250 = −220<br>第 5 年末累计 = −220 + 250 = +30<br>静态回收期 = 4 + 220 ÷ 250 = 4.88 年</span>4.88 ≤ 5，按静态指标达标。", "动态先折到第 1 年初。今天付的 20 原样保留，第 1、2 年追加的投入也要折现，且仍写负号。<span class=\"rt-detail\">第 2 年末累计折现值<br>= −20 − 500 ÷ 1.10 − 100 ÷ 1.10² ≈ −557.19</span>", "把第 3～5 年收的钱折回同一天再加。<span class=\"rt-detail\">第 5 年末累计折现值<br>≈ −557.19 + 150 ÷ 1.10³ + 250 ÷ 1.10⁴ + 250 ÷ 1.10⁵<br>≈ −557.19 + 112.70 + 170.75 + 155.23 = −118.51</span>过了 5 整年，还差 118.51。", "第 6 年的 250 也得折现。<span class=\"rt-detail\">当年新计入 = 250 ÷ 1.10⁶ ≈ 141.12<br>累计 ≈ −118.51 + 141.12 = +22.61</span>够补缺口，首次转正的是第 6 年。", "按全年均匀回收，用缺口除以这一年新计入的钱。<span class=\"rt-detail\">动态回收期 ≈ 5 + 118.51 ÷ 141.12 ≈ 5.84 年</span>5.84 ＞ 5，按动态指标未达标。"])
+p(6,'第5章 P74–75','饭馆借款：借钱还是存银行？',irrStoryText('C13'),irrStories.C13.hint,[['IRR',19.12,'%']],["<b>先看你的钱包。</b>今天是你把 10 万元交给朋友，所以写 −10。往后还钱的是朋友，收钱的是你，所以写 +3、+3、+3、+3、+5。一共收回 17 万，但分 5 年才收齐，不能拿 17 − 10 就说比存银行多赚了 7 万。", "<b>如果不借，银行能给你多少利息？</b>朋友第 5 年末还清，所以选这一天作比较。假设 10 万元一直存在银行，利息每年结算一次，留在账户里继续生息。<b>比较期是 5 年，计息周期是 1 年，共计息 5 次。</b><span class=\"rt-detail\">第 1 年末：10 × 1.10 = 11 万元<br>第 2 年末：11 × 1.10 = 12.1 万元<br>第 5 年末本息 = 10 × 1.10⁵ = 16.1051 万元<br>五年利息 = 16.1051 − 10 = <b>6.1051 万元</b></span>16.1051 万元是账户里的全部钱，其中 10 万元是你原来的本金。", "<b>为什么净现值只减 10，不再减银行利息？</b>因为要比较的是<b>今天</b>的价值。银行账户里的 16.1051 万元已经包含五年利息，把它折回今天，正好就是 10 万元。<span class=\"rt-detail\">存银行：16.1051 ÷ 1.10⁵ = 10 万元<br><br>借给朋友：五笔还款分别折回今天<br>= 3 ÷ 1.10 + 3 ÷ 1.10² + 3 ÷ 1.10³<br>+ 3 ÷ 1.10⁴ + 5 ÷ 1.10⁵<br>≈ 12.6142 万元<br><br>净现值 ≈ 12.6142 − 10 = <b>+2.6142 万元</b></span>用银行的 10% 折现时，就已经把存款能赚的利息考虑进去了。再减一次利息，就把同一笔收益扣了两遍。<details class=\"bank-check\"><summary>换到第 5 年末再比，结果一样吗？</summary><p>假设朋友每次还钱，你都立刻把钱存进同一家银行，按 10% 年复利存到第 5 年末。第 1 年末收到的 3 万还能存 4 年，第 2 年末收到的能存 3 年，最后的 5 万刚到账，不计利息。</p><span class=\"rt-detail\">借给朋友，收款后再存银行：<br>3 × 1.10⁴ + 3 × 1.10³ + 3 × 1.10²<br>+ 3 × 1.10 + 5 = 20.3153 万元<br>直接存银行：10 × 1.10⁵ = 16.1051 万元<br>第 5 年末相差：20.3153 − 16.1051 = 4.2102 万元<br>差额折回今天：4.2102 ÷ 1.10⁵ ≈ <b>2.6142 万元</b></span>今天的 2.6142 万元和第 5 年末的 4.2102 万元是同一份差额在两个时点的价值。不能直接用 17 − 16.1051，因为 17 万是五个不同年份的收款之和。</details>", "<b>再估算年回报率。</b>我们要找一个利率，让还款的现值刚好等于借出的 10 万，也就是让净现值等于 0。<span class=\"rt-detail\">试 15%：净现值 +1.05 万元，超过要求。<br>试 20%：净现值 −0.224 万元，未达要求。</span>一个为正、一个为负，说明答案夹在 15% 和 20% 之间。这两个净现值题目已给，直接用即可。", "<b>算零点离 15% 有多远。</b>从 +1.05 降到 0，要下降 1.05；再降 0.224 才到右端。把这段曲线近似看成直线，金额下降的比例就是利率区间走过的比例。<span class=\"rt-detail\">全程下降 1.05 + 0.224 = 1.274 万元<br>到零点走过的比例 = 1.05 ÷ 1.274 ≈ 82.42%</span>82.42% 是位置，还不是年回报率。", "<b>把比例换成年回报率，回答借不借。</b>从 15% 起，往 20% 方向走 5 个百分点的 82.42%。<span class=\"rt-detail\">IRR ≈ 15% + 1.05 ÷ (1.05 + 0.224) × (20% − 15%)<br>≈ 15% + 4.12% = 19.12%</span>按题设，净现值约为 +2.61 万元，内部收益率约为 19.12%，高于银行的 10%。两种算法都说明：假设朋友按时还款，借给他更划算。"])
+p(6,'第5章 P77 · 按万元举例','设备投资：能达到 15% 吗？',irrStoryText('C14'),irrStories.C14.hint,[['NPV(12%)',4.13,'万元',.04],['NPV(15%)',-4.02,'万元',.04],['IRR',13.52,'%']],["<b>先把钱和年份对齐。</b>今天的买价写 −100，不用折现。第 1 年末的 20 只折 1 年，第 3 年末的 20 要折 3 年。金额相同也要分开算，因为收到的时间不同。净现值就是五笔收入折回今天的总额，减去 100 万元。", "<b>先试 12%。</b>1 + 12% = 1.12。第几年末收到的钱就除几次 1.12。<span class=\"rt-detail\">NPV(12%) = −100 + 20 ÷ 1.12 + 30 ÷ 1.12²<br>+ 20 ÷ 1.12³ + 40 ÷ 1.12⁴ + 40 ÷ 1.12⁵<br>≈ −100 + 104.13 = +4.13 万元</span>如果只要求 12%，按今天的价值算，还能多出 4.13 万元。", "<b>再试 15%。</b>1 + 15% = 1.15。金额、年份不变，只把每个 1.12 换成 1.15。<span class=\"rt-detail\">NPV(15%) = −100 + 20 ÷ 1.15 + 30 ÷ 1.15²<br>+ 20 ÷ 1.15³ + 40 ÷ 1.15⁴ + 40 ÷ 1.15⁵<br>≈ −100 + 95.98 = −4.02 万元</span>按工厂的标准，五笔收入折回来还差 4.02 万元。现在已经知道不达标，但题目还要算出年回报率。", "<b>在两次结果之间找净现值为零的位置。</b>从 +4.13 降到 −4.02 总共下降 8.15，降到 0 只需下降 4.13。<span class=\"rt-detail\">到零点的比例 = 4.13 ÷ (4.13 + 4.02) ≈ 50.67%<br>IRR ≈ 12% + 4.13 ÷ 8.15 × (15% − 12%)<br>≈ 13.52%</span>两端离零差不多远，答案也应该接近 12% 和 15% 的中点 13.5%。", "<b>回答买不买。</b>设备的内部收益率约为 13.52%，低于工厂要求的 15%。按题设不买。这和刚才算出的 NPV(15%) 为负一致。"])
+p(7,'第6章 P17–24','差额净现值','两种方案只能选一个。A 今天投资 200 万元，每年末净收 39 万元；B 今天投资 100 万元，每年末净收 20 万元。都用 10 年，期末无残值，基准收益率为 10%。分别算出两者的净现值，再用 A 减 B 算差额净现值。追加的 100 万元值得投吗？选哪个方案？','先验两个方案，再算 A−B。',[['NPV A',39.64,'万元',.05],['NPV B',22.89,'万元',.05],['ΔNPV',16.75,'万元',.05],['选 A 或 B','A']],["净收的钱在未来，投入在今天。把每年末 1 万元连续 10 年的现值加起来：<span class=\"rt-detail\">1 ÷ 1.10 + 1 ÷ 1.10² + … + 1 ÷ 1.10¹⁰<br>= (P/A,10%,10) ≈ 6.1446</span>考试直接查 10% 的表，第 10 行的 P/A 列。", "先分别验证是否达标。<span class=\"rt-detail\">NPV A ≈ −200 + 39 × 6.1446 ≈ 39.64 万元<br>NPV B ≈ −100 + 20 × 6.1446 ≈ 22.89 万元</span>两者都为正，都可行。", "大投资方案 A 减小投资方案 B。今天多花 200 − 100 = 100 万，以后每年多收 39 − 20 = 19 万。<span class=\"rt-detail\">ΔNPV ≈ −100 + 19 × 6.1446 ≈ 16.75 万元<br>也可用 39.64 − 22.89 = 16.75 万元核对。</span>差额为正，说明多投的钱值得，选 A。"])
+p(7,'第5章 P57–63 改编','残值与费用年值','为提供同一服务，某设备初始成本 100 万，年末经营费 20 万，5 年末收回残值 10 万。年折现率为 10%，费用按正数算。请算两项：全部费用折回今天共多少（费用现值 PC）？换成 5 个年末等额支付，每年相当于多少（费用年值 AC）？','残值会冲减总费用。',[['PC',169.61,'万元',.05],['AC',44.74,'万元/年',.05]],["费用记正。今天付的 100 万不用折现。每年末支出 20 万，是连续 5 笔相等的费用。<span class=\"rt-detail\">经营费现值 = 20 ÷ 1.10 + 20 ÷ 1.10² + 20 ÷ 1.10³ + 20 ÷ 1.10⁴ + 20 ÷ 1.10⁵<br>= 20 × (P/A,10%,5) ≈ 20 × 3.7908 ≈ 75.82 万元</span>", "第 5 年末只收回一次 10 万，所以用单笔折现。它减少总支出。<span class=\"rt-detail\">残值现值 = 10 ÷ 1.10⁵ ≈ 6.21 万元<br>费用现值 PC ≈ 100 + 75.82 − 6.21 = 169.61 万元</span>", "把总费用等值分到 5 个年末。<span class=\"rt-detail\">AC × (P/A,10%,5) = PC<br>AC ≈ 169.61 ÷ 3.7908 ≈ 44.74 万元/年</span>也可查 A/P 列，用 169.61 × 0.2638。提供同等服务时，费用年值越小越好。"])
+p(7,'第5章 P55 · 第6章 P39–41','寿命不同怎么办','A 寿命 15 年，NPV=100 万；B 寿命 10 年，NPV=85 万，两者可按原条件重复。i₀=10%。求各自的净年值（NAV）并选出较好的方案。若改用最小公倍数法，应以多少年为共同计算期？','把各自净现值乘各自的资本回收系数。',[['NAV A',13.15,'万元/年'],['NAV B',13.83,'万元/年'],['共同年数',30,'年',0],['选 A 或 B','B']],["两个净现值覆盖的年数不一样。先查 10% 表的 P/A 列，第 15 行约 7.6061，第 10 行约 6.1446。分别把现值拆成等额的年末收款。<span class=\"rt-detail\">A：NAV × 7.6061 ≈ 100，NAV ≈ 13.15 万元/年<br>B：NAV × 6.1446 ≈ 85，NAV ≈ 13.83 万元/年</span>按净年值取大，选 B。", "另用共同年数核对。15 的倍数为 15、30、45…，10 的倍数为 10、20、30…，最先碰到的是 30。A 做 30 ÷ 15 = 2 轮，B 做 30 ÷ 10 = 3 轮。", "把每轮开始时的净现值折到第 1 年初。<span class=\"rt-detail\">A：100 + 100 ÷ 1.10¹⁵ ≈ 123.94 万元<br>B：85 + 85 ÷ 1.10¹⁰ + 85 ÷ 1.10²⁰ ≈ 130.41 万元</span>共同的 30 年里，B 的总净现值也更大。"])
+p(7,'学生版2 · 练3费用年值','隧道还是桥梁','两地之间要修一条通道，隧道和桥梁满足相同需求，只选其一。A 隧道投 10 亿元，用 50 年，每年末花 0.5 亿元运营；B 桥梁投 5 亿元，用 30 年，每年末花 0.2 亿元运营。均可按原条件重建，无残值，年折现率 10%。请分别计算费用年值（AC），判断选哪个更省钱。','只给了费用，按正成本比较 AC。',[['AC A',1.51,'亿元/年'],['AC B',.73,'亿元/年'],['选 A 或 B','B']],["同等服务、可重复，年限却不同，比较每年等值费用。今天的投资除以各自的年金现值系数，得到每年应摊的投资额。年运营费本来就是每年的金额，直接加。", "查 10% 表，隧道看第 50 行，桥梁看第 30 行。<span class=\"rt-detail\">A：AC = 10 ÷ (P/A,10%,50) + 0.5<br>≈ 10 ÷ 9.9148 + 0.5 ≈ 1.51 亿元/年<br>B：AC = 5 ÷ (P/A,10%,30) + 0.2<br>≈ 5 ÷ 9.4269 + 0.2 ≈ 0.73 亿元/年</span>", "按费用取小，0.73 ＜ 1.51，所以选桥梁 B。若按净年值写，则是 −0.73 ＞ −1.51，结论相同。"])
+p(8,'学生版1 · PV函数 / Excel 实践 P6–8','表格写成公式','B2:H2 为 −206000、50000、50000、50000、50000、48000、106000，B2 是第 0 期。贴现率 12%。填写 =B2+____(12%,C2:H2) 的函数名，并算净现值。','0 期留在括号外。',[['函数名','NPV'],['净现值',26806.86,'元',14]],['=B2+NPV(12%,C2:H2)。','NPV=−206000+50000(P/A,12%,4)+48000(P/F,12%,5)+106000(P/F,12%,6)。','完整精度约 26806.86 元。手查四位表有尾差，项目可行。'])
+p(8,'函数练习 · 年金转现值','月利率与参数','现在花 80000 元，未来 20 年每月末收到 600 元，月回报率按 8%/12。补齐现值公式 =____(8%/12,____,-600)，再判断是否合算。','要求未来所有收入的现值，减掉初始成本。',[['函数名','PV'],['期数',240,'月',0],['合算填是，否则否','否']],['=PV(8%/12,20*12,-600) ≈ 71732.58 元。','NPV=71732.58−80000=−8267.42 元，低于要求，不合算。'])
+p(8,'Excel 实践 P28–29','等额月回收','第 0 期投入 1000 万，此后每月末流入 100 万，名义年利率 12%，按月复利。写出 =____(12%/12,100,____) 两空；何时首次整月回本？','投入和流入必须一正一负。',[['函数名','NPER'],['现值参数',-1000,'万元',0],['第几个月末',11,'',0]],['=NPER(12%/12,100,-1000) ≈ 10.59 个月。','手算用 (P/A,1%,n)≥10；10 期约 9.4713，11 期约 10.3676。首次完整回本在第 11 个月末。'])
+p(2,'函数练习 · 年金转终值','为食堂存钱','每年年末存入 20 万元，年利率 8%，连续存 5 次。第 5 年末可得多少？并写出系数名称。','最后一笔刚存入，一期利息都没有。',[['系数','F/A'],['本利和',117.33,'万元',.03]],['每期相等，已知 A 求 F。F=20(F/A,8%,5)≈20×5.8666=117.33 万元。','Excel：=FV(8%,5,-20)。如果是每年初存，则再乘 1.08。'])
+p(2,'第4章 P47','倒推每年存款','3 年后建俱乐部需 200 万元，年利率为 5%，从第 1 年末起，每年末存多少钱？','目标是未来的一笔 F，求每期 A。',[['系数','A/F'],['每年应存',63.44,'万元',.03]],['A=200(A/F,5%,3)=200×0.3172≈63.44 万元。','Excel：=PMT(5%,3,0,-200)。和借款还钱相比，已知的是目标终值，不是本金。'])
+p(7,'第6章 P26–30 改编','差额内部收益率','两个互斥方案均可行。A 投 200 万、每年末净收 39 万；B 投 100 万、每年末净收 20 万。寿命 10 年，无残值。请用 12% 和 15% 作试算点，插值求差额内部收益率。若基准收益率是 10%，应选 A 还是 B？','先构造大投资减小投资的现金流，然后把它当成一道新的 IRR 题。',[['增量期初净流量',-100,'万元'],['每年增量净流量',19,'万元'],['插值 ΔIRR',13.84,'%',.03],['选 A 或 B','A']],["用投资大的 A 减投资小的 B，先把现金流相减。<span class=\"rt-detail\">今天：−200 − (−100) = −100 万元<br>第 1～10 年每年末：39 − 20 = 19 万元</span>差额内部收益率就是这组新增收支的内部收益率。", "记试算利率为 i。<span class=\"rt-detail\">ΔNPV(i) = −100 + 19 ÷ (1+i) + … + 19 ÷ (1+i)¹⁰<br>= −100 + 19 × (P/A,i,10)</span>查表时年份都选 10，只换利率。", "试 12% 和 15%，看正负号。<span class=\"rt-detail\">ΔNPV(12%) ≈ −100 + 19 × 5.6502 ≈ +7.35 万元<br>ΔNPV(15%) ≈ −100 + 19 × 5.0188 ≈ −4.64 万元</span>一正一负，零点在中间。", "从 +7.35 降到 0 的距离占总降幅的 7.35 ÷ (7.35 + 4.64)。<span class=\"rt-detail\">ΔIRR ≈ 12% + 7.35 ÷ (7.35 + 4.64) × (15% − 12%) ≈ 13.84%</span>13.84% ＞ 10%，追加投资达标，选 A。"])
+p(3,'参考 考试说明 P7–14','两种年金','① 每学年初借 5000 元，连续 4 次，年复利 4%。求第 4 年末的欠款，指定 F/A=4.246。② 另一基金从第 4 年末起，每年发 6 万元至永久，利率 10%。求今天应存的金额。','',[['① 额外乘数',1.04,'',.00001,2],['① 欠款',22079.2,'元',.05,3],['② 折现期数',3,'期',0,2],['② 本金',45.08,'万元',.03,3]],['① 年初借款在 t=0、1、2、3。F=5000×1.04×4.246=22079.20 元。','② 首笔前一期是 t=3，P₃=6/0.10=60 万元。P₀=60(P/F,10%,3)≈45.08 万元。'],true)
+p(4,'参考 考试说明 P15、第5章 P41–53','分期投资评价','第 0 期投入 80 万元，第 1 年末再投 50 万元；第 3～7 年末每年净流入 40 万元，第 7 年末另收残值 10 万元。寿命 7 年，i₀=10%。求 NPV、NPVR 和 NAV，判别项目。','',[['NPV',4.99,'万元',.05,4],['NPVR',3.98,'%',.05,2],['NAV',1.03,'万元/年',.02,2],['接受填是，拒绝填否','是','',0,2]],['投资现值 Kₚ=80+50(P/F,10%,1)≈125.45 万元。第 3～7 年有 5 笔，相对现值在 t=2。','NPV=−Kₚ+40(P/A,10%,5)(P/F,10%,2)+10(P/F,10%,7)≈4.99 万元。','NPVR=NPV/Kₚ≈3.98%；NAV=NPV(A/P,10%,7)≈1.03 万元/年。NPV>0，可接受。'],true)
+p(5,'参考 第5章 P12–24','回收期列表','某项目第 0～4 年净现金流分别为 −200、70、80、90、100 万元。i₀=10%，基准回收期为 3 年。列表计算静态和动态投资回收期，分别判别。','',[['静态回收期',2.56,'年',.015,4],['第 3 年末累计折现值',-2.63,'万元',.03,3],['动态回收期',3.04,'年',.015,3],['静态达标？是或否','是','',0,1],['动态达标？是或否','否','',0,1]],["静态累计：−200、−130、−50、40、140。第 2 年末差 50，第 3 年新收 90。静态回收期 = 2 + 50 ÷ 90 ≈ 2.56 年 ≤ 3，达标。", "动态先把每笔钱折到第 1 年初。<span class=\"rt-detail\">第 3 年末累计折现值 = −200 + 70 ÷ 1.10 + 80 ÷ 1.10² + 90 ÷ 1.10³ ≈ −2.63 万元<br>第 4 年新计入 = 100 ÷ 1.10⁴ ≈ 68.30 万元</span>累计折现值依次为 −200、−136.36、−70.25、−2.63、65.67 万元。", "第 4 年首次转正，所以整年部分写 3。动态回收期 ≈ 3 + 2.63 ÷ 68.30 ≈ 3.04 年 ＞ 3，动态未达标。"],true)
+p(6,'参考 第5章 P66–77','内部收益率','现在投 100 万元，后 4 年每年末净收 32 万元。用 10% 和 12% 两个试算点插值估计 IRR。基准收益率为 11%，判断是否可接受。','',[['NPV(10%)',1.44,'万元',.02,2],['NPV(12%)',-2.8,'万元',.02,2],['插值 IRR',10.68,'%',.03,4],['接受填是，拒绝填否','否','',0,2]],["4 笔年末净收都是 32 万元，先把它们折到今天。<span class=\"rt-detail\">NPV(i) = −100 + 32 ÷ (1+i) + 32 ÷ (1+i)² + 32 ÷ (1+i)³ + 32 ÷ (1+i)⁴<br>= −100 + 32 × (P/A,i,4)</span>", "查两张表的第 4 行、P/A 列，试两个利率。<span class=\"rt-detail\">NPV(10%) ≈ −100 + 32 × 3.1699 ≈ +1.44 万元<br>NPV(12%) ≈ −100 + 32 × 3.0373 ≈ −2.81 万元</span>按未取整系数计算，第二个净现值约为 −2.80 万元，四位表值会有尾差。", "从 +1.44 降到 0，占总降幅的 1.44 ÷ (1.44 + 2.80)。<span class=\"rt-detail\">IRR ≈ 10% + 1.44 ÷ (1.44 + 2.80) × (12% − 10%) ≈ 10.68%</span>10.68% ＜ 11%，未达标，拒绝。"],true)
+p(8,'参考 Excel 实践 P4–29','纸笔写函数','前四空只填函数名。① 5 年后收 100，求现值：=____(8%,5,0,-100)。② 每年初存 20，求第 5 年末余额：=____(8%,5,-20,0,1)。③ 借 100 等额还 5 年：=____(8%,5,-100)。④ 每期收 30 求回收期数：=____(8%,30,-100)。⑤⑥ B2:G2 为 0～5 期净现金流，B2 为负，其余为正。补全两个区域：=B2+NPV(8%,____) 和 =IRR(____)。','',[['① 现值','PV','',0,1],['② 终值','FV','',0,1],['③ 年付款','PMT','',0,2],['④ 期数','NPER','',0,2],['⑤ NPV 区域','C2:G2','',0,2],['⑥ IRR 区域','B2:G2','',0,2]],['① PV，求今天的一笔；② FV，求未来的一笔，type=1 表示期初。','③ PMT，求每期等额还款；④ NPER，等额回收求期数。','⑤ =B2+NPV(8%,C2:G2)，第 0 期在括号外。⑥ =IRR(B2:G2)，第 0 期在区域内。'],true)
+p(7,'参考 第6章 P17–42','互斥方案选优','两组独立的比选，i₀=10%，均期初投资、年末收付且无残值，单位万元。① A、B 均用 5 年，初始投资各 100、140，年净收益各 30、42。验证可行性，用差额净现值选优。② 同等服务的设备 C、D 可原样重复：C 投 90、用 3 年、年费用 10；D 投 125、用 5 年、年费用 8。以费用年值选优，指出最小公倍数法的共同年数。','',[['① NPV A',13.72,'万元',.03,1],['① NPV B',19.21,'万元',.03,1],['① ΔNPV 大减小',5.49,'万元',.03,2],['① 选 A 或 B','B','',0,1],['② AC C',46.19,'万元/年',.03,2],['② AC D',40.97,'万元/年',.03,2],['② 选 C 或 D','D','',0,1],['共同年数',15,'年',0,2]],["① 5 笔相等的年末收入折回今天。<span class=\"rt-detail\">(P/A,10%,5) = (1 − 1 ÷ 1.10⁵) ÷ 0.10 ≈ 3.7908<br>NPV A ≈ −100 + 30 × 3.7908 ≈ 13.72 万元<br>NPV B ≈ −140 + 42 × 3.7908 ≈ 19.21 万元</span>两者净现值均为正，都可行。", "大投资 B 减小投资 A：现在多投 140 − 100 = 40，以后每年多收 42 − 30 = 12。<span class=\"rt-detail\">ΔNPV ≈ −40 + 12 × 3.7908 ≈ +5.49 万元</span>差额为正，选 B。", "② 只比费用，把期初投资等值摊成年费，再加每年的经营费用。<span class=\"rt-detail\">AC C = 90 ÷ (P/A,10%,3) + 10 ≈ 90 ÷ 2.4869 + 10 ≈ 46.19 万元/年<br>AC D = 125 ÷ (P/A,10%,5) + 8 ≈ 125 ÷ 3.7908 + 8 ≈ 40.97 万元/年</span>费用小的 D 更好。", "3 和 5 的最小公倍数是 15。共同期 15 年，C 重复 15 ÷ 3 = 5 轮，D 重复 15 ÷ 5 = 3 轮。"],true)
+const lessons=[
+['现金流与复利','先看懂钱在什么时候进出','第2章 P77–82 · 第4章 P13–35',10,[19,22],'从零读懂现金流'],
+['复利系数表','从题干选出 P、F、A，再查行和列','第4章 P37–55 · 考试说明 P3',15,[25,26],'学会查六个系数'],
+['年金与折现','普通、即付、偏移和永久年金','考试说明 P6–14 · 第4章 P49–75',20,[30,32],'分 5 年收 1000，值多少？'],
+['净现值与净年值','用 100 元弄懂回报目标，再算十年收支','考试说明 P15 · 第5章 P25–56',20,[34,35],'算出项目值不值得'],
+['投资回收期','从还差多少钱，算到哪一年回本','第5章 P6–24 · 学生版2',15,[37,38],'算清哪一年能回本'],
+['内部收益率','把净现值倒过来，找刚好达标的利率','第5章 P64–85 · Excel 实践 P17–24',15,[41,42],'找出净现值的零点'],
+['互斥方案比选','同样的服务比费用，多花的钱看回报','第5章 P57–63 · 第6章 P6–43',20,[47,49],'比较两个投资方案'],
+['纸笔写 Excel','六个财务函数、引用、求解工具','Excel 实践 P4–29 · 3 份练习表',15,[61,64],'在纸上写对函数'],
+['单选考点串讲','概论、成本、折旧、利润与不确定性','第1章 · 第2章 · 第7章',20,[11,56],'补齐单选概念']
+];
+
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'), pad=n=>String(n).padStart(2,'0'),total=(lst,fn)=>lst.reduce((v,q)=>v+fn(q),0),repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const paths={home:'M3 10L12 3 21 10V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z',book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',quiz:'M4 3h16v18H4z M8 9l2 2 5-5 M8 15h8',calc:'M5 2h14q1 0 1 1v18q0 1-1 1H5q-1 0-1-1V3q0-1 1-1M8 7h8M8 12h.1m3.9 0h.1m3.9 0h.1M8 17h.1m3.9 0h.1m3.9 0h.1',paper:'M6 3h9l5 5v13H4V3h2M14 3v6h6M8 13h8m-8 4h6',wrong:'M5 3h14a1 1 0 0 1 1 1v18l-8-5-8 5V4a1 1 0 0 1 1-1M10 8l4 4m0-4-4 4',table:'M3 4h18v16H3z M3 9h18M3 14h18M9 9v11M15 9v11',note:'M6 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2M4 18q0-1 2-1h14M9 8h6m-6 4h4',print:'M6 9V3h12v6M6 18H2V9h20v9h-4M6 14h12v7H6zM17 11.5h1',arrow:'M4 12h16m-6-6 6 6-6 6',back:'M20 12H4m6-6-6 6 6 6',next:'M9 6l6 6-6 6',ok:'M4 12l5 5L20 6',close:'M6 6l12 12M18 6 6 18',menu:'M3 6h18M3 12h18M3 18h18',clock:'M21 12A9 9 0 1 1 3 12a9 9 0 1 1 18 0M12 7v5l3 2',info:'M21 12A9 9 0 1 1 3 12a9 9 0 1 1 18 0M12 11v5m0-9v.3',target:'M20 10a8.5 8.5 0 1 1-6-6M16 12a4 4 0 1 1-4-4M12 12l9-9m-4 1v3h3',saved:'M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM8 11l3 3 5-5',reset:'M3 4v6h6M3 10a9 9 0 1 1 2 8',edit:'M4 16L16 4l4 4-12 12-5 1zM14 6l4 4'};
+function ic(k){return `<svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`}
+const logo=`<svg viewBox="0 0 44 44" width="42" height="42" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#087e70"/><path fill="#92e5c3" d="M9 17l13-7 13 7-13 7Z"/><path stroke="white" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M10 23l12 6 12-6M10 29l12 6 12-6"/></svg>`;
+function btn(text,fn,style='',icon=''){return `<button class="btn ${style}" onclick="${fn}">${icon?ic(icon):''}${text}</button>`}
+function txt(text,fn,icon=''){return `<button class="txt" onclick="${fn}">${text}${icon?ic(icon):''}</button>`}
+function table(head,rows,cls=''){return `<div class="tbl"><table class="${cls}"><thead><tr>${head.map(x=>'<th>'+x+'</th>').join('')}</tr></thead><tbody>${rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`}
+function toggle(labels,i,fn){return '<div class="toggle">'+labels.map((l,j)=>`<button class="${i===j?'on':''}" aria-pressed="${i===j}" onclick="${fn}(${j})">${l}</button>`).join('')+'</div>'}
+const key='EE-paper-course-v1',initial=()=>({daily:50,plan:0,last:1,master:{},answers:{},history:{},faults:{},unit:1,exam:null,view:'home',group:-1,q:'Q1',c:'C1',w:'',cg:0,seen:{}});let S=initial(),storage=true;
+try{Object.assign(S,JSON.parse(localStorage.getItem(key)||'{}'))}catch(e){storage=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(S))}catch(e){storage=false}}
+const menu=[['home','学习首页'],['book','分步精讲'],['quiz','单选训练'],['calc','计算训练'],['paper','模拟考试'],['wrong','错题本'],['table','复利系数表'],['note','公式速查'],['print','打印资料'],['info','考试说明']];
+function nav(){
+ let n=Object.keys(S.faults).length,m=Object.keys(S.master).length;
+ $('#sidebar').innerHTML=`<button class="logo" onclick="go('home')">${logo}<span><span class="brand">工程经济学</span><small>期末速通课</small></span></button><div class="navgroup">学习空间</div><nav>${menu.map(([k,l],j)=>`${j===6?'<hr class="navline"><div class="navgroup">备考工具</div>':''}<button class="navitem ${S.view===k?'active':''}" onclick="${j<6?`go('${k}')`:`pop('${k}')`}">${ic(k)}${l}${k==='wrong'?`<span class="count ${n?'hot':''}">${n}</span>`:''}</button>`).join('')}</nav><div class="sideend"><div class="between"><b>学习进度</b><span class="green">${m} / 9 讲</span></div><div class="bar"><i style="width:${100*m/9}%"></i></div><button onclick="pop('settings')" class="inline">${ic('saved')}${storage?'进度保存在本机':'当前仅会话保存'}</button></div>`
+}
+function go(v,id){document.body.classList.remove('open');if($('#modal').open)$('#modal').close();S.view=v;if(v==='book'&&id)S.unit=S.last=id;if(v==='wrong')S.w=id||Object.keys(S.faults)[0]||'';if(v==='quiz'&&id){S.group=-1;S.q=id}if(v==='calc'&&id){S.cg=0;S.c=id}render()}
+function render(scroll=true){save();nav();$('#app').innerHTML=({home,book,quiz:()=>train('q'),calc:()=>train('c'),paper:examPage,wrong})[S.view]();if(scroll)window.scrollTo(0,0);updateClock()}
+const pageTop=(title,desc='',act='',home=false)=>`<div class="between top"><div><h1>${title}</h1>${desc?'<div class="sub">'+desc+'</div>':''}</div><div class="row actions ${home?'homeactions':''}">${act}</div></div>`;
+function art(){
+ const stacks=[[82,163,3,'100'],[229,150,6,'110'],[376,137,9,'121']];
+ return `<svg class="art" aria-hidden="true" viewBox="0 0 460 246"><defs><linearGradient id="shine"><stop stop-color="#ffbf4a"/><stop offset=".2" stop-color="#ffe18b"/><stop offset=".48" stop-color="#ffc153"/><stop offset=".8" stop-color="#e59130"/><stop offset="1" stop-color="#ffbd4c"/></linearGradient><linearGradient id="mint"><stop stop-color="#3abd9d"/><stop offset=".2" stop-color="#a8f4d4"/><stop offset=".54" stop-color="#58dcb8"/><stop offset=".85" stop-color="#21a58a"/><stop offset="1" stop-color="#55d7af"/></linearGradient></defs>
+ <path d="M30 89Q193 51 390 17" fill="none" stroke="#a0e8cc" stroke-dasharray="5 7" stroke-width="1.8"/><path d="M379 15l13 1-9 10" fill="none" stroke="#a0e8cc" stroke-width="2.4" stroke-linecap="round"/><g transform="translate(159 46) rotate(-12)"><rect width="78" height="31" rx="15.5" fill="#0e5954" stroke="#9cead2"/><text x="39" y="21" text-anchor="middle" font-family="Arial" font-size="17" fill="#c3ffe6" font-weight="bold">+10%</text></g>
+ <path d="M21 195H438l-8-5m8 5-8 5" fill="none" stroke="#82c8b9" stroke-width="1.6"/>
+ ${stacks.map(([x,y,n,v],j)=>`<g transform="translate(${x},0)"><ellipse cx="4" cy="174" rx="53" ry="13" fill="#093c3d" opacity=".42"/>${repeat(n,i=>`<g transform="translate(0,${163-i*10})"><path d="M-42 0v10a42 12 0 0 0 84 0V0" fill="url(#${j===2?'shine':'mint'})" stroke="${j===2?'#dd8c31':'#148c76'}" stroke-width="1"/><ellipse rx="42" ry="12" fill="${j===2?'#ffe197':'#9beed0'}" stroke="${j===2?'#fff0bb':'#cbffea'}" stroke-width="1.4"/></g>`)}<ellipse cy="${173-n*10}" rx="33" ry="8" fill="none" stroke="${j===2?'#eda74b':'#55c4a5'}" stroke-width="1.5"/><text text-anchor="middle" y="${152-n*10}" fill="white" font-weight="700" font-family="Arial" font-size="21">¥${v}</text><circle cy="195" r="4.5" fill="#c3fbe1"/><text y="225" fill="#d4f8ed" font-size="15" text-anchor="middle">${['今天','1 年后','2 年后'][j]}</text></g>`).join('')}<path d="M430 80v17m-8-9h16M55 48v12m-6-6h12" stroke="#bbe9c9" stroke-linecap="round" stroke-width="2.5"/></svg>`
+}
+const routes=[[1,2,3,4,5,6,7,8,9],[1,2,3,4,8],[1,2,3,4,5,6,7,8,9]];
+function route(n){S.plan=n;render(false)}
+const finale=()=>[['用一张卷子检验自己','拿出纸笔和计算器，独立完成 18 道模拟题。','进入模拟',"go('paper')"],['最后十分钟，练单选','从评价要素开始，先练成本、折旧与现金流。','开始训练','toGroup(9)'],['最后半小时，动笔练习','先做计算第 8、12、14、15 题，再回错题本。','开始计算',"go('calc','C8')"]][S.plan];
+function home(){
+ const list=routes[S.plan],next=list.find(i=>!S.master[i]),l=lessons[(next||1)-1],first=next===1&&Object.keys(S.seen).length===0;
+ const tips=['精讲约 150 分钟，再用一套模拟卷检查薄弱点。','精讲 80 分钟，再做 10 分钟单选。时间紧，未覆盖全部考点。','精讲 150 分钟，再留 30 分钟练计算、复盘错题。'];
+ return pageTop('学习首页','闭卷笔试<span class="sep">/</span>12 道单选 <b>36 分</b><span class="sep">·</span>6 道计算分析 <b>64 分</b>',btn('考试说明',"pop('info')",'','info')+btn('打印资料',"pop('print')",'','print'),true)+
+ `<section class="hero"><div class="heroCopy"><div class="kicker">${next?`第 ${pad(next)} 讲　·　约 ${l[3]} 分钟`:'本路线精讲已完成'}</div><h2>${next?l[5]:finale()[0]}</h2><p>${next===1?'从今天的 100 元出发，弄懂利率、复利和时间轴。':next?l[1]:finale()[1]}</p>${btn((next?(first?'开始学习':'继续学习'):finale()[2])+ic('arrow'),next?`go('book',${next})`:finale()[3])}</div>${art()}</section>
+ <div class="dash"><section class="card flat"><div class="routehead"><div class="between wrap"><h2>复习路线</h2>${toggle(['完整','90 分钟','3 小时'],S.plan,'route')}</div><p>${tips[S.plan]}</p></div>${list.map((n,j)=>`<button class="lessonrow" onclick="go('book',${n})"><span class="idx ${S.master[n]?'done':'i'+(n-1)%4}">${S.master[n]?ic('ok'):pad(n)}</span><span class="grow"><b>${lessons[n-1][0]}</b><small>${lessons[n-1][1]}</small></span><span class="meta">${S.master[n]?'已过关':lessons[n-1][3]+' 分钟'}</span>${ic('next')}</button>`).join('')}<div style="padding:17px 22px">${txt('按章节查看单选题库',"go('quiz')",'arrow')}</div></section>
+ <div class="stack"><section class="card goalcard"><div class="between"><h3 class="inline"><span class="ico">${ic('target')}</span>及格目标</h3>${txt('计分说明',"pop('info')")}</div><div id="goal">${goal()}</div><div class="planline"><div class="between"><label for="daily" class="small">预估平时分 <span class="dim">/ 100</span></label><input class="boxnum" id="daily" type="number" min="0" max="100" step="1" value="${S.daily}" oninput="targetScore(this)" onchange="this.value=S.daily"></div><input type="range" aria-label="调整平时分" id="slider" value="${S.daily}" oninput="targetScore(this)"><p class="goalnote">平时 30% + 期末 70%，按总评 60 分估算。请换成自己的平时分。</p></div></section>
+ <div class="card flat">${[['table','查复利系数','按利率、期数定位系数'],['paper','做一套模拟卷','18 题 · 100 分 · 自主计时'],['note','考前速查','公式与答题步骤']].map(([k,a,b])=>`<button class="nlink" onclick="${k==='paper'?"go('paper')":`pop('${k}')`}"><span class="ico">${ic(k)}</span><span class="grow"><b>${a}</b><small>${b}</small></span>${ic('next')}</button>`).join('')}</div></div></div>`
+}
+const need=()=>Math.ceil((600-3*S.daily)/7-1e-9);
+function goal(){let t=need();return `<div class="score">卷面至少 <b><span class="target">${t}</span> 分</b></div><div class="goalstats">一种拿分组合：单选对 <b>9</b> 题<br>27 分 + 计算 <b>${t-27}</b> 分 = <b>${t}</b> 分</div>`}
+function targetScore(e){if(e.value==='')return;S.daily=Math.min(100,Math.max(0,Math.round(+e.value)));$('#goal').innerHTML=goal();$(e.id==='slider'?'#daily':'#slider').value=S.daily;save()}
+
+const factors=['F/P','P/F','F/A','A/F','P/A','A/P'],fnames=['复利终值','复利现值','年金终值','偿债基金','年金现值','资本回收'],where=['现在一笔 → 将来一笔','将来一笔 → 现在一笔','每期等额存 → 期末总额','期末凑够钱 → 每期存多少','未来每期收 → 今天值多少','今天借一笔 → 每期还多少'];
+function fac(r,n,k){let i=r/100,f=(1+i)**n,a=i?(f-1)/i:n;return [f,1/f,a,1/a,a/f,f/a][k]}
+const fmt=(v,d=2)=>Number(v).toFixed(d);
+let R=10,N=5,K=4;
+function factorLab(){
+ const choose=(id,opt,sel)=>`<select aria-label="${id}" onchange="changeFactor(this,'${id}')">${opt.map((x,i)=>`<option value="${i}" ${i===sel?'selected':''}>${x}</option>`).join('')}</select>`;
+ return `<div id="ft"><div class="row wrap"><label>利率 i　<input type="number" min="0" max="100" step=".1" value="${R}" aria-label="利率" style="width:88px" onchange="changeFactor(this,'r')"> %</label><label>期数 n　<input type="number" min="1" max="600" value="${N}" style="width:85px" aria-label="期数" onchange="changeFactor(this,'n')"></label>${choose('系数',factors,K)}</div><div class="math">(${factors[K]}, ${R}%, ${N}) = ${fmt(fac(R,N,K),4)}<div class="small">${fnames[K]}系数 · ${where[K]}</div></div><p class="small dim">纸上先找 ${R}% 的表，沿第 ${N} 期所在行，读 ${factors[K]} 列。点击表格可换位置。</p><div class="tbl"><table class="nowrap factor"><thead><tr><th>n</th>${factors.map((x,k)=>`<th class="${k===K?'hl':''}">${x}</th>`).join('')}</tr></thead><tbody>${repeat(9,j=>{let n=Math.min(592,Math.max(1,N-4))+j;return `<tr><td class="${n===N?'hl':''}">${n}</td>${repeat(6,k=>`<td class="${n===N&&k===K?'hit':k===K||n===N?'hl':''}" onclick="setFactor(${n},${k})"><button>${fmt(fac(R,n,k),4)}</button></td>`)}</tr>`})}</tbody></table></div></div>`
+}
+function setFactor(n,k){let el=$('#modal').open?$('#modal #ft'):$('#app #ft'),x=el.querySelector('.tbl').scrollLeft;K=k;N=n;el.outerHTML=factorLab();el=$('#modal').open?$('#modal #ft'):$('#app #ft');el.querySelector('.tbl').scrollLeft=x}
+function changeFactor(e,k){if(k==='r')R=Math.min(100,Math.max(0,+e.value));else if(k==='n')N=Math.min(600,Math.max(1,Math.round(+e.value)));else K=+e.value;setFactor(N,K)}
+function ftable(){return table(['系数','题干翻译','系数名'],factors.map((x,j)=>['<b class="green">'+x+'</b>',where[j],fnames[j]+'系数']))}
+const math=x=>'<div class="math">'+x+'</div>',warn=x=>'<div class="warn"><b>易错点　</b>'+x+'</div>',para=x=>'<p>'+x+'</p>',call=x=>'<div class="callout">'+x+'</div>',steps=(lst,start=1)=>lst.map((s,i)=>`<div class="step"><i>${i+start}</i><span>${s}</span></div>`).join('');
+function timeline(values,at=null){
+ const w=620,dx=(w-80)/(values.length-1);
+ return `<div class="plot"><svg viewBox="0 0 620 196" role="img" aria-label="各期净现金流：${values.join('，')}"><path d="M16 94H605l-8-5m8 5-8 5" fill="none" stroke="#7b969c" stroke-width="1.7"/>${values.map((v,t)=>{let h=v===0?0:Math.sign(v)*(24+35*Math.sqrt(Math.abs(v)/Math.max(...values.map(Math.abs)))),col=v>=0?'#00816e':'#c25937';return `<g transform="translate(${40+t*dx},94)" text-anchor="middle"><circle r="3" fill="#5c7b86"/><text y="${v<0?-11:21}" font-size="15" fill="#506874">${t}</text>${t===at?'<rect x="-23" y="-61" width="46" height="46" rx="10" fill="#d5eee6"/><text y="-33" font-size="18" font-weight="700" fill="#006e63">P</text><path d="M0 0V-22" stroke="#00816e" stroke-dasharray="3 3" stroke-width="2"/>':''}${v?`<path d="M0 0V${-h}" stroke="${col}" stroke-width="3.5"/><path transform="translate(0 ${-h}) scale(1 ${Math.sign(h)})" d="M0 -4L-6 6H6Z" fill="${col}"/><text y="${-h+(h>0?-10:22)}" font-size="15" font-weight="600" fill="${col}">${v>0?'+':''}${v}</text>`:''}</g>`}).join('')}</svg></div>`
+}
+function lab(x){return '<div class="lab">'+x+'</div>'}
+function growth(r=10){let a=100*(1+r/100)**3;return `<div id="growlab"><div class="between"><b>今天存 100 元，3 年后呢？</b><b class="green">利率 <span id="rp">${r}</span>%</b></div><input aria-label="调整年利率" type="range" min="0" max="20" value="${r}" oninput="moveRate(this.value)"><div id="rateAns">${growAns(r)}</div></div>`}
+function growAns(r){return table(['计息','现在','1 年末','2 年末','3 年末'],['单利','复利'].map((x,i)=>[x,...[0,1,2,3].map(t=>fmt(i?100*(1+r/100)**t:100+r*t))]),'nowrap')+`<div class="readout">利息也生利息，复利多出 ${fmt(100*(1+r/100)**3-(100+r*3))} 元</div>`}
+function moveRate(r){$('#rp').textContent=r;$('#rateAns').innerHTML=growAns(+r)}
+const functionRows=[['PV','今天值多少','=PV(10%,5,0,-100)','未来 100 折回现在'],['FV','将来有多少','=FV(8%,5,-20,0,0)','每年末存 20，存 5 年'],['PMT','每期还多少','=PMT(10%,10,-20000)','本金 2 万，求正数年还款'],['NPER','需要多少期','=NPER(1%,100,-1000)','每月等额回收，求月数'],['NPV','不等额净现值','=B2+NPV(12%,C2:H2)','B2 是 0 期，另加'],['IRR','求内部收益率','=IRR(B2:H2)','包括第 0 期']];
+const signatures=['PV(rate,nper,pmt,[fv],[type])','FV(rate,nper,pmt,[pv],[type])','PMT(rate,nper,pv,[fv],[type])','NPER(rate,pmt,pv,[fv],[type])','NPV(rate,value1,[value2],…)','IRR(values,[guess])'];
+function excel(j=4){let x=functionRows[j];return `<div id="xl">${toggle(functionRows.map(x=>x[0]),j,'changeExcel')}<p><b>${x[1]}</b>　<code>${signatures[j]}</code></p>${math(x[2])}<p>${x[3]}。${['一次收付没有每期金额，用 0 占住第三个参数。','每年初存则最后一个参数改成 1。实际每月存则期数改成总月数。','本金位置在第三格，若从终值反求每期存款则用 =PMT(利率,期数,0,-目标额)。','前提是固定期利率、等额收付。现金流不等时回到列表法。','千万别从 B2 开始放进 NPV，否则全部多折一期。','等间隔、按时间顺序、至少一正一负；可选 guess 是初始猜测。'][j]}</p>${j>=4?table(['期数',0,1,2,3,4,5,6],[['行 2',...['B','C','D','E','F','G','H'].map((c,i)=>`<b class="${i===0&&j===4?'red':'green'}">${c}2</b>`)],['现金流',-206000,50000,50000,50000,50000,48000,106000]],'nowrap'):''}</div>`}
+function changeExcel(j){$('#xl').outerHTML=excel(j)}
+function example(id){
+ if(irrStories["C"+id])return irrWorkedExample(id);
+ let obj=byId['C'+id];return `<div class="exline"><h4>纸笔练习 · ${obj.name}</h4><div class="ex-prompt"><b>题目</b>${obj.title}</div><div id="step${id}"></div><button class="btn soft sm" onclick="unfold(${id},this)">看第 1 步 ${ic('next')}</button></div>`
+}
+function unfold(id,b){let el=$('#step'+id),n=el.children.length+1,s=byId['C'+id].steps;el.insertAdjacentHTML('beforeend',steps([s[n-1]],n));if(n>=s.length){b.textContent='收起重做';b.onclick=()=>{b.parentNode.outerHTML=example(id)}}else b.innerHTML='看第 '+(n+1)+' 步 '+ic('next')}
+const H=s=>'<h3>'+s+'</h3>',fold=(title,body)=>'<details><summary>'+title+'</summary>'+body+'</details>';
+const content=[
+()=>H('把项目当成一个账户')+para('你花 100 元租一台服务器，每年末收到 70 元服务费、付 10 元维护费，持续两年。站在项目这一边，收钱记正，付钱记负。')+lab(timeline([-100,60,60])+`<div class="readout">现金流数组 CF = [−100, +60, +60]</div>`)+para('数组下标就是时间 t。<strong>t=0 是现在，也是第一年初；t=1 是第一年末，也是第二年初。</strong>箭头向上为流入，向下为流出。每期先把该期的收支相减。')+math('净现金流 NCF = 现金流入 CI − 现金流出 CO<br>每年末：70 − 10 = 60 元')+H('为什么不直接把三笔相加？')+para('假设 100 元存一年能变成 110 元。今天的 100 和一年后的 110 在年利率 10% 下等值。反过来，一年后的 110 折回今天，就要除以 1.1。这个反向操作叫<strong>折现</strong>。')+lab(growth())+math('往后推 n 期：F = P × (1+i)ⁿ<br>往前折 n 期：P = F ÷ (1+i)ⁿ')+para('上标 n 就是连乘 n 次。服务器的三笔钱折到今天再加：−100+60÷1.1+60÷1.1²≈4.13 元。按 10% 的要求，今天还多出了 4.13 元。')+H('时间单位要配对')+para('名义年利率 r，一年计息 m 次：每期利率 i=r/m，有效年利率=(1+r/m)ᵐ−1。年名义 12% 按月复利，月利率是 1%，一年实际增长 1.01¹²−1≈12.68%。连续复利的有效年利率为 eʳ−1。')+warn('10% 写成小数是 0.10。给的是有效年利率时，换月利率用 (1+年有效利率)^(1/12)−1，不直接除以 12。')+example(1),
+()=>H('像读函数名一样读系数')+para('先圈出题目问的，再找已知量。<strong>P</strong> 是今天的一笔（现值），<strong>F</strong> 是将来的一笔（终值），<strong>A</strong> 是每期末相同的一笔（年值）。')+math('要算谁，谁在左：目标 = 已知金额 × (目标/已知, i, n)')+para('例如每年末收 300 万、共 5 年，求今天的价值。已知 A，求 P，所以写 P = 300(P/A,10%,5)。括号代表查到的一个数，不是让你拿 P 除以 A。')+ftable()+H('查表演练：在表上点一下')+para('试着找到 (P/A,10%,5)≈3.7908，再乘 300，得 1137.24 万。换成 (A/P,10%,5) 看看两者乘起来是不是约等于 1。')+factorLab()+warn('查表位置可能和试卷不同，认列名，不背第几列。每对反向系数互为倒数；正利率下 P/F 小于 1，F/P 大于 1。')+fold('没有表时，六个系数如何算？',para('设 x=(1+i)ⁿ。F/P=x，P/F=1/x，F/A=(x−1)/i，A/F=i/(x−1)，P/A=(1−1/x)/i，A/P=i/(1−1/x)。i=0 时两种累积年金系数均为 n，反过来是 1/n。'))+example(3),
+()=>annLesson(),
+()=>netLesson(),
+()=>paybackLesson(),
+()=>irrLesson(),
+()=>compareLesson(),
+()=>H('不打开 Excel，也能把公式写出来')+para('像写函数调用一样，先确定返回值，再对齐参数。rate 是每期利率，nper 是期数，pmt 是每期等额收付，pv 是今天一笔，fv 是期末一笔，type 为 0 表示期末、1 表示期初。方括号代表可选参数，写公式时去掉。')+lab(excel())+H('正负号和 0 期最容易失分')+steps(['同一视角下流入为正、流出为负。要得到正的还款额，可写 =-PMT(10%,10,20000)，也可写 =PMT(10%,10,-20000)。','每月计息：名义年利率÷12，年数×12。一次收付的 pmt 写 0 或留空，不能漏掉占位逗号。','NPV 的首个值是第 1 期末，IRR 从第 0 期开始。中间没收款的年份填数字 0，不跳过。'])+example(19)+H('有一张现金流表，Excel 公式怎么填？')+para('假设试卷给了一张表：B 到 G 列依次对应今天和第 1～5 年末。第 1 行是期数，第 2 行是收入，第 3 行是支出（按正数填），B5 是折现率。请写出每年净收支、当年折现值、项目净现值和净年值的公式。')+table(['行号','B 列','C 列','…','G 列'],[['1 · 期数','0','1','…','5'],['2 · 收入','0','800','…','800'],['3 · 支出','1000','500','…','500'],['4 · 净流量','？','？','…','？'],['5 · 折现率','10%','—','—','—']])+para('在第 6 行填各年的折现值，在 B8 算总净现值。B4 是今天的收支，要单独加上。')+table(['任务','可写公式'],[['B4 净现金流，向右填充','=B2-B3'],['C6 当年折现值，向右填充','=-PV($B$5,C1,0,C4)'],['B8 净现值','=B4+NPV(B5,C4:G4)'],['由 B8 折成年值','=-PMT(B5,5,B8)']])+fold('操作章：单选要记的细节',para('$B3 锁列，B$3 锁行，$B$3 全锁。累计值 =SUM($B$2:B2) 向下拉。IF(条件,真值,假值)，INT 向下取整，RAND() 返回 [0,1) 内随机数，ABS 取绝对值。')+para('单变量求解：把 NPV 单元格目标设 0，改变利率单元格。规划求解：目标单元格、可变单元格、约束条件，项目选或不选设 0–1 变量。'))+example(21),
+()=>H('概论：先判断项目可不可做，再比较哪个好')+para('工程经济分析追求投入与产出之间的经济效果。可用差额、比值、差额比值表示。技术与经济相互促进、相互制约。比较时统一需求、费用、价格、时间。1887 年惠灵顿《铁路布局的经济理论》是课件中的起点。')+H('基本要素：辨清容易互换的词')+table(['关键词','识别方法'],[['固定 / 流动 / 无形资产','设备厂房 / 存货、应收账款 / 专利、商标、土地使用权'],['固定 / 变动成本','相关产量范围内，总额不变 / 总额随业务量变动'],['边际 / 机会 / 沉没','多做一件的增量 / 放弃的最好收益 / 过去不可收回的支出'],['经营成本','总成本费用减折旧、摊销和利息'],['会计 / 经济利润','经济利润 = 会计利润 − 隐性成本'],['投资收益率 / 资本金利润率','年利润总额分别除以总投资 / 资本金']])+H('折旧不是新付出去的一笔钱')+para('折旧会影响利润和所得税。其他条件相同且有足够应税所得时，加速折旧前期多提费用，少交所得税，前期现金流改善。')+table(['方法','年折旧额'],[['直线法','(原值−净残值) ÷ 使用年限'],['工作量法','(原值−净残值) × 本年工作量 ÷ 总工作量'],['双倍余额递减法','前期用年初账面净值 × 2/n；常见末两年扣残值均摊'],['年数总和法','(原值−净残值) × 尚可使用年数 ÷ [n(n+1)/2]']])+para('按课件简化题：销售收入=销量×单价；销售利润=销售收入−总成本费用−销售税金及附加。增值税一般计税例题用销项减可抵扣进项，所得税用应纳税所得额乘题给税率。')+H('不确定性：看保本点和敏感性')+math('不计税时利润 = (单价−单位变动成本)×销量−固定成本<br>保本销量 Q* = 固定成本 ÷ (单价−单位变动成本)<br>保本产能利用率 = Q* ÷ 设计产能')+para('假定产销一致、线性关系、单位贡献为正。有单位销售税金时再从分母扣掉。保本点越低，其他条件相同时越能承受销量下降。两方案找分界点，就令两个总成本或净现值相等。')+para('单因素敏感性分析像控制变量实验，一次只改变一个输入。相同尺度下，曲线越陡，评价指标越敏感。多因素允许同时变动。')+warn('影响很大不代表发生概率很高。敏感性分析只回答“变了会怎样”，不回答“有多可能变”。')
+];
+
+// 第 3 讲：从一份分期报酬出发，先解释为什么，再查表。
+const annCases=[
+ {name:'普通年金',start:1,forever:false,lead:'一年后才收第一笔，收满 5 笔就结束。',why:'第一笔在第 1 年末。往前退一年就是今天，因此 5 笔钱查一次 P/A（年金现值系数）就能合并。',work:['每次收 200 元，共 5 笔。查 10% 表，取第 5 行的 P/A 列，约为 3.7908。','今天的价值 = 200 × 3.7908 ≈ 758.16 元。'],formula:'P₀ = 200 × (P/A, 10%, 5)'},
+ {name:'即付年金',start:0,forever:false,lead:'第一笔现在就收，以后每年收一笔，共 5 笔。',why:'第 1 年初就是今天，第 5 年初就是第 4 年末。和普通年金相比，5 笔钱都早到一年，每笔少除一次 1.10，所以整串的现值乘 1.10。这样一来，分 5 次收反而比今天收 800 元更值。',work:['先假设第 1～5 年末收钱，现值约为 758.16 元。','改成每年初收，在同一个比较日，每笔的价值都变成原来的 1.10 倍。按未取整的系数计算约 833.97 元。'],formula:'P₀ = 200 × (P/A, 10%, 5) × 1.10'},
+ {name:'偏移年金',start:3,forever:false,lead:'前两年不收钱，从第 3 年末收到第 7 年末。',why:'把普通年金的 5 笔钱整体推后两年，金额和笔数不变。老师称为偏移年金，这种延后开始的情形也叫递延年金。',work:['圈出第 3、4、5、6、7 年末的 5 笔钱。站在第 2 年末看，离第一笔恰好还有一年。','在第 2 年末，这 5 笔合起来值 200 × (P/A, 10%, 5) ≈ 758.16 元。','第 2 年末离今天还有 2 年，再除以 1.10 两次，约为 626.58 元。'],formula:'P₀ = 200 × (P/A, 10%, 5) × (P/F, 10%, 2)'},
+ {name:'永久年金',start:1,forever:true,lead:'第 1 年末收第一笔，以后每年收，没有最后一笔。',why:'永久年金也叫永续年金。假设利率一直为 10%，今天存 2000 元，每年产生 200 元利息。每年只取利息，本金一直是 2000 元。',work:['需要的本金 × 10% = 200 元，所以本金 = 200 ÷ 0.10 = 2000 元。','第一笔在第 1 年末，今天就需要这笔本金。这里没有最后一笔，不填有限的期数。'],formula:'P₀ = 200 ÷ 0.10'},
+ {name:'偏移永久年金',start:3,forever:true,lead:'第 3 年末才收第一笔，此后每年都收，没有最后一笔。',why:'“偏移”说的是开始晚，“永久”说的是没有终点。第 7 年末以后还会继续收，所以和只收 5 笔的偏移年金不同。',work:['先想第一笔 200 元从哪里来。第 2 年末有 2000 元，第 3 年末就能取 200 元利息。此后每年照做，本金不变。','第 2 年末要有 200 ÷ 0.10 = 2000 元。今天不用存满 2000 元，因为还可以生两年利息。','今天存 2000 ÷ 1.10 ÷ 1.10 ≈ 1652.89 元。反过来，1652.89 元长两年约为 2000 元。'],formula:'P₀ = (200 ÷ 0.10) × (P/F, 10%, 2)'}
+];
+function annDiscount(){
+ return `<div id="discount" class="ann-card">
+ <div class="between wrap"><b>同样收 5 笔，利率会改变选择吗？</b>
+ <div class="toggle" role="group" aria-label="选择例题年利率">${[0,5,10].map(r=>`<button class="rate ${r===10?'on':''}" aria-pressed="${r===10}" onclick="annRate(${r})">${r}%</button>`).join('')}</div></div>
+ <div id="pvCard" aria-live="polite">${annRateHtml(10)}</div></div>`
+}
+function annRateHtml(r){
+ const m=1+r/100,v=200*fac(r,5,4);
+ return `<div class="pv-flow">${[1,2,3,4,5].map(i=>`<div><span>第 ${i} 年末</span><b>200 元</b><span class="pv-what">折到今天 ↓</span><strong>${fmt(200/m**i)}</strong></div>`).join('')}</div>
+ <div class="pv-result"><span>5 笔合计，今天值</span><b>${fmt(v)} 元</b></div>
+ <p>${r===0?'不计利息时，未来的 200 元和今天的 200 元等值。分 5 次收比今天收 800 元多 200 元。':r===5?'按 5% 算，分 5 次收的现值比 800 元多 65.90 元，分期更值。':'按 10% 算，今天收 800 元反而多值 41.84 元。试试切到 0% 或 5%。'}</p><div class="small dim">金额单位：元。各笔显示两位小数，合计使用未取整的数。</div>`
+}
+function annRate(r){
+ document.querySelectorAll('#discount .rate').forEach(b=>{const on=b.textContent===r+'%';b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});
+ $('#pvCard').innerHTML=annRateHtml(r)
+}
+function annValue(c){return 200*(c.forever?10:fac(10,5,4))*1.1**(1-c.start)}
+function shift(j=0){
+ return `<div class="ann-card" id="shift">
+ <div class="between wrap"><b>换一种收款时间</b><span class="small dim">每笔 200 元 · 年利率固定 10%</span></div>
+ <div class="ann-modes" role="group" aria-label="年金类型">${annCases.map((c,k)=>`<button class="mode ${k===j?'on':''}" aria-pressed="${k===j}" onclick="changeShift(${k})">${c.name}</button>`).join('')}</div>
+ <div id="annPanel" aria-live="polite">${annPanel(j)}</div></div>`
+}
+function annOne(t){
+ return t===0?'今天就收到 200 元，不用折现，现值是 200.00 元。':`第 ${t} 年末这笔钱，向前折 ${t} 年：200 ÷ ${t===1?'1.10':'1.10'+['','','²','³','⁴','⁵','⁶','⁷'][t]} ≈ <b>${fmt(200/1.1**t)} 元</b>。`
+}
+function annPanel(j){
+ const c=annCases[j],s=c.start,last=c.forever?7:s+4,amt=annValue(c);
+ const cols=repeat(8,t=>{
+  const paid=t>=s&&t<=last,anchor=s>1&&t===s-1;
+  return `<div class="ann-col ${paid?'paid':''} ${anchor?'anchor':''}">
+  ${paid?`<button class="payday" data-year="${t}" aria-label="${t===0?'今天':'第'+t+'年末'}收到200元，查看现值" aria-pressed="${t===s}" onclick="annInspect(${t})"><span>200</span><i></i></button>`:anchor?'<span class="hold">合并<br>位置</span>':''}
+  <span class="ann-time">${t===0?'今天':t}</span></div>`});
+ return `<p class="ann-lead"><strong>${c.name}</strong> · ${c.lead}</p>
+ <div class="ann-axis" role="group" aria-label="${c.lead}">${cols}<div class="axis-end">${c.forever?'…<br>∞':'→'}</div></div>
+ <div class="ann-caption">横轴数字是第几年末。点绿色的 200，查看这一笔的现值。${c.forever?'∞ 表示以后每年还有。':''}</div>
+ <div id="coin-note">${annOne(s)}</div>
+ <p>${c.why}</p>
+ <div class="pv-result"><span>${c.forever?'全部未来收款':'这 5 笔钱'}的现值</span><b class="readout">${fmt(amt)} 元</b></div>
+ <details><summary>卷面怎么列式？</summary>${steps(c.work)}<div class="math">${c.formula} ${j===3?'=':'≈'} ${fmt(amt)} 元</div><div class="small dim">P₀ 是今天的价值。P/A 把等额的几笔钱合并，P/F 把未来的一笔钱折回今天。表值取整会带来尾差。</div></details>`
+}
+function changeShift(j){
+ document.querySelectorAll('#shift .mode').forEach((b,i)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',String(i===j))})
+ $('#annPanel').innerHTML=annPanel(j)
+}
+function annInspect(t){
+ document.querySelectorAll('#shift .payday').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.year===t)));
+ $('#coin-note').innerHTML=annOne(t)
+}
+function annAnchor(t){
+ const b=$('#anchorFeedback');
+ b.className=t===2?'feed':'feed no';
+ b.innerHTML=t===2?'答对了。站在第 2 年末，还要等 1 年才收到第一笔，这正是普通年金的起点。再往前折 2 年才回到今天。':t===3?'再想一步。第 3 年末已经拿到第一笔了。普通年金要在第一笔到来前一年开始算。':'再想一下。站在第 1 年末，要等 2 年才拿到第一笔；这里要找的是只等 1 年的位置。'
+}
+function annLesson(){
+ return `<div class="ann-lesson">
+ <h2>年金是什么？</h2>
+ <p>你给社团写了个排课小程序。对方说：“从一年后开始，每年给你 200 元，连续给 5 年。”</p>
+ <p>这 5 笔定期收到的钱，在这门课里叫作<strong>年金</strong>。认准两点：<strong>每次金额一样，前后间隔一样</strong>。这里每笔是 200 元，每隔一年收一次。</p>
+ <p>“年金”不一定按年付。每月固定交 30 元会员费也是年金；每月金额不同的电费，就不是这里说的等额年金。</p>
+ <h3>为什么要折现？</h3>
+ <p>现在对方又给了一个选择：<strong>今天一次付你 800 元</strong>。这和分 5 年收 1000 元，哪个更值？</p>
+ <p>如果只问“一共收多少”，直接算 200 × 5 = 1000 元就行。但要和今天的 800 元比，就得把未来每笔钱换算成<strong>今天等值的金额</strong>。这一步叫<strong>折现</strong>。</p>
+ <div class="ann-why">
+ <b>先只看一年后收到的第一笔 200 元</b>
+ <p>假设年利率是 10%。存 1 年，本金加利息就是原来的 1 + 10% = 1.10 倍。那今天存多少，一年后刚好有 200 元？</p>
+ <div class="ann-eq"><span>今天<b>181.82 元</b></span><span class="ann-way">× 1.10 →<br>← ÷ 1.10</span><span>一年后<b>200 元</b></span></div>
+ <p>200 ÷ 1.10 ≈ 181.82 元。你到时仍会拿到 200 元。181.82 元只是它在今天的等值金额，也叫<strong>现值</strong>。第二年末那笔得多等一年，就再除一次 1.10。</p>
+ </div>
+ ${annDiscount()}
+ <h3>看懂五种叫法，只问两个问题</h3>
+ <p><b>第一笔什么时候收？</b>一年后收是普通年金；今天就收是即付年金；先空两年，把整串钱往后挪两格，就是这里的偏移年金。</p>
+ <p><b>收完多少笔就停？</b>只收 5 笔，是有限的。以后每年都收、永远不停，就是永久年金。如果又推迟开始，又永远不停，就叫<strong>偏移永久年金</strong>。</p>
+ <p>看到“每年末”就想<strong>普通年金（期末付）</strong>，看到“从第一年初起，每年初”就想<strong>即付年金（期初付）</strong>。如果题目另说从第几年开始，先标出第一笔。</p>
+ ${shift()}
+ <h3>为什么第 3 年末开始收，只再折 2 年？</h3>
+ <p>现在只看<strong>第 3～7 年末各收 200 元</strong>这道题。你可以把每笔钱分别折回今天；也可以用表里的 <strong>P/A</strong> 一次合并 5 笔。两种方法等价。</p>
+ <p>关键是，P/A 按普通年金算：站在它给出的那个时点，要等整整一年才拿到第一笔。这个时点的钱叫<strong>相对现值</strong>，不一定是今天的钱。</p>
+ <div class="ann-card" id="anchorQuiz"><b>第一笔在第 3 年末，P/A 合并出的金额在哪一天？</b>
+ <div class="row wrap t12">${[1,2,3].map(t=>btn('第 '+t+' 年末','annAnchor('+t+')','sm')).join('')}</div>
+ <div id="anchorFeedback" role="status"></div></div>
+ ${steps(['数笔数：3、4、5、6、7，共 5 笔。从最后一年减去第一年再加 1。','先合并：200 × (P/A, 10%, 5) ≈ 758.16 元。这笔钱在第 2 年末。','再折现：第 2 年末的 758.16 元是一笔钱。用 P/F 把它往前折 2 年，今天约值 626.58 元。'])}
+ ${math('P₀ = 200 × (P/A, 10%, 5) × (P/F, 10%, 2) ≈ 626.58 元')}
+ <p><b>若题目改成从第 3 年末起永久收呢？</b>仍然先站在第 2 年末。要让每年利息刚好等于 200 元，本金就得是 200 ÷ 10% = 2000 元。每年只取利息，本金不变，才能一直给下去。</p>
+ ${math('P₀ = 2000 ÷ 1.10 ÷ 1.10 ≈ 1652.89 元')}
+ <p class="small dim">上面用完整精度计算。若试卷的 P/F 只保留四位，2000 × 0.8264 = 1652.80 元，差别来自查表取整。</p>
+ ${fold('看懂例子后，再看字母公式',para('A 是每次的金额，i 是每期利率，s 是首次收款的年末编号，e 是最后一次的年末编号。普通年金和这里的偏移年金取 s ≥ 1。')+table(['题目说法','求今天的价值 P₀'],[['第 s～e 年末，每年 A','n=e−s+1；A × (P/A,i,n) × (P/F,i,s−1)'],['第 s 年末起永久收 A','(A ÷ i) × (P/F,i,s−1)，利率 i > 0'],['从今天起，每年初 A，共 n 笔','A × (P/A,i,n) × (1+i)']])+para('s=1 时不用再折现。即付年金若求第 n 年末的终值，同样把普通年金终值乘 (1+i)。'))}
+ <h3>拿出草稿纸，再试三道题</h3>
+ <p class="dim small">先圈出第一笔，数清有几笔，或标上“永久”。写出列式，再点“看第 1 步”核对。</p>
+ ${example(4)}${example(6)}${example(7)}</div>`
+}
+
+// 第 04 讲。先用同一天的两笔钱做减法，再引出符号和复利系数。
+function nvYear(receipt){
+ const pv=receipt/1.1, d=receipt-110, net=Math.abs(pv-100)<1e-8?0:pv-100;
+ const verdict=d<0?'低于目标':d===0?'刚好达标':'超过目标';
+ const gap=d<0?'还差 '+(-d)+' 元':d===0?'一分不差':'多出 '+d+' 元';
+ const why=d<0?'虽然多收了 5 元，但目标是多收 10 元。少的 5 元折到今天，约差 4.55 元。':d===0?'你确实多收了 10 元。这 10 元刚好是你要求的回报，所以目标以外多出来的钱是 0 元。':'一年后比目标多出 11 元。把这 11 元换成今天的钱，11 ÷ 1.10 = 10 元。';
+ return `<div class="nv-compare">
+ <div><span>和投入的 100 元比</span><b>多收 ${receipt-100} 元</b></div>
+ <div><span>和目标的 110 元比</span><b class="${d<0?'red':'green'}">${gap}</b></div></div>
+ <div class="nv-equation">
+ <div><span>把一年后的钱折回今天</span><b>${receipt} ÷ 1.10 ${d<0?'≈':'='} ${fmt(pv)} 元</b></div>
+ <div><span>再减去今天的投入</span><b>${fmt(pv)} − 100 = ${fmt(net).replace('-','−')} 元</b></div>
+ </div><div class="nv-verdict ${d<0?'below':''}"><b>净现值 ${fmt(net).replace('-','−')} 元 · ${verdict}</b><p>${why}</p></div>`
+}
+function nvSelect(group,j){
+ document.querySelectorAll(group+' button').forEach((b,k)=>{b.classList.toggle('on',k===j);b.setAttribute('aria-pressed',String(k===j))})
+}
+function nvReceipt(j){
+ nvSelect('#nvReceipt',j);
+ $('#nvYear').innerHTML=nvYear([105,110,121][j])
+}
+function nvFirst(){
+ return `<section class="nv-topic"><div class="nv-index">01　先看一年</div>
+ <h2>投 100 元，收回 110 元，为什么净现值是 0？</h2>
+ <p>你今天花 100 元租服务器，给社团做个小程序。一年后社团付你一笔钱。假设没有其他收支。</p>
+ <p>你给自己定了个目标：每投 100 元，一年后至少要多收 10 元。把最低要求写成比例，10 ÷ 100 = 10%，就是题目里的<strong>基准收益率</strong>。</p>
+ <div class="nv-target"><span>今天投入<b>100 元</b></span><span class="nv-pass">一年后　→<small>× (1 + 10%)</small></span><span>至少收回<b>110 元</b></span></div>
+ <p>这里有两把尺子：<b>本金是 100 元，目标是 110 元。</b>净现值看你比目标多了多少或差了多少，统一用今天的钱来表示。</p>
+ <p>往后算一年乘 1.10，反过来折回今天就除以 1.10。试着换一笔收款，看看两种比较有什么不同。</p>
+ <div class="nv-card"><div class="between wrap"><b>一年后实际收到</b><div id="nvReceipt">${toggle(['105 元','110 元','121 元'],1,'nvReceipt')}</div></div>
+ <div id="nvYear" aria-live="polite">${nvYear(110)}</div></div>
+ <p><b>“现”</b>是把收款换成今天的钱，<b>“净”</b>是扣掉支出。两步合起来就是<strong>净现值（NPV）</strong>。10% 的要求已经算在折现里，不用再扣一次。</p>
+ <div class="nv-tip"><b>卷面判断</b>　净现值大于 0，超过目标；等于 0，刚好达标。这两种都可接受。小于 0，没达到要求，但不一定连本金都没收回。</div>
+ </section>`
+}
+function nvFive(cost){
+ const a=fac(10,5,4),pv=200*a,net=pv-cost;
+ const explain=net<0?'5 年一共收 1000 元，确实比投入多 200 元。但按每年 10% 的要求，今天花 800 元换这串收款，还差 41.84 元才达标。':'每年的收款没变，只是今天少花了 100 元。净现值也就多了 100 元，从负数变成了正数。';
+ return `<div class="nv-cash" aria-label="今天支出 ${cost} 元，随后五个年末各收入 200 元">
+ ${repeat(6,t=>`<div class="${t?'':'paid-out'}"><small>${t?'第 '+t+' 年':'今天'}</small><b>${t?'+200':'−'+cost}</b></div>`)}
+ </div>
+ <div class="nv-label">单位：元。正号是收钱，负号是付钱。</div>
+ <div class="nv-result ${net<0?'nv-minus':''}"><span>净现值 = 收款现值 − 投入</span><b>758.16 − ${cost} = ${fmt(net).replace('-','−')} 元</b></div>
+ <p>${explain}</p>`
+}
+function nvChangeCost(j){
+ nvSelect('#nvCapital',j);
+ $('#nvFive').innerHTML=nvFive([800,700][j]);
+ $('#nvMetrics').classList.toggle('nv-minus',j===0);
+ $('#nvMetrics').innerHTML=nvMetrics([800,700][j])
+}
+function nvMetrics(cost){
+ const net=200*fac(10,5,4)-cost,annual=net*fac(10,5,5),rate=100*net/cost;
+ const s=x=>fmt(x).replace('-','−');
+ const sum=s(net), plus=net>=0,verb=plus?'多出':'还差';
+ return `<div class="nv-linkline">按 10% 折现：今天投 <b>${cost} 元</b>，每年末收 200 元，共 5 年。</div>
+ <div class="nv-metric"><div class="between wrap"><b>净现值 NPV</b><strong>${sum} 元</strong></div>
+ <p>问的是：按今天的钱算，整个项目比目标多了多少？</p>
+ <div class="nv-calc">758.16 − ${cost} = ${sum} 元</div></div>
+ <div class="nv-metric"><div class="between wrap"><b>净现值率 NPVR</b><strong>${s(rate)}%</strong></div>
+ <p>问的是：每投入 100 元，按今天的钱算，${verb}多少？所以用净现值除以投入的现值，再写成百分数。</p>
+ <div class="nv-calc">${sum} ÷ ${cost} ≈ ${s(rate)}%</div>
+ <p>每投 100 元，${verb} ${fmt(Math.abs(rate))} 元。这个比例对应整个项目，不是每年的收益率。</p></div>
+ <div class="nv-metric"><div class="between wrap"><b>净年值 NAV</b><strong>${s(annual)} 元/年</strong></div>
+ <p>问的是：把今天${plus?'多出来':'还差'}的 ${fmt(Math.abs(net))} 元，等值换成 5 个年末相同的金额，每年相当于${verb}多少？</p>
+ <p>已知今天一笔，求每年一笔，查 <b>A/P</b>。10% 表的第 5 行约为 0.2638。</p>
+ <div class="nv-calc">${sum} × 0.2638 ≈ ${s(annual)} 元/年</div>
+ <p>要刚好达标，每年末需要收 ${fmt(200-annual)} 元。实际每年收 200 元，所以每年${verb} ${fmt(Math.abs(annual))} 元。各年离今天远近不同，不能把净现值直接除以 5。</p></div>`
+}
+function nvSecond(){
+ const detail=`<p>第 1 笔除一次 1.10，第 2 笔除两次，以此类推。今天的支出不用折现。</p>
+ ${table(['到账时间','折回今天','今天值多少'],[1,2,3,4,5].map(t=>['第 '+t+' 年末','200 ÷ 1.10'+['','','²','³','⁴','⁵'][t],fmt(200/1.1**t)+' 元']))}
+ <p>用未取整的数相加，约为 758.16 元。查表法只是一次算完这五笔。</p>`;
+ return `<section class="nv-topic"><div class="nv-index">02　接上第 3 讲</div>
+ <h2>分 5 年收 1000 元，今天投 800 元划算吗？</h2>
+ <p>假设你花钱开发一个小程序。合同约定：<b>第 1～5 年末，每年收 200 元</b>，要求的年回报仍为 10%。</p>
+ <p>先只看收钱。第 3 讲算过，5 笔 200 元是普通年金。要知道它们今天值多少，就查 <b>P/A</b>：在 10% 的表里，找第 5 行，读到 3.7908。</p>
+ <div class="nv-sum">收款现值 = 200 × 3.7908 = <b>758.16 元</b></div>
+ ${fold('忘了 P/A？展开看每笔钱是怎么加起来的',detail)}
+ <p>现在看花钱。<strong>758.16 元就是今天最多愿意付的价格</strong>。正好付这么多，就刚好满足 10% 的回报要求。</p>
+ <div class="nv-card"><div class="between wrap"><b>换个投入金额试试</b><div id="nvCapital">${toggle(['800 元','700 元'],0,'nvChangeCost')}</div></div>
+ <div id="nvFive" aria-live="polite">${nvFive(800)}</div></div>
+ <p>如果同一年既收钱又花钱，就先算<strong>当年净现金流 = 当年收到的钱 − 当年付出的钱</strong>，再折回今天。比如年末收 260、付 60，这一笔就写 +200。</p>
+ <p><b>所以，不管有几年，净现值就是把每期的净现金流折到今天，再带着正负号相加。</b></p>
+ ${fold('题里还有残值或回收流动资金，放在哪里？',para('设备最后卖掉收回的钱叫残值；项目结束时拿回原来垫付的周转资金，叫回收流动资金。这两项通常算回收当年的流入。比如最后一年净收 200 元，另收设备残值 30 元，当年就写 +230，再一起折现。若题目已合计，不要重复加。'))}
+ ${fold('现在再看课件里的字母公式',`<p><b>CF₀</b> 是今天的净现金流，<b>CF₁</b> 是第 1 年末的净现金流，以此类推。<b>i₀</b> 是题目给的基准收益率，<b>n</b> 是最后一年。</p>
+ ${math('NPV = CF₀ + CF₁ ÷ (1+i₀) + CF₂ ÷ (1+i₀)² + … + CFₙ ÷ (1+i₀)ⁿ')}
+ <p>这行式子只做了两件事：把每年的钱折回今天，再带着正负号相加。比如已经写了 CF₀ = −800，就别在最后再减一次 800。</p>`)}
+ </section>
+ <section class="nv-topic"><div class="nv-index">03　同一个项目，三种问法</div>
+ <h2>题目问的是总共多少、占多少，还是每年多少？</h2>
+ <div id="nvMetrics" class="nv-minus" aria-live="polite">${nvMetrics(800)}</div>
+ <div class="nv-tip"><b>纸上记法：</b>问“率”，除以投资现值；问“年值”，乘 A/P。对同一个项目，这三个结果的正负号应当一致。</div>
+ ${fold('如果分两次投资，净现值率除以谁？',para('今天投 100 元，明年末再投 50 元，按 10% 折现。全部投资现值 = 100 + 50 ÷ 1.10 ≈ 145.45 元。净现值率的分母用这个正数，不用 150，也不把日常经营费当作投资。')+para('净年值的期数按整个分析期取。若以后遇到等寿命、无资金限制的互斥项目，先看能否达标，再优先比较净现值，而不是只比净现值率。'))}
+ <h3>换一组数，自己试一遍</h3>
+ ${example(9)}
+ </section>`
+}
+
+// 考试说明第 15 页。用同一条时间轴，把“单笔折现”和“年金合并”分开看。
+function nvPaperAxis(){
+ const flow=[-20,-500,-100,150,250,250,250,250,250,250,250];
+ return `<div class="nv-axis" data-focus="0" role="img" aria-label="今天付20，第一年末付500，第二年末付100，第三年末收150，第四至第十年末每年收250">
+ ${flow.map((x,t)=>`<div data-year="${t}" class="nv-period ${t===0?'at-zero':t<=3?'single':'series'} ${x<0?'outflow':'inflow'}"><span>${t||'今天'}</span><b>${x<0?'−':'+'}${Math.abs(x)}</b></div>`).join('')}</div>`
+}
+function nvCheckAnchor(n){
+ const good=n===3;
+ const fb=$('#nvAnchorAnswer');
+ fb.className='feed'+(good?'':' no');
+ fb.innerHTML=good?'答对了。站在第 3 年末看，刚好一年后收到第一笔 250。':'再看第一笔。'+(n===4?'第 4 年末已经收到第一笔了，P/A 要往前退一年。':'7 是收款笔数，不是合并的位置。第一笔在第 4 年末，往前退一年。')
+}
+function nvPaperStep(j){
+ const title=['分清收、付和今天','把前 3 年的单笔钱折回今天','合并后面 7 笔相同的收款','把 5 项相加，写出结论'][j];
+ const body=[
+ `<p>横轴的 1、2、3 都表示那一年的年末。前 3 笔钱是付出去的，记负号。从第 3 年末开始收到钱，记正号。</p>
+ <p>第一笔 <b>−20</b> 就发生在今天，不用除以 1.10，直接抄进答案。剩下的分两组：第 1～3 年金额不同，逐笔算；第 4～10 年每年都是 250，可以一起算。</p>`,
+ `<p>未来一笔折回今天用 <b>P/F</b>。看 10% 的表，第几年末就查第几行。付款折完还是负数。</p>
+ ${table(['时间','带符号的金额 × 表值','折回今天'],[['第 1 年末','−500 × 0.9091','−454.55'],['第 2 年末','−100 × 0.8264','−82.64'],['第 3 年末','+150 × 0.7513','+112.695']])}
+ <p>比如第 2 年末的 −100，要除两次 1.10。查到的 0.8264 就是两次相除合起来的倍数。</p>`,
+ `<p>第 4、5、6、7、8、9、10 年末各收 250，共 <b>10 − 4 + 1 = 7 笔</b>。这就是第 3 讲的偏移年金。</p>
+ <div id="nvAnchor"><b>先想一下：用 P/A 合并后，这笔钱在哪一年末？</b>
+ <div class="row wrap t12">${[3,4,7].map(t=>btn('第 '+t+' 年末','nvCheckAnchor('+t+')','sm')).join('')}</div>
+ <div id="nvAnchorAnswer" role="status"></div></div>
+ ${steps(['先合并：第一笔在第 4 年末，往前退一年，落到第 3 年末。P/A 查 7 期，按老师的表值，250 × 4.868 = 1217。','再折现：1217 是第 3 年末的一笔钱。P/F 查 3 期，1217 × 0.7513 = 914.3321。'])}
+ <div class="nv-tip">第 3 年末原本还有一笔 +150。它和这 7 笔不是同一笔钱，别漏掉，也别重复算。</div>`,
+ `<p>现在所有金额都换到了今天，可以直接相加。先照着下面的顺序，在草稿纸上写一次。</p>
+ <div class="nv-paperwork"><b>① 列系数式</b>
+ <p>NPV = −20 − 500(P/F,10%,1)<br>− 100(P/F,10%,2) + 150(P/F,10%,3)<br>+ 250(P/A,10%,7)(P/F,10%,3)</p>
+ <b>② 代入表值</b><p>= −20 − 454.55 − 82.64<br>+ 112.695 + 914.3321<br>≈ <strong>469.84</strong>（与原题金额单位相同）</p>
+ <b>③ 写结论</b><p>NPV &gt; 0，超过 10% 的基准收益要求，按净现值法可接受。</p></div>
+ ${fold('为什么计算器可能得到 469.94？','老师把 7 期的 P/A 取为 4.868，另外几项也已取整，算得 469.84。若每一笔都用完整精度直接折现，约为 469.94。考试按试卷给的表值代入，列式要写清楚。')}`
+ ][j];
+ return `<div class="nv-phase"><span>第 ${j+1} / 4 步</span><b>${title}</b></div>${body}`
+}
+function nvGoPaper(j){
+ const root=$('#nvPaper');
+ root.querySelector('.nv-axis').dataset.focus=j;
+ root.querySelector('#nvWork').innerHTML=nvPaperStep(j);
+ nvSelect('#nvStage',j);
+ $('#nvNext').innerHTML=nvPaperFoot(j);
+ if(root.getBoundingClientRect().top<0)root.scrollIntoView({block:'start'})
+}
+function nvPaperFoot(j){
+ return (j===0?'<span class="small dim">拿纸和计算器跟着做</span>':btn('上一步','nvGoPaper('+(j-1)+')','sm','back'))+
+ (j===3?btn('独立重做这题',"go('calc','C8')",'primary sm','edit'):btn('下一步'+ic('arrow'),'nvGoPaper('+(j+1)+')','primary sm'))
+}
+function netLesson(){
+ return `<div class="nv-lesson">${nvFirst()}${nvSecond()}
+ <section class="nv-topic"><div class="nv-index">04　纸笔练习 · 分期投入与回款</div>
+ <h2>十年的钱，怎么放进一道算式？</h2>
+ <p>某项目今天投入 20，第 1 年末追加 500，第 2 年末再投入 100。第 3 年末净收 150，第 4～10 年末每年净收 250。所有金额单位相同，要求的年回报率为 10%。</p><p><b>请计算该项目的净现值（NPV），并判断是否达到要求。</b>先在图上找到每笔收支，再分组计算。</p>
+ <div class="nv-card" id="nvPaper"><div id="nvStage">${toggle(['1 读图','2 单笔','3 年金','4 合计'],0,'nvGoPaper')}</div>
+ ${nvPaperAxis()}<div class="nv-label">上面是时间，下面是该时点的净现金流。负号表示付钱。</div>
+ <div id="nvWork" aria-live="polite">${nvPaperStep(0)}</div>
+ <div class="between wrap" id="nvNext">${nvPaperFoot(0)}</div></div>
+ <p class="nv-recap"><b>落笔前问自己：</b>这笔是收还是付？发生在哪一年？题目问的是今天值多少、占投入多少，还是每年相当于多少？</p>
+ </section></div>`
+}
+
+// 第 05 / 06 讲。除题目指定的插值端点外，逐期运算保留完整精度，显示时才取整。
+const retNum=(x,n=2)=>fmt(Math.abs(x)<1e-8?0:x,n).replace('-','−');
+const retExp=t=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[t];
+function retQuiz(id,title,choices,correct,feedback){
+ return `<div class="rt-quiz" id="${id}"><b>${title}</b><div class="row wrap">${choices.map((x,k)=>`<button class="btn sm" aria-pressed="false" onclick="retAnswer(this,${k===correct})">${x}</button>`).join('')}</div>${feedback.map(f=>`<span hidden>${f}</span>`).join('')}<div role="status"></div></div>`
+}
+function retAnswer(el,right){
+ const root=el.closest('.rt-quiz'),list=[...root.querySelectorAll('button')],result=root.querySelector('[role=status]');
+ list.forEach(b=>{b.setAttribute('aria-pressed',String(b===el));b.classList.toggle('chosen',b===el)});
+ result.className='feed'+(right?'':' no');
+ result.textContent=(right?'答对了。':'再看一下。')+root.querySelectorAll('span[hidden]')[list.indexOf(el)].textContent
+}
+
+// 回收期：表内的折现值、累计值、选中年份和分母来自同一计算。
+const payExamples=[
+ [-100,30,50,40,40],
+ [-20,-500,-100,150,250,250,250],
+ [-1000,500,300,200,200,200,200]
+];
+function paySeries(id,j){
+ const cash=payExamples[id],inc=cash.map((v,t)=>v/(j?1.1**t:1));
+ let s=0;
+ const sum=inc.map(v=>s+=v),year=sum.findIndex(v=>v>=0);
+ const term=year>0?year-1+Math.abs(sum[year-1])/inc[year]:null;
+ return {cash,inc,sum,year,term}
+}
+function payDetail(id,j,t){
+ const {cash,inc,sum,year}=paySeries(id,j),m=j?2:0,amt=cash[t],sign=amt<0?'−':'+';
+ const curr=retNum(inc[t],m),before=retNum(sum[t-1]??0,m),now=retNum(sum[t],m);
+ if(t===0)return `<b>今天 · 第 0 年</b><p>付出 ${-amt}，记为 ${amt}。今天的钱不用折现，第一格的累计值也是 ${amt}。</p>`;
+ const detail=j?`<p>当年计入：${amt} ÷ 1.10${retExp(t)} ≈ <b>${curr}</b></p><p>查表也能算：${amt} × (P/F, 10%, ${t})。第 ${t} 行的 P/F 约是 ${fmt(fac(10,t,1),4)}。</p>`:`<p>静态不折现，这年${amt<0?'付出':'净收'} ${Math.abs(amt)}，直接计入 ${curr}。</p>`;
+ const status=sum[t]<0?'还差 '+retNum(-sum[t],m)+' 才回本。':t===year?'累计第一次不再是负数，回本就在这一年。':'在这之前已经回本，不需要重新找年份。';
+ return `<b>第 ${t} 年 · 这行怎么算？</b>${detail}<p>累计：${before} ${sign} ${retNum(Math.abs(inc[t]),m)} ${j?'≈':'='} <b>${now}</b>。${status}</p>`
+}
+function payResult(id,j){
+ const {inc,sum,year,term}=paySeries(id,j),m=j?2:0;
+ if(term===null)return '计算期内未回收。';
+ const gap=retNum(-sum[year-1],m),part=retNum(inc[year],m);
+ return `<div class="rt-result"><b>第 ${year} 年首次回本</b>
+ <span>已过 ${year-1} 整年，还差 ${gap}，这一年能补 ${part}。</span>
+ <div class="${id===1?'readout':'rt-formula'}">${j?'动态':'静态'}回收期 = ${year-1} + ${gap} ÷ ${part} ${j?'≈':'='} ${fmt(term)} 年</div>
+ ${id===1?`<span>${term<=5?'4.88 ≤ 5，静态指标达标。':'5.84 ＞ 5，动态指标未达标。'}</span>`:''}</div>`
+}
+function payPanel(id,j,t){
+ const {cash,inc,sum,year}=paySeries(id,j),m=j?2:0;
+ const trs=cash.map((v,k)=>`<tr class="${k===t?'inspecting ':''}${k===year?'crossed':''}" data-t="${k}" onclick="payPick(this,${id},${j},${k})">
+ <td><button type="button" aria-pressed="${k===t}" aria-label="查看第${k}年计算">${k? k:'今天'}</button></td>
+ <td>${retNum(v,0)}</td>
+ <td class="${k===year?'used':''}">${retNum(inc[k],m)}</td>
+ <td class="${k===year-1?'needed':''}">${retNum(sum[k],m)}</td></tr>`).join('');
+ return `<div class="rt-table tbl"><table><thead><tr><th>年份</th><th>净现金流</th><th>${j?'当年折现值':'当年计入'}</th><th>${j?'累计折现值':'累计'}</th></tr></thead><tbody>${trs}</tbody></table></div>
+ <div class="rt-hint">点任意年份看算式。<b class="rt-gap">橙色：上年还差的钱</b>　<b class="rt-inc">绿色：本年新计入的钱</b></div>
+ <div class="rt-rowcalc" aria-live="polite">${payDetail(id,j,t)}</div>
+ ${payResult(id,j)}${j?'<div class="rt-hint">表中保留两位小数，累计用未取整的数。按试卷系数表计算，尾数可能略有差别。</div>':''}`
+}
+function payPick(row,id,j,t){
+ const panel=row.closest('.rt-panel');
+ panel.querySelectorAll('tbody tr').forEach(tr=>{tr.classList.toggle('inspecting',tr===row);tr.querySelector('button').setAttribute('aria-pressed',String(tr===row))});
+ panel.querySelector('.rt-rowcalc').innerHTML=payDetail(id,j,t)
+}
+function pay(id,j,t){
+ return `<div class="nv-card rt-ledger" id="${id?'paylab':'firstLedger'}">
+ <div class="between wrap"><b>${id?'建设项目 · 限期 5 年':'小程序 · 同一组收支'}</b>
+ ${toggle(['静态','动态 · 10%'],j,id?'changePay':'changeIntroPay')}</div>
+ <div class="rt-panel">${payPanel(id,j,t)}</div></div>`
+}
+function setPayView(id,j){
+ const root=id?'#paylab':'#firstLedger';
+ nvSelect(root+' .toggle',j);
+ const selected=Number($(root+' tr.inspecting').dataset.t);
+ $(root+' .rt-panel').innerHTML=payPanel(id,j,selected)
+}
+function changePay(j){setPayView(1,j)}
+function changeIntroPay(j){setPayView(0,j)}
+function paybackLesson(){
+ return `<div class="nv-lesson rt-course">
+ <section class="nv-topic"><div class="nv-index">01　先算还差多少钱</div>
+ <h2>花了 100 元做小程序，多久能把钱收回来？</h2>
+ <p>你先花 100 元做了一个小程序。扣掉服务器费后，第 1 年净收 30 元，第 2 年净收 50 元，第 3、4 年各净收 40 元。</p>
+ <p>从开始投钱到收回全部投入，需要的时间叫<strong>投资回收期</strong>。先不管利息，收 1 元就算收回 1 元，这叫<strong>静态回收期</strong>。</p>
+ <div class="rt-story">
+ <div><small>今天</small><b>−100</b><span>先付 100</span></div>
+ <div><small>第 1 年末</small><b>−70</b><span>−100 + 30</span></div>
+ <div><small>第 2 年末</small><b>−20</b><span>−70 + 50</span></div>
+ <div><small>第 3 年末</small><b>+20</b><span>−20 + 40</span></div></div>
+ <p>上面的大数字是<strong>累计净现金流</strong>：把从今天到这一年的收支，带着正负号加起来。−20 表示还差 20 元，+20 表示已经多收回 20 元。</p>
+ ${retQuiz('rtHalf','第 2 年末还差 20 元。第 3 年能净收 40 元，按全年均匀回收估算，还要多久？',['半年','1 年','2 年'],0,['20 ÷ 40 = 0.5。已经过了 2 年，所以总共 2.5 年。','等满 1 年能收 40 元，而你只缺 20 元。','前面 2 年已经过去了。现在只求补足 20 元所需的时间。'])}
+ <div class="nv-sum">静态回收期 = 已过整年 + 还差的钱 ÷ 当年新收的钱<br><b> = 2 + 20 ÷ 40 = 2.50 年</b></div>
+ <p>分母用<strong>当年新收的 40</strong>。表里的 +20 已经扣掉了原先的缺口，只是补完后剩下的钱。</p>
+ ${fold('为什么写 2.50 年，而不是第 3 年末？',para('课件的回收期公式把回本那年的净流入按全年均匀发生来估算。如果题目明确只问首次回本的年末，或者全部钱都在年末一次到账且不作年内估算，就答第 3 年末。'))}
+ </section>
+ <section class="nv-topic"><div class="nv-index">02　把第 4 讲的折现用进来</div>
+ <h2>同样收回 120 元，按 10% 算为什么还差一点？</h2>
+ <p>静态算法把三年收到的 30、50、40 元直接相加。<strong>动态回收期</strong>考虑钱到账的时间：先把每年的钱都换成今天的价值，再看何时补足 100 元。</p>
+ <p>假设年利率为 10%，今天 1 元一年后就值 1.10 元，所以反推今天的价值要除以 1.10。第 1 年的 30 元除一次 1.10，第 2 年的 50 元除两次，第 3 年的 40 元除三次。今天付的 100 元不用折现。</p>
+ <div class="nv-sum">第 3 年末的累计折现值<br>= −100 + 30 ÷ 1.10 + 50 ÷ 1.10² + 40 ÷ 1.10³<br><b>≈ −1.35 元</b></div>
+ <p>还差 1.35 元。第 4 年能补进来的钱也要折现：<b>40 ÷ 1.10⁴ ≈ 27.32 元</b>。所以动态回收期约为 3 + 1.35 ÷ 27.32 ≈ <strong>3.05 年</strong>（按年内比例估算）。</p>
+ ${pay(0,1,3)}
+ <div class="nv-tip"><b>和净现值有什么关系？</b>动态累计到最后一年，得到的就是整个项目的净现值。回收期只找中途第一次回本的时间，因此看不到回本以后的收益差别。</div>
+ </section>
+ <section class="nv-topic"><div class="nv-index">03　建设期也计入回收期</div>
+ <h2>建设期也花钱，从哪一年开始算？</h2>
+ <p>一个项目需要先建设再投产。今天付 20，第 1 年末再付 500，第 2 年末再付 100；第 3 年末收 150，第 4～6 年末各收 250。年折现率为 10%，要求 <b>5 年内回本</b>。<b>请分别算出静态和动态回收期，判断各自是否达标。</b></p><p>从第一笔投入开始算。题目允许的 5 年就是<strong>基准回收期</strong>。</p>
+ <p>先看静态表的第 5 年，再切到动态看同一年。静态累计是 +30，动态累计却还有缺口。</p>
+ ${pay(1,0,5)}
+ ${fold('把动态回收期完整写在纸上',steps(byId.C12.steps.slice(1)))}
+ <h3>考场上怎么列式？</h3>
+ <p>把累计第一次从负变为零或正数的年份记作 <b>T</b>。它前面已经过了 T−1 个完整年份。若第 6 年才转正，就先写 5。</p>
+ ${math('回收期 = (T−1) + |上年末累计值| ÷ 本年计入金额')}
+ <p>竖线表示取绝对值，把 −118.51 读成“还差 118.51”。静态上下都用原金额，动态上下都用折现值。回收期 ≤ 基准回收期，该项指标达标。</p>
+ <div class="nv-tip">累计恰好等于 0：直接取这一年。若一直为负：写“计算期内未回收”。</div>
+ </section>
+ <section class="nv-topic"><div class="nv-index">04　纸笔练习 · 找出回本的年份</div>
+ <h2>自己列一张表，再核对每步</h2>
+ <p>在纸上横着写 0～6 年，下面依次写净现金流、累计净现金流、当年折现值、累计折现值。圈出两行累计各自第一次不为负的那一格。</p>
+ ${example(11)}
+ <div class="row wrap">${btn('填答案，练回收期',"go('calc','C11')",'soft sm','edit')}${txt('再做建设期例题',"go('calc','C12')",'next')}</div>
+ </section></div>`
+}
+
+// 用同一个项目把“指定回报率求净现值”和“令净现值为零，反求回报率”接起来。
+function irrOneYear(j){
+ const r=[5,10,15][j],v=110/(1+r/100)-100;
+ return `<div class="rt-compare"><div><small>按目标，一年后要收</small><b>100 × ${fmt(1+r/100)} = ${100+r} 元</b></div>
+ <div><small>实际收到</small><b>110 元</b></div></div>
+ <p>按 ${r}% 算净现值：<br><b>−100 + 110 ÷ ${fmt(1+r/100)} ${j===1?'=':'≈'} ${retNum(v)} 元</b></p>
+ <div class="rt-result">${['一年后多收 5 元，折回今天是 5 ÷ 1.05 ≈ 4.76 元。还可以调高要求。','要求 10%，实际刚好够。这个让净现值等于 0 的利率就是项目的内部收益率。','一年后少收 5 元，折回今天差 5 ÷ 1.15 ≈ 4.35 元。把要求调低试试。'][j]}</div>`
+}
+function changeIrrGoal(j){nvSelect('#irrGoal',j);$('#irrOne').innerHTML=irrOneYear(j)}
+const fourPV=r=>400*fac(r,4,4);
+const fourNPV=r=>fourPV(r)-1000;
+const exampleRoot=(()=>{
+ let lo=0,hi=40;
+ for(let i=0;i<55;i++){
+  let m=(lo+hi)/2;
+  if(fourNPV(m)>0)lo=m;else hi=m
+ }
+ return (lo+hi)/2
+})();
+function curve(r){
+ const X=t=>54+t*11.9,Y=v=>166-v*.225;
+ const c=fourNPV(r),dotX=X(r),dotY=Y(c);
+ return `<div class="rt-plot"><svg role="img" aria-label="净现值曲线。折现率从 0% 上升到 40%，净现值由正变负。蓝点是本次试算，橙圈是零点。" viewBox="0 0 560 266">
+ <g stroke="#d5e2e3" stroke-dasharray="4 5">${[-200,200,400,600].map(v=>`<path d="M54 ${Y(v)}H535"/>`).join('')}</g>
+ <path stroke="#59767e" fill="none" stroke-width="1.7" d="M54 17V234M54 166H539"/>
+ <g font-size="16" fill="#45616d">${[-200,0,200,400,600].map(v=>`<text x="45" y="${Y(v)+6}" text-anchor="end">${v}</text>`).join('')}
+ ${[0,10,20,30,40].map(v=>`<text x="${X(v)}" y="255" text-anchor="middle">${v}%</text>`).join('')}
+ <text x="65" y="18">净现值（元）</text><text x="538" y="153" text-anchor="end">折现率</text></g>
+ <path fill="none" stroke="#08796b" stroke-width="4" d="M${repeat(81,i=>X(i/2)+' '+Y(fourNPV(i/2))+' ')}"/>
+ <path stroke="#406ac5" stroke-width="1.8" stroke-dasharray="5 5" fill="none" d="M54 ${dotY}H${dotX}V234"/>
+ <circle cx="${X(exampleRoot)}" cy="166" r="8.5" stroke="#d58127" stroke-width="3.5" fill="white"/>
+ <circle cx="${dotX}" cy="${dotY}" r="6.2" fill="#315eaf" stroke="#fff" stroke-width="1.6"/>
+ </svg></div>`
+}
+function irrRead(r){
+ const n=fourNPV(r),formula=fmt(1+r/100,r===exampleRoot?8:4).replace(/0+$/,'').replace(/\.$/,'');
+ return `<div class="rt-eq">−1000 + 400 ÷ ${formula} + 400 ÷ ${formula}²<br>+ 400 ÷ ${formula}³ + 400 ÷ ${formula}⁴</div>
+ <div class="rt-eq">= −1000 + 400 × (P/A, ${r===exampleRoot?"21.86227…":+fmt(r)}%, 4)<br>≈ −1000 + 400 × ${fmt(fac(r,4,4),6)}<br>≈ −1000 + ${retNum(fourPV(r))} = <b>${retNum(n)} 元</b></div>`
+}
+function rateLine(r){
+ const n=fourNPV(r);
+ return `NPV = ${retNum(n)} 元　·　${Math.abs(n)<0.005?'刚好达标':n>0?'达到要求，可再调高':'低于要求，往下调'}`
+}
+function curveMove(r){
+ r=+r;$('#irrRange').value=r;$('#irrTrial').textContent=fmt(r)+'%';
+ $('#plot').innerHTML=curve(r);$('#irrResult').textContent=rateLine(r);
+ $('#irrCalc').innerHTML=irrRead(r);
+ document.querySelectorAll('#irrPresets button').forEach(b=>b.setAttribute('aria-pressed',String(Math.abs(Number(b.dataset.rate)-r)<1e-6)))
+}
+function irrTrialPanel(){
+ return `<div class="nv-card rt-curvelab"><div class="between wrap"><b>试算年利率</b><b id="irrTrial">20.00%</b></div>
+ <div id="plot">${curve(20)}</div>
+ <p class="rt-hint"><b style="color:#315eaf">蓝点</b>是你试的利率，<b style="color:#985610">橙圈</b>是净现值恰好为 0 的位置。</p>
+ <input type="range" min="0" max="40" value="20" step="0.01" aria-label="改变折现率" id="irrRange" oninput="curveMove(this.value)">
+ <div id="irrPresets" class="row wrap">${[0,20,22,exampleRoot].map((r,i)=>`<button type="button" class="btn sm" data-rate="${r}" aria-pressed="${r===20}" onclick="curveMove(${r})">${i===3?'定位零点':r+'%'}</button>`).join('')}</div>
+ <div id="irrResult" class="rt-result" role="status">${rateLine(20)}</div>
+ <div id="irrCalc">${irrRead(20)}</div>
+ <p class="rt-hint">演示按完整精度计算，显示到两位。定位零点时利率显示为近似值。</p>
+ </div>`
+}
+function irrInterpol(){
+ const pages=[
+ `<p>先试 <b>20%</b>。每年收 400，共 4 笔，查 20% 表，取第 4 行 P/A 那一列。</p>
+ <div class="rt-eq">NPV(20%) = −1000 + 400 × (P/A, 20%, 4)<br>≈ −1000 + 400 × 2.588735 ≈ <b>+35.49 元</b></div>
+ <p>净现值为正，说明要求 20% 还有富余。下一次把利率调高。</p>`,
+ `<p>换成 <b>22%</b>，现金流不变。仍查第 4 行的 P/A，只换一张利率表。</p>
+ <div class="rt-eq">NPV(22%) = −1000 + 400 × (P/A, 22%, 4)<br>≈ −1000 + 400 × 2.493641 ≈ <b>−2.54 元</b></div>
+ <p>左边是正，右边是负，零点夹在中间。22% − 20% = 2 个百分点，符合老师要求的<b>不超过 5 个百分点</b>。</p>
+ <p class="rt-hint">这里多留几位便于核算。按四位表值 2.5887、2.4936，分别得到 +35.48、−2.56，最后的插值仍约为 21.87%。</p>`,
+ `<p>从 +35.49 降到 −2.54，先降 35.49 到 0，再降 2.54。全程下降 <b>35.49 + 2.54 = 38.03</b>。</p>
+ <div class="rt-meter" aria-label="左端到零点占全程的 93.32%"><div><span>+35.49</span><span>−2.54</span></div><div class="rt-track"><span style="width:93.32%"></span></div><div><span>20%</span><b>零点靠近 22% ↑</b></div></div>
+ <p>假设这小段是直线，金额走完的比例和利率走完的比例相同。从左端到 0 占全程的 <b>35.49 ÷ 38.03 ≈ 93.32%</b>。</p>
+ <p>93.32% 是<b>走过的比例</b>，还不是项目的收益率。</p>`,
+ `<p>两个试算利率相差 2 个百分点。走完其中的 93.32%，约为 1.87 个百分点。记得加上起点 20%。</p>
+ <div class="rt-eq">IRR ≈ 20% + 35.49 ÷ (35.49 + 2.54) × (22% − 20%)<br>≈ 20% + 1.87% = <b>21.87%</b></div>
+ <p>假设题目要求 15%，写：<b>IRR ≈ 21.87% ＞ 15%，该项目可接受。</b></p>
+ <p>为什么图上是 21.86%？图上直接找曲线的零点；这里是用直线估计。两者略有差别，考试要求插值时写出插值过程。</p>`
+ ];
+ return pages
+}
+function irrStep(j){
+ nvSelect('#irrSteps',j);
+ $('#irrStepBody').innerHTML=irrInterpol()[j];
+ $('#irrPrev').disabled=j===0;
+ $('#irrPrev').onclick=()=>irrStep(Math.max(0,j-1));
+ const next=$('#irrNext');
+ next.innerHTML=j===3?'从头再算':('下一步 '+ic('arrow'));next.onclick=()=>irrStep((j+1)%4)
+}
+function irrLesson(){
+ return `<div class="nv-lesson rt-course">
+ <section class="nv-topic"><div class="nv-index">01　把第 4 讲的问题倒过来</div>
+ <h2>今天付 100 元，一年后收 110 元，年回报是多少？</h2>
+ <p>假设你今天花 100 元开发一个小程序，社团一年后一次付给你 110 元，没有其他收支。你用 100 元多赚了 10 元，所以这一年的回报率是 <strong>(110 − 100) ÷ 100 = 10%</strong>。</p>
+ <p>假设你把最低要求从 5% 提到 15%，社团一年后付给你的 110 元并不会变。变的是你对这笔回报满不满意。</p>
+ <div class="nv-card"><div class="between wrap"><b>选一个最低要求</b><div id="irrGoal">${toggle(['5%','10%','15%'],1,'changeIrrGoal')}</div></div>
+ <div id="irrOne" aria-live="polite">${irrOneYear(1)}</div></div>
+ <p>哪一个利率能让“未来收款的现值”恰好等于“今天的投入”？这个利率就叫<strong>内部收益率（IRR）</strong>。它由项目本身的现金流决定。</p>
+ <div class="nv-sum">一年期的例子：−100 + 110 ÷ (1+i) = 0<br>110 ÷ (1+i) = 100，所以 1+i = 1.10<br><b>i = 10%，也就是 IRR。</b></div>
+ <p><b>基准收益率 i₀</b> 是你要求的最低分。<b>IRR</b> 是项目按收支算出的成绩。对于先投入、后续净流入的常规项目，IRR ≥ i₀ 就达标。</p>
+ ${retQuiz('irrQuiz','如果老师改口要求至少 12%，上面项目的 IRR 会变吗？',['改成 12%','仍是 10%，未达标','仍是 10%，达标'],1,['12% 是新的要求。项目仍然只把 100 元变成 110 元。','现金流没变，IRR 仍是 10%。10% 小于 12%，所以未达标。','回报没变，但最低要求提高了。10% 低于 12%。'])}
+ </section>
+ <section class="nv-topic"><div class="nv-index">02　第 5 章 P36–38、68</div>
+ <h2>分四年收款，为什么要试不同的利率？</h2>
+ <p>今天投入 1000 元，接下来 4 年每年末净收 400 元。虽然一共收 1600 元，但这 4 笔钱到账时间不同，不能把 600 ÷ 1000 当成年收益率。</p>
+ <p>第 4 讲给你一个利率，让你求净现值。现在反过来：已知要让净现值等于 0，去找利率。式子里的 <b>i</b> 就是正在试的利率。</p>
+ <div class="rt-eq">NPV(i) = −1000 + 400 ÷ (1+i)¹<br>+ 400 ÷ (1+i)² + 400 ÷ (1+i)³ + 400 ÷ (1+i)⁴</div>
+ <p>用 20% 算一遍，再点 22%。利率越高，四笔收款折回今天就越少。净现值从正变负，说明中间有一个利率刚好让它等于零。</p>
+ ${irrTrialPanel()}
+ ${fold('为什么能把四笔钱合成一个 P/A？',para('4 笔都在年末，金额相等，第一笔在第 1 年末，是普通年金。提出共同的 400，剩下的四个折现系数之和就是 P/A。')+math('(P/A,i,4) = 1 ÷ (1+i) + 1 ÷ (1+i)² + 1 ÷ (1+i)³ + 1 ÷ (1+i)⁴')+para('比如试 20% 时，四项是 0.833333、0.694444、0.578704、0.482253，合计约 2.5887。试 0% 时，每笔都不用折现，NPV = −1000 + 4 × 400 = 600 元。'))}
+ </section>
+ <section class="nv-topic"><div class="nv-index">03　考场不用画曲线</div>
+ <h2>插值法：从两个试算结果中间找零点</h2>
+ <p>先想一个简单情况：左端 +30，右端 −10。把两点连成直线，一共要降 40，降了 30 就到零。所以要从左端走完 <b>30 ÷ 40 = 3/4</b> 的距离。这个按比例估算的办法叫<strong>线性插值</strong>。</p>
+ <div class="nv-card rt-interp">
+ <div id="irrSteps">${toggle(['1 左端','2 右端','3 算比例','4 求利率'],0,'irrStep')}</div>
+ <div id="irrStepBody" aria-live="polite">${irrInterpol()[0]}</div>
+ <div class="between"><button class="btn sm" id="irrPrev" disabled>上一步</button><button class="btn sm primary" id="irrNext" onclick="irrStep(1)">下一步 ${ic('arrow')}</button></div>
+ </div>
+ ${fold('看懂比例后再记字母公式',para('i₁ 是较低的试算利率，对应正的 NPV₁；i₂ 是较高的试算利率，对应负的 NPV₂。|NPV₂| 表示把负号去掉，计算距离。')+math('IRR ≈ i₁ + [NPV₁ ÷ (NPV₁ + |NPV₂|)] × (i₂ − i₁)')+para('两次都为正就提高试算利率，都为负就降低。若恰好某一次为零，直接用那次的利率。若两点相距超过 5 个百分点，在中间再试一次，缩小区间。'))}
+ <div class="nv-tip"><b>验算：</b>结果要在两个试算利率之间，且更靠近净现值绝对值较小的那端。这里 −2.54 比 +35.49 更接近 0，所以答案应当更靠近 22%。</div>
+ </section>
+ ${irrPracticeSection()}</div>`
+}
+// 先呈现一整道题。讲解、训练和错题重练共用题干，不依赖外部课件。
+function irrPrompt(id){
+ const item=irrStories[id];
+ const cells=item.cash.map((v,t)=>`<div><span>${t?'第'+t+'年末':'今天'}</span><b class="${v<0?'out':'in'}">${v>0?'+':'−'}${Math.abs(v)}</b></div>`).join('');
+ return `<div class="case-prompt">
+ <p class="case-story">${item.text}</p>
+ <div class="case-cash" role="group" aria-label="${item.owner}的现金流，单位万元">
+ <div class="case-legend">${item.owner}的收支（万元）<span>− 付出去　+ 收进来</span></div>
+ <div class="case-years">${cells}</div></div>
+ <p class="case-given"><b>试算条件：</b>${item.given}</p>
+ <div class="case-ask"><b>请在纸上回答</b><ol>${item.ask.map(x=>`<li>${x}</li>`).join('')}</ol></div>
+ </div>`
+}
+function irrWorkedExample(id){
+ const key='C'+id, item=irrStories[key];
+ return `<section class="exline case-card" id="irrCase${id}" aria-labelledby="irrTitle${id}">
+ <div class="case-kicker">第 ${id===13?'一':'二'} 题</div>
+ <h2 id="irrTitle${id}">${item.heading}</h2>
+ ${irrPrompt(key)}
+ ${fold(id===13?'读题提示：10%、15%、20% 分别用来干什么？':'读题提示：15% 为什么要用两次？',para(item.hint))}
+ <div class="case-sol" id="step${id}" aria-live="polite"></div>
+ <button type="button" class="btn soft sm" onclick="unfold(${id},this)" aria-controls="step${id}">看第 1 步 ${ic('next')}</button>
+ </section>`
+}
+function irrPracticeSection(){
+ return `<section class="nv-topic" id="irrCases">
+ <div class="nv-index">04　纸笔练习 · 内部收益率</div>
+ ${example(13)}
+ <div class="case-foot">
+ ${fold('想自己算出题目给的 +1.05 和 −0.224？',para('站在借出方看，今天付 10 万元，前 4 年每年末收 3 万元，第 5 年末单独收 5 万元。先把收款折到今天，再扣掉借出去的钱。')+
+ math('NPV(i) = −10 + 3 ÷ (1+i) + 3 ÷ (1+i)²<br>+ 3 ÷ (1+i)³ + 3 ÷ (1+i)⁴ + 5 ÷ (1+i)⁵')+
+ para('前 4 笔金额一样，可以用年金现值系数 P/A 合在一起。最后 5 万只收一次，用单笔现值系数 P/F。换一张利率表，分别查第 4 行的 P/A 和第 5 行的 P/F。')+
+ math('NPV(i) = −10 + 3 × (P/A,i,4) + 5 × (P/F,i,5)<br>10%：−10 + 3 × 3.1699 + 5 × 0.6209 ≈ +2.61<br>15%：−10 + 3 × 2.854978 + 5 × 0.497177 ≈ +1.05<br>20%：−10 + 3 × 2.588735 + 5 × 0.401878 ≈ −0.224')+
+ para('金额单位都是万元。上面保留了更多系数位数，查四位小数表时末位可能略有不同。插值时优先用题目给的净现值。'))}
+ ${btn(irrStories.C13.action,"go('calc','C13')",'sm','edit')}</div>
+ ${example(14)}
+ <div class="case-foot">${btn(irrStories.C14.action,"go('calc','C14')",'sm','edit')}</div>
+ <div class="nv-tip"><b>换一道题，先看给的是利率还是净现值。</b><p>饭馆题给了 +1.05 和 −0.224，估算内部收益率时能直接用。设备题只给了 12% 和 15% 两个利率，要先算出它们对应的净现值。</p><p>插值前先检查：一个为正、一个为负，两个利率相差不超过 5 个百分点。如果某次净现值刚好是 0，那次的利率就是答案。</p></div>
+ <p class="nv-recap"><b>单选提醒：</b>如果现金流多次变号，可能有多个内部收益率，甚至没有合适的解。几个互斥项目也不能只按各自的内部收益率排序。</p>
+ </section>`
+}
+
+// 第 6 章：先讲清楚“选谁”，再按题目条件选方法。
+function compareCost(j){
+ const salvage=j?10:0,pc=100+20*fac(10,5,4)-salvage*fac(10,5,1);
+ return `<p>设备买价是今天的 100 万，不用折现。每个年末付 20 万，共 5 次，先折到第 1 年初。</p>
+ <div class="rt-eq">5 年经营费的现值<br>= 20 ÷ 1.10 + 20 ÷ 1.10² + 20 ÷ 1.10³<br>+ 20 ÷ 1.10⁴ + 20 ÷ 1.10⁵<br>≈ 20 × 3.7908 ≈ <b>75.82 万元</b></div>
+ <p>${j?'第 5 年末转卖设备收回的 10 万叫<b>残值</b>。它在抵消费用，所以要减掉。':'设备报废时一分钱也收不回，残值就是 0。'}</p>
+ <div class="rt-eq">残值的现值 = ${salvage} ÷ 1.10⁵ ≈ ${fmt(salvage*fac(10,5,1))} 万元<br>费用现值 PC ≈ 100 + 75.82 − ${fmt(salvage*fac(10,5,1))}<br>≈ <b>${fmt(pc)} 万元</b></div>
+ <p>假如改成每个年末都付同一笔钱，付 5 次，合在今天也得值 ${fmt(pc)} 万。每年这笔等额费用就叫<b>费用年值 AC</b>。</p>
+ <div class="rt-result">AC × 3.7908 ≈ ${fmt(pc)}<br><b>AC ≈ ${fmt(pc)} ÷ 3.7908 ≈ ${fmt(pc*fac(10,5,5))} 万元/年</b></div>`
+}
+function changeCost(j){nvSelect('#cmpCost',j);$('#cmpCostBody').innerHTML=compareCost(j)}
+function compareExtra(j){
+ const a=[34,39][j],gap=a-20,k=fac(10,10,4),diff=-100+gap*k;
+ return `<div class="rt-eq">A 的净现值 ≈ −200 + ${a} × 6.1446 ≈ ${fmt(-200+a*k)} 万元<br>B 的净现值 ≈ −100 + 20 × 6.1446 ≈ 22.89 万元</div>
+ <p>两个都大于零，都过了 10% 的门槛。现在把 B 当作原方案，问换成 A 划不划算。</p>
+ ${table(['看哪笔钱','今天','第 1～10 年每年末'],[['A','−200','+'+a],['B','−100','+20'],['<b>A − B</b>','<b>−100</b>','<b>+'+gap+'</b>']])}
+ <p>选 A 要先多投 100 万，以后每年多收 ${a} − 20 = ${gap} 万。把额外收入折回今天，再扣掉额外投资。</p>
+ <div class="rt-eq">差额净现值 ΔNPV<br>= −100 + ${gap} ÷ 1.10 + … + ${gap} ÷ 1.10¹⁰<br>≈ −100 + ${gap} × 6.1446 ≈ <b>${retNum(diff)} 万元</b></div>
+ <div class="rt-result">${diff>0?'选 A。多收的这 10 笔钱折到今天，补回多投的 100 万后，还有 '+fmt(diff)+' 万元的富余。':'选 B。多收的钱折回今天，离补回多投的 100 万还差 '+fmt(-diff)+' 万元。虽然 A 自己达标，但 B 更好。'}</div>`
+}
+function changeExtra(j){nvSelect('#cmpExtra',j);$('#cmpExtraBody').innerHTML=compareExtra(j)}
+function compareLesson(){
+ return `<div class="nv-lesson rt-course">
+ <section class="nv-topic"><div class="nv-index">01　先看题目在比什么</div>
+ <h2>两台服务器只能买一台，哪台更划算？</h2>
+ <p>选了 A 就不再选 B，这样的备选方案叫<strong>互斥方案</strong>。如果两台机器提供的服务完全相同，你只要找总费用更低的那台。如果性能不同，能带来的收入也不同，就要把收入也算进来。</p>
+ ${retQuiz('cmpQuiz','两台机器都能跑同一个网站，用 5 年。只给了买价、电费和卖旧机器能收回的钱。应该比较什么？',['只看买价','比五年的总费用现值','选收入更高的'],1,['便宜的机器可能很费电。每年的支出也要算。','服务一样，统一到今天算总费用，金额小的更好。','题中没有给出不同的收入，不能靠猜测选。'])}
+ <div class="nv-tip"><b>先看是否同样好用，再看能用多久。</b>同样用 5 年，可以比较今天的总额。一个能用 5 年，另一个能用 8 年，先统一比较时间，或按可重复使用的条件比较每年等值金额。</div>
+ </section>
+ <section class="nv-topic"><div class="nv-index">02　第 5 章 P57–63 · 只比费用</div>
+ <h2>今天付、将来付、最后还收一笔，合计花了多少？</h2>
+ <p>买设备要 100 万元，每年末还要付 20 万元经营费，共用 5 年。按 10% 折现，把所有支出换算成今天的一笔总费用，叫<strong>费用现值 PC</strong>。费用法把支出记为正，能收回的钱用减号。</p>
+ <div class="nv-card"><div id="cmpCost">${toggle(['报废收回 0 万','转卖收回 10 万'],1,'changeCost')}</div>
+ <div id="cmpCostBody" aria-live="polite">${compareCost(1)}</div></div>
+ <p>3.7908 来自 10% 表第 5 行的 P/A 列。除以这个数，就等于乘同一行的 A/P。直接除以 5 会漏掉资金的时间价值。</p>
+ ${fold('对照试卷字母：K、C、S 各是哪笔钱？',para('K 是今天的买价，C 是每年末的经营费，S 是最后一年末的残值。这里分别是 100、20、10。')+math('PC = K + C × (P/A,i,n) − S × (P/F,i,n)<br>AC = PC × (A/P,i,n)<br> = K × (A/P,i,n) + C − S × (A/F,i,n)')+para('第二种写法直接把买价摊成年费。经营费 C 本来就是每年的数，不用再摊。S 是未来的一笔，所以换成年值用 A/F。'))}
+ ${example(16)}
+ </section>
+ <section class="nv-topic"><div class="nv-index">03　第 6 章 P17–34 · 收入也有差别</div>
+ <h2>多投 100 万，以后每年多收 19 万，值得吗？</h2>
+ <p>A 先投 200 万，每年末净收 39 万；B 先投 100 万，每年末净收 20 万。都用 10 年，无残值。按 10% 算，每年末收 1 万，10 笔合在今天值多少？</p>
+ <div class="rt-eq">1 ÷ 1.10 + 1 ÷ 1.10² + … + 1 ÷ 1.10¹⁰<br>= (P/A,10%,10) = (1 − 1 ÷ 1.10¹⁰) ÷ 0.10 ≈ <b>6.1446</b></div>
+ <p>先按每年 39 万算，再把 A 的年净收改成 34 万，观察选择为什么变了。<b>Δ</b> 读作“差额”，这里一直用大投资方案减小投资方案。</p>
+ <div class="nv-card"><div id="cmpExtra">${toggle(['A 每年收 34 万','A 每年收 39 万'],1,'changeExtra')}</div>
+ <div id="cmpExtraBody" aria-live="polite">${compareExtra(1)}</div></div>
+ <p>若两者净现值相等，按该利率两者等价。若只有一个达标，就选达标的。若允许都不做而两个净现值都为负，就都不选。</p>
+ ${example(15)}
+ <h3>如果老师换个问法呢？</h3>
+ <p><b>差额内部收益率 ΔIRR</b>：只用多投的 100 和多收的 10 笔 19，像第 06 讲一样找刚好使差额净现值等于 0 的利率。不是把两个方案各自的 IRR 相减。</p>
+ ${example(24)}
+ ${fold('差额回收期：多投的那笔钱多久回来？',para('例如两台设备产量相同，贵的多投 60 万，每年节约经营费 12 万。静态差额回收期 = 60 ÷ 12 = 5 年。若基准是 6 年，5 ≤ 6，按这个指标可选贵的。')+para('这种直接相除的写法要求每年节约额相同且为正。产量不同先按题意换到同一口径。'))}
+ </section>
+ <section class="nv-topic"><div class="nv-index">04　第 6 章 P37–42 · 使用年限不同</div>
+ <h2>15 年赚 100 万，和 10 年赚 85 万，谁更好？</h2>
+ <p>这里的 100 和 85 已经是各自算好的净现值。若能按原条件反复重做，就不能只因 100 大于 85 选 A。先把两笔钱各自换成每年末等额的净收益，也就是第 04 讲的<strong>净年值 NAV</strong>。</p>
+ <div class="nv-sum">A：每年等值金额 × (P/A,10%,15) = 100<br>所以 NAV ≈ 100 ÷ 7.6061 ≈ 13.15 万元/年<br>B：NAV ≈ 85 ÷ 6.1446 ≈ 13.83 万元/年<br><b>同样按一年比，B 的净年值更大。</b></div>
+ <p>也可以找能同时结束的最早年份：A 的终点是 15、30 年；B 的终点是 10、20、30 年。第一次重合在 30 年，这就是<strong>最小公倍数法</strong>。</p>
+ ${table(['方案','每轮开始年份','30 年共做'],[['A · 每轮 15 年','0、15','2 轮'],['B · 每轮 10 年','0、10、20','3 轮']])}
+ <p>每轮的净现值只折到了那一轮的起点。第二轮 A 的 100 万在第 15 年，还需再除以 1.10¹⁵。第 30 年只结束，不再开新一轮。</p>
+ ${example(17)}
+ ${fold('换成 6 年和 8 年呢？如果不能重复呢？',para('共同期 24 年。6 年方案在 0、6、12、18 年启动，做 4 轮；8 年方案在 0、8、16 年启动，做 3 轮。若无法按相同条件重复，应按题设的共同研究期和期末余值来算。'))}
+ ${example(18)}
+ <h3>考场选公式：先看收益还是费用</h3>
+ ${table(['比较对象','寿命相同','寿命不同且可重复'],[['净收益','NPV 取大','NAV 取大'],['同等服务的费用','PC 取小','AC 取小']])}
+ <p class="nv-recap">只比费用能说明谁更省钱，不能单独证明这项业务赚钱。</p>
+ ${fold('单选：互斥、独立和混合怎么分？',para('同一个机房两种设计只能选一种，叫互斥；两个机房都可以建，叫独立；每个机房内部只能选一种设计，但两个机房可以同时建，就叫混合。')+para('独立项目资金充足时各自检验。预算有限且项目不可拆时，把所有不超预算的组合列出来，比较总净现值。像 0–1 背包题，只按净现值率从高到低选，可能漏掉更好的组合。')+para('若无限期每年末金额相同且利率为正，现值 = 年值 ÷ 利率。'))}
+ <div class="row wrap">${btn('练差额分析',"go('calc','C24')",'soft sm','edit')}${txt('练寿命不同的题',"go('calc','C17')",'next')}</div>
+ </section></div>`
+}
+
+const toolBtns=()=>btn('查系数',"pop('table')",'','table')+btn('看公式',"pop('note')",'','note');
+function book(){
+ let u=S.unit,l=lessons[u-1],up=(S.plan===1&&u===4)?8:(S.plan===1&&u===8)?10:u+1;S.seen[u]=1;save();
+ return pageTop('第 '+pad(u)+' 讲 · '+l[0],l[2]+'　/　约 '+l[3]+' 分钟',toolBtns())+
+ `<div class="split"><div class="stack"><article class="learn card"><div class="between"><span class="pill">${S.master[u]?'已过关':'分步精讲'}</span>${txt('返回路线',"go('home')",'home')}</div>${content[u-1]()}</article><article class="card"><div class="between"><h2>过关自测</h2><span class="small dim">两题答对，记为完成</span></div>${l[4].map(i=>quizbox(byId['Q'+i],'l')).join('')}<div class="qnav">${txt('再做同类题',`toGroup(${u})`,'edit')}${up<=9?btn('下一讲 · '+pad(up)+ic('arrow'),`go('book',${up})`,'primary'):btn(finale()[2],finale()[3],'primary')}</div></article></div><div class="card sticky toc"><h4>课程目录</h4>${lessons.map((x,i)=>`<button onclick="go('book',${i+1})" class="${u===i+1?'on':''}"><small>${pad(i+1)}</small>${x[0]}${S.master[i+1]?ic('ok'):''}</button>`).join('')}<hr class="navline"><button onclick="go('wrong')">${ic('wrong')}去看错题本</button></div></div>`
+}
+function toGroup(u){if(u===9){S.group=1;S.q=bank.find(x=>x.g===1).id;go('quiz')}else{S.cg=u;S.c=calc.find(x=>x.unit===u).id;go('calc')}}
+function norm(s){return String(s??'').normalize('NFKC').replace(/[\s$]/g,'').replace(/[−–—]/g,'-').toUpperCase()}
+function correct(f,x){
+ let s=norm(x);
+ if(typeof f.ans==='string')return norm(f.ans)===s;
+ if(f.suffix==='%')s=s.replace(/%$/,'');
+ if(/^[+-]?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s))s=s.replaceAll(',','');
+ return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s)&&Math.abs(+s-f.ans)<=f.tol+1e-8
+}
+const solution=f=>f.ans+(f.suffix||''), state=(id,m)=>m==='e'?S.exam.a[id]||{}:S.answers[m+id]||{};
+function answer(id,m,a){if(m==='e')S.exam.a[id]=a;else S.answers[m+id]=a;save()}
+function judged(q,a){return q.opts?a.pick===q.key:q.fields.every((f,i)=>correct(f,a[i]))}
+function earned(q,a){return q.opts?(a.pick===q.key?3:0):total(q.fields,(f)=>correct(f,a[q.fields.indexOf(f)])?f.pt:0)}
+function filled(q,a){return q.opts?a.pick!=null:q.fields.every((f,i)=>norm(a[i])!=='')}
+function record(q,m,a){
+ const ok=judged(q,a)&&!a.peek;
+ a.checked=true;answer(q.id,m,a);
+ if(m!=='e')S.history[q.id]=ok?'ok':'err';
+ if(ok){delete S.faults[q.id];if(m==='w'){delete S.answers[(q.opts?'q':'c')+q.id];delete S.answers['l'+q.id]}}else{S.faults[q.id]=(S.faults[q.id]||0)+1;if(m!=='w')delete S.answers['w'+q.id]}
+ if(m==='l'){let u=S.unit;if(lessons[u-1][4].every(i=>S.answers['lQ'+i]?.pick===byId['Q'+i].key))S.master[u]=1}
+ save();nav()
+}
+function boxRefresh(q,m){let el=$('#box'+q.id);if(el)el.outerHTML=quizbox(q,m);if(m==='w'&&!S.faults[q.id]){document.querySelector('.qnav').innerHTML='';document.querySelector('.toc').innerHTML='<h4>待订正 '+Object.keys(S.faults).length+' 题</h4>'+btn('查看剩余错题',"go('wrong')",'soft w')}if(m==='e')refreshExamGrid();}
+function pick(id,m,i){let q=byId[id],a={pick:i};if(m==='e'){if(S.exam.submitted)return;answer(id,m,a)}else record(q,m,a);boxRefresh(q,m)}
+function fieldInput(id,m,i,v){let a=state(id,m);a[i]=v;answer(id,m,a);if(m==='e')refreshExamGrid();}
+function checkCalc(id,m,peek=false){
+ let q=byId[id],a=state(id,m);if(!peek&&!filled(q,a)){let e=$('#box'+id+' input:placeholder-shown')||[...document.querySelectorAll('#box'+id+' input')].find(x=>!x.value.trim());if(e){e.focus();e.setCustomValidity('先填完这一空，或直接查看解析。');e.reportValidity()}return}
+ a.peek=peek;record(q,m,a);boxRefresh(q,m)
+}
+function retry(id,m){delete S.answers[m+id];save();boxRefresh(byId[id],m)}
+function quizbox(q,m){
+ let id=q.id,a=state(id,m),ex=m==='e',checked=ex?S.exam.submitted:a.checked,ok=checked&&judged(q,a)&&!a.peek;
+ let label=m==='l'?'随堂单选':ex?'第 '+id.slice(1)+' 题 · '+q.pts+' 分':m==='w'?'错题重练':q.opts?topics[q.g]:q.name;
+ let html=`<section class="quiz" id="box${id}"><div class="between wrap"><span class="pill">${label}</span><span class="dim small">${ex&&!checked?(q.opts?'单项选择':'计算分析'):q.src}</span></div>${irrStories[id]?irrPrompt(id)+'<p class="dim small">'+irrStories[id].check+'</p>':'<div class="qtitle">'+q.title+'</div>'}`;
+ if(q.opts){
+ html+=q.opts.map((x,i)=>{let mark=checked?(q.key===i?'right':a.pick===i?'wrong':''):a.pick===i?'selected':'';return `<button onclick="pick('${id}','${m}',${i})" class="choice ${mark}" ${checked?'disabled':''}><b>${letters[i]}</b><span>${x}</span>${mark==='right'?ic('ok'):mark==='wrong'?ic('close'):''}</button>`}).join('')
+ }else{
+ if(!ex&&!checked&&q.hint)html+=fold('给我一点提示',q.hint);
+ html+=`<p class="dim small">先在纸上列式，再填结果。数值保留两位小数，百分数填 10 代表 10%。</p><div class="fields">${q.fields.map((f,i)=>{let valid=correct(f,a[i]);return `<label>${f.label}${ex?' <span class="dim small">('+f.pt+' 分)</span>':''}<span class="row"><input autocomplete="off" placeholder="${typeof f.ans==='number'?'填数值':'填文字或符号'}" class="field ${checked?valid?'right':'wrong':''}" value="${esc(a[i])}" ${checked?'readonly':''} oninput="this.setCustomValidity('');fieldInput('${id}','${m}',${i},this.value)">${f.suffix}</span>${checked?`<small class="${valid?'green':'red'}">${valid?'✓ 正确':'参考：'+solution(f)}</small>`:''}</label>`}).join('')}</div>`;
+ if(!ex&&!checked)html+=`<div class="row wrap">${btn('核对答案',`checkCalc('${id}','${m}')`,'primary','ok')}${btn('查看解析',`checkCalc('${id}','${m}',true)`)}<span class="dim small">直接看解析会加入错题本</span></div>`
+ }
+ if(checked){
+ html+=`<div class="feed ${ok?'':'no'}" role="status"><b>${ex?`本题 ${earned(q,a)} / ${q.pts} 分　`:ok?(m==='w'?'已订正 · 从错题本移除':'答对了'):(a.peek?'已查看解析':'再想一想')+' · 已加入错题本'}${q.opts?'　正确选项 '+letters[q.key]:''}</b>${q.opts?para(q.why):steps(q.steps)}</div>`;
+ if(!ex)html+=`<div class="row wrap">${txt('重做本题',`retry('${id}','${m}')`,'reset')}${m!=='l'?txt('回看第 '+q.unit+' 讲',`go('book',${q.unit})`,'book'):S.master[q.unit]?'<b class="green small">本讲已过关 ✓</b>':''}${m==='w'&&ok?btn('继续订正',"go('wrong')",'primary sm'):''}</div>`
+ }
+ return html+'</section>'
+}
+function groupList(m){return m==='q'?bank.filter(q=>S.group<0||q.g===S.group):m==='c'?calc.filter(q=>!S.cg||q.unit===S.cg):Object.keys(S.faults).map(id=>byId[id])}
+function group(m,i){if(m==='q')S.group=i;else S.cg=i;S[m]=groupList(m)[0].id;render()}
+function jump(m,id){if(m==='e'){S.exam.idx=mock.findIndex(q=>q.id===id)}else S[m]=id;render()}
+function pageNav(list,i,m){
+ let last=m==='e'?(S.exam.submitted?btn('回到成绩单','showScore()','primary'):btn('交卷评分',"pop('submit')",'primary')):m==='w'?btn('刷新错题本',"go('wrong')",'primary'):btn('重新练这组',`pop('clear${m}')`,'soft');
+ return `<div class="qnav">${i>0?btn('上一题',`jump('${m}','${list[i-1].id}')`,'','back'):'<span></span>'}<span class="meta">${i+1} / ${list.length}</span>${i<list.length-1?btn('下一题'+ic('arrow'),`jump('${m}','${list[i+1].id}')`,'primary'):last}</div>`
+}
+function grid(list,id,m){
+ return `<div class="qgrid">${list.map((q,j)=>{let mark=S.history[q.id]||'';if(m==='e'){let a=state(q.id,'e');mark=S.exam.submitted?(judged(q,a)?'ok':'err'):filled(q,a)?'filled':''}return `<button title="${esc(q.name||q.title)}" class="${q.id===id?'cur ':''}${mark}" onclick="jump('${m}','${q.id}')">${m==='e'?q.id.slice(1):j+1}</button>`}).join('')}</div>`
+}
+function train(m){
+ let single=m==='q',ls=groupList(m),i=Math.max(0,ls.findIndex(q=>q.id===S[m])),obj=ls[i],g=single?S.group:S.cg;
+ let opt=single?['全部',...topics]:['全部','利率','系数','年金','NPV','回收期','IRR','方案比选','Excel'];
+ let good=ls.filter(q=>S.history[q.id]==='ok').length,bad=ls.filter(q=>S.history[q.id]==='err').length;
+ return pageTop(single?'单选训练':'计算训练',single?'共 '+bank.length+' 题 · 选完即看解析，错题自动收录':'共 '+calc.length+' 题 · 准备草稿纸和计算器，先写过程再填答案',toolBtns())+
+ `<div class="chips">${opt.map((x,i)=>`<button class="${g===i-Number(single)?'on':''}" onclick="group('${m}',${i-Number(single)})">${x}</button>`).join('')}</div><div class="split"><div class="card"><div class="between"><h3>第 ${pad(i+1)} 题</h3>${txt('回看第 '+obj.unit+' 讲',`go('book',${obj.unit})`,'book')}</div>${quizbox(obj,m)}${pageNav(ls,i,m)}</div><div class="card sticky"><h4>本组答题卡</h4><div class="small dim t12"><b class="green">答对 ${good}</b>　<b class="red">待练 ${bad}</b>　共 ${ls.length}</div>${grid(ls,obj.id,m)}${txt('重练这组',`pop('clear${m}')`,'reset')}</div></div>`
+}
+function clearGroup(m){for(let q of groupList(m)){delete S.history[q.id];delete S.answers[m+q.id]}S[m]=groupList(m)[0].id;closeModal();render()}
+function wrong(){
+ let list=groupList('w'),i=Math.max(0,list.findIndex(q=>q.id===S.w)),obj=list[i];
+ return pageTop('错题本','共 '+list.length+' 题 · 在这里独立答对后自动移出',toolBtns())+(obj?`<div class="split"><div class="card">${quizbox(obj,'w')}${pageNav(list,i,'w')}</div><div class="card sticky toc"><h4>待订正</h4>${list.map((q,j)=>`<button class="${j===i?'on':''}" onclick="jump('w','${q.id}')"><small>${q.id}</small>${q.name||topics[q.g]}</button>`).join('')}</div></div>`:`<div class="card blank"><h2>暂时没有待订正的题</h2><p class="dim">做错的单选、计算或模拟题都会出现在这里。</p>${btn('开始单选训练',"go('quiz')",'primary')}</div>`)
+}
+function newExam(){S.exam={start:Date.now(),a:{},idx:0,submitted:false};go('paper')}
+function countExam(){return mock.filter(q=>filled(q,state(q.id,'e'))).length}
+function updateClock(){let el=$('#clock'),e=S.exam;if(!el||!e)return;let t=Math.max(0,Math.floor(((e.finish||Date.now())-e.start)/1000));el.textContent=pad(Math.floor(t/3600))+':'+pad(Math.floor(t/60)%60)+':'+pad(t%60)}
+function submitExam(){
+ let e=S.exam;if(!e||e.submitted)return;e.finish=Date.now();e.submitted=true;
+ for(let q of mock){let a=state(q.id,'e');if(!judged(q,a)){S.faults[q.id]=(S.faults[q.id]||0)+1;delete S.answers['w'+q.id]}else delete S.faults[q.id]}
+ closeModal();showScore()
+}
+function showScore(){S.exam.idx=-1;render()}
+function examGrid(){let e=S.exam,id=mock[e.idx]?.id;return `<h4>${e.submitted?'逐题解析':`已答 ${countExam()} / 18`}</h4><p class="small dim t12">单选题 · 36 分</p>${grid(mock.slice(0,12),id,'e')}<p class="small dim">计算分析 · 64 分</p>${grid(mock.slice(12),id,'e')}${e.submitted?btn('成绩单','showScore()','w'):btn('交卷评分',"pop('submit')",'primary w')}`}
+function refreshExamGrid(){if($('#examGrid'))$('#examGrid').innerHTML=examGrid()}
+function examPage(){
+ let e=S.exam;
+ if(!e)return pageTop('模拟考试','按考试说明题型编写 · 非历年真题',btn('打印试卷',"printIt('exam')",'','print'))+`<div class="card learn"><span class="pill">一套完整练习 · 100 分</span><h2>先拿出纸、笔和计算器</h2>${table(['题型','数量','分值','练习目标'],[['单项选择','12 题','每题 3 分','36 分'],['计算分析','6 题','每题 10～12 分','64 分']])}${steps(['按闭卷练习，不看讲义。页面可查复利系数表。计时只记录经过时间，不限时，离开页面也会继续。','每道计算都在纸上写出时间轴或表格、列式、数值、单位与结论，再把答案填到页面对应位置。','交卷后按小空给练习分，未答算错。阅卷过程分由老师决定，练习分不代表正式成绩。'])}<div class="row wrap space">${btn('开始计时答题'+ic('arrow'),'newExam()','primary')}${btn('先打印再做',"pop('print')",'','print')}</div></div>`;
+ const acts='<span class="clock" id="clock"></span>'+btn('查系数',"pop('table')",'','table');
+ if(e.submitted&&e.idx<0){
+ let sum=xs=>total(xs,q=>earned(q,state(q.id,'e'))),a=sum(mock.slice(0,12)),b=sum(mock.slice(12)),lost=lessons.map((l,i)=>[i+1,total(mock.filter(q=>q.unit===i+1),q=>q.pts-earned(q,state(q.id,'e')))]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
+ return pageTop('模拟成绩单','按答案空估分 · 点题号逐题核对步骤',acts)+`<div class="split"><div class="card"><div class="result">${a+b} / 100</div><h3 class="t12">单选 ${a} / 36　计算 ${b} / 64</h3><div class="bar"><i style="width:${a+b}%"></i></div><p>按平时分 ${S.daily}，卷面估算目标 ${need()} 分。${a+b<need()?'还差 '+(need()-a-b)+' 分，先补下方失分最多的考点。':'已达到当前估算目标，请再独立复写计算过程。'}</p>${lost.map(([n,p])=>`<div class="between brief">${txt('第 '+pad(n)+' 讲 · '+lessons[n-1][0],`go('book',${n})`,'next')}<span class="red small">失 ${p} 分</span></div>`).join('')}<div class="row wrap space">${btn('去错题本',"go('wrong')",'primary')}${btn('重考本卷',"pop('redo')")}${btn('打印解析',"printIt('key')")}</div></div><div class="card" id="examGrid">${examGrid()}</div></div>`
+ }
+ const obj=mock[e.idx];
+ return pageTop(e.submitted?'试卷解析':'模拟考试',e.submitted?'点击成绩单查看建议':'计时中 · 交卷后显示答案',acts)+`<div class="split"><div class="card">${quizbox(obj,'e')}${pageNav(mock,e.idx,'e')}</div><div class="card sticky" id="examGrid">${examGrid()}</div></div>`
+}
+
+function closeModal(){$('#modal').close()}
+function dialog(title,body){
+ let m=$('#modal');m.innerHTML=`<div class="dialoghead between"><h2 id="dt">${title}</h2><button aria-label="关闭" onclick="closeModal()">${ic('close')}</button></div><div class="dialogbody">${body}</div>`;if(!m.open)m.showModal();m.scrollTop=0
+}
+$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('open')});
+function pop(k){
+ document.body.classList.remove('open');
+ const confirm=(a,b,f)=>dialog(a,para(b)+'<div class="row end space">'+btn('取消','closeModal()')+btn('确认',f,'primary')+'</div>');
+ if(k==='table')return dialog('复利系数表',factorLab()+para('练习表由公式计算并显示 4 位小数。考试用卷面提供的系数，列式后再代入。'));
+ if(k==='note')return dialog('公式速查',btn('打印速查',"printIt('note')",'sm','print')+notes().join('<hr class="navline">'));
+ if(k==='info')return dialog('考试说明',`<div class="stack"><h3>闭卷笔试 · 100 分</h3>${table(['题型','数量','每题','合计'],[['单项选择','12 题','3 分','36 分'],['计算分析','6 题','8～12 分','64 分']])}<p><b>试卷会提供复利系数表，可以带计算器。</b>单选覆盖全部教学内容，计算范围以《考试说明》P4–5 为准。</p>${table(['说明中的章节','对应教师课件','课内路线'],[['第 4 章','第4章 资金的时间价值','第 1～3 讲'],['第 5、7 章','第5章 Excel 实践','第 8 讲'],['第 6 章','第5章 工程经济评价基本方法','第 4～6 讲'],['第 8 章','第6章 互斥型方案','第 7 讲'],['单选扩展','第1、2、7章与操作章','第 8、9 讲及题库']])}<p>第 1 章 P18：平时占 30%（课程作业 25%、课堂表现 5%），闭卷期末占 70%。首页输入的是百分制平时成绩，不是已折算的 30 分。</p>${math('卷面目标 = (60 − 平时分 × 0.3) ÷ 0.7，向上取整')}<p>这里按总评 60 分且没有额外卷面门槛估算，成绩规则以老师最后通知为准。单选题库与模拟卷为课件改编和自编练习，不是押题。</p><p>共参考考试说明、6 份章节课件、Excel 实践、2 份操作章和 3 个工作簿。页码按幻灯片顺序；学生版 1、2 指文件名末尾对应的工作簿。</p></div>`)
+ if(k==='settings')return dialog('本机学习记录',call('进度保存在当前浏览器的本地存储中。换浏览器、移动 HTML 或清除网站数据后可能读不到原记录。')+btn('清空所有进度',"pop('reset')",'','reset'));
+ if(k==='reset')return confirm('清空所有进度？','将清空本浏览器内的课程、练习、错题和模拟记录。','S=initial();go(\'home\')');
+ if(k==='submit')return confirm('提交模拟卷？','已完整填写 '+countExam()+' / 18 题。未答的空计 0 分，交卷后可看解析。','submitExam()');
+ if(k==='redo')return confirm('重新计时答题？','将覆盖上次模拟成绩，保留错题本。','newExam()');
+ if(k.startsWith('clear'))return confirm('重新练习？','只清除这组的训练记录，不清除过关进度与错题本。',`clearGroup('${k.at(-1)}')`);
+ if(k==='print')return dialog('打印资料',printOptions())
+}
+function notes(){return [
+ `<section class="formula"><h3>01　看时间轴，选系数</h3><p>t=0 是现在。收入朝上为正，支出朝下为负。NCF = CI − CO。折旧不是当期现金流。先统一元或万元，再把不同时间的钱搬到同一时点。</p>${math('P 今天一笔　F 将来一笔　A 等间隔等额　i 每期利率　n 期数<br>未知在左：所求 = 已知金额 × (所求/已知, i, n)')}${ftable()}<p>单利 F=P(1+in)；复利 F=P(1+i)ⁿ。名义年利率 r，一年复利 m 次：期利率 r/m，有效年利率 (1+r/m)ᵐ−1。计息周期和收付周期要匹配。</p>
+ <h3>02　圈出第一笔，向前退一格</h3>${table(['现金流','列式模板'],[['年末普通年金','P=A(P/A,i,n)；F=A(F/A,i,n)'],['年初即付年金','同一比较日，普通年金的 P 或 F 再乘 (1+i)'],['第 s～e 年末每年 A','n=e−s+1，P₀=A(P/A,i,n)(P/F,i,s−1)'],['从第 s 年末起永久收 A','i>0，P₀=(A/i)(P/F,i,s−1)，首期在 1 则直接 A/i']])}
+ <h3>03　净现值：单笔分开，等额打包</h3><p>单笔 CFₜ 乘 (P/F,i₀,t)，0 期原样保留。NPV 为所有折现值之和。NPVR = NPV ÷ 全部投资现值（正额）；NAV = NPV(A/P,i₀,n)。单方案三者均以 ≥0 为可接受。</p>
+ ${math('考试说明 P15　0～3 年为 −20、−500、−100、150，第 4～10 年各 250。<br>NPV = −20−500×0.9091−100×0.8264+150×0.7513+250×4.868×0.7513<br>≈ 469.84 > 0，可接受。最后 7 笔先折到第 3 年末，再折 3 期。')}<p><b>卷面顺序：</b>画图 → 标 i、n 和时点 → 列系数式 → 代查表值 → 写单位、判据和结论。按卷面表值算，尾数可能与精算不同。</p></section>`,
+ `<section class="formula"><h3>04　回收期：累计何时从负变为非负？</h3><p>静态直接累加，动态先逐期乘 (P/F,i₀,t) 再累加。T 为累计首次非负的年份。</p>${math('回收期 = T−1 + |上年末累计值| ÷ 第 T 年当期值　≤ 基准期则达标')}<p>动态分子分母都用折现后的数。累计恰为 0 取当年；全程为负写期内未收回。两种回收期都忽略回本以后的经济效果。</p>
+ <h3>05　IRR：让 NPV 等于 0 的折现率</h3><p>常规投资净现值随利率上升而下降。试两个利率 i₁&lt;i₂，相距不超过 5 个百分点；NPV₁ 正、NPV₂ 负。若恰为零即得解。</p>${math('IRR ≈ i₁ + NPV₁ ÷ (NPV₁+|NPV₂|) × (i₂−i₁)　≥ i₀ 时可接受')}
+ <h3>06　互斥：先看可行，再选更好</h3><p>等寿命比 NPV，大者优。按大投资减小投资，ΔNPV &gt; 0 选大，&lt; 0 选小；常规增量现金流 ΔIRR &gt; i₀ 选大，等于时等价。别按各自 IRR 排序。</p><p>同等服务按正费用取小：PC=初投+年费(P/A,i,n)−回收款(P/F,i,n)；AC=PC(A/P,i,n)。不等寿命可重复时，NAV 大者优或 AC 小者优；也可在最小公倍数年内重复并折回 0 期。</p>
+ <h3>07　Excel：先定返回值，再按顺序写参数</h3>${table(['函数','语法','纸笔示例'],functionRows.map((x,i)=>[x[0],signatures[i],x[2]]))}<p>收支符号相反。type：期末 0，期初 1。NPER 要求等额；NPV 外加 0 期，IRR 包含 0 期。$ 锁后面的行或列。单变量求解可设 NPV=0 反求利率。</p>
+ <h3>08　单选易混词</h3><p>经营成本=总成本费用−折旧−摊销−利息。机会成本看放弃的最大收益，沉没成本不影响新增决策。直线折旧=(原值−残值)/年限。无税保本量=固定成本/(单价−单位变动成本)。敏感性不是发生概率。</p></section>`
+]}
+const printList=[['note','考前速查','2 页 · 公式、易错点和列式顺序'],['exam','纸笔模拟卷','5 页 · 18 道题与复利系数表，不含答案'],['key','模拟卷解析','3 页 · 逐题步骤和分值参考']];
+function printOptions(){return '<div class="stack"><p>使用 A4 纸、纵向、默认缩放，关闭浏览器页眉页脚。可以在打印窗口另存为 PDF。</p>'+printList.map(([k,t,d])=>`<button class="nlink card" onclick="printIt('${k}')"><span class="ico">${ic('print')}</span><span class="grow">${t}<small>${d}</small></span>${ic('next')}</button>`).join('')+'</div>'}
+function paperSheet(title,body,i,n,cls=''){
+ return `<section class="sheet ${cls}"><header><b>工程经济学　/　${title}</b><small>期末速通　·　${pad(i)} / ${pad(n)}</small></header>${body}</section>`
+}
+function mcPrint(q){return `<div class="pq"><b>${q.id.slice(1)}．${q.title}</b><div class="popt">${q.opts.map((s,i)=>`<div>${letters[i]}. ${s}</div>`).join('')}</div></div>`}
+function longPrint(q){
+ return `<article class="longq"><h3>${q.id.slice(1)}．${q.name}　（${q.pts} 分）</h3><p>${q.title}</p><div class="blanks">${q.fields.map(f=>`<span>${f.label} ________ ${f.suffix}（${f.pt}分）</span>`).join('　')}</div>${q.id==='M15'?table(['年份','0','1','2','3','4'],['净现金流','累计净现金流','折现净现金流','累计折现值'].map(t=>[t,'','','','',''])):''}<div class="writelines"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>`
+}
+function factorsPrint(){
+ return table(['i','期数 n',...factors],[[4,4],...[1,2,3,4,5,6,7,8,9,10].map(n=>[10,n]),[12,4]].map(([r,n])=>[r+'%',n,...factors.map((x,k)=>fmt(fac(r,n,k),4))]),'nowrap')
+}
+function printPage(k){
+ if(k==='note')return notes().map((s,i)=>paperSheet('考前速查　·　'+(i?'评价与决策':'等值与现金流'),s,i+1,2,'notePage')).join('');
+ if(k==='exam'){
+ let html=paperSheet('模拟卷　·　单项选择题',`<p class="small">姓名 __________________　　用时 __________　　单选 ______ / 36　　计算 ______ / 64</p><p class="pintro">自编练习 · 闭卷，可用计算器。每题 3 分，只有一项正确。复利系数表见第 5 页。</p><div class="paperchoices">${mock.slice(0,12).map(mcPrint).join('')}</div>`,1,5,'choiceSheet');
+ for(let i=0;i<3;i++)html+=paperSheet('模拟卷　·　计算分析题',`<p class="pintro">请写出列式、查表值、单位和结论。按复利系数表取值，数值结果保留两位小数。</p>${mock.slice(12+i*2,14+i*2).map(longPrint).join('')}`,i+2,5,'calcSheet');
+ return html+paperSheet('模拟卷　·　复利系数表',para('本卷所用系数节选，保留四位小数。第 13 题按题目指定精度。')+factorsPrint()+'<h3>补充演算区</h3><div class="writelines"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>',5,5,'factorSheet')
+ }
+ return paperSheet('模拟卷解析　·　单项选择题',`<p>每题 3 分，共 36 分。答错先找错因，再回到对应讲次。</p>${mock.slice(0,12).map((q,i)=>`<div class="keyitem"><b>${i+1}．${letters[q.key]}　${q.opts[q.key]}</b><span>${q.src}</span><p>${q.why}</p></div>`).join('')}`,1,3,'shortKey')+[0,1].map(i=>paperSheet('模拟卷解析　·　计算分析题',`<p class="pintro">分值为本练习的参考分配，查表尾数略有差异属正常。实际考试以教师评分标准为准。</p>${mock.slice(12+3*i,15+3*i).map(q=>`<div class="keylong"><h3>${q.id.slice(1)}．${q.name}　（${q.pts} 分）</h3>${steps(q.steps)}<div class="alloc">${q.fields.map(f=>f.label+' '+solution(f)+'（'+f.pt+'分）').join('　')}</div><div class="dim small">回看第 ${q.unit} 讲 · ${q.src}</div></div>`).join('')}`,2+i,3,'longKey')).join('')
+}
+function setPrint(k){$('#print').innerHTML=printPage(k)}
+function printIt(k){closeModal();setPrint(k);window.print()}
+window.addEventListener('beforeprint',()=>{if(!$('#print').children.length)setPrint(S.view==='paper'?'exam':'note')});
+window.addEventListener('afterprint',()=>{$('#print').innerHTML=''})
+
+function openLessonFromLink(){
+ const cases=location.hash==="#lesson-6-cases";
+ const match=cases?["",6]:location.hash.match(/^#lesson-([34567])$/);
+ if (!match) return false;
+ go('book',Number(match[1]));
+ if(cases)requestAnimationFrame(()=>document.getElementById('irrCases')?.scrollIntoView({block:'start'}));
+ try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
+ return true;
+}
+if (!openLessonFromLink()) render();
+window.addEventListener('hashchange',openLessonFromLink);
+setInterval(updateClock,1000);
+</script></body></html>
